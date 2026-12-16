@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv*/
+venv/
+env/
+
+# Project data, large files, and local caches
+data/
+logs/
+model_cache/
+RebbeGPT_v4/
+
+# Generated reports and outputs
+RebbeGPT_report.json
+retrieval_audit.json
+
+# Jupyter
+.ipynb_checkpoints/
