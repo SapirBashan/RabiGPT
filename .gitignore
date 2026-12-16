@@ -25,6 +25,8 @@ reports/V7_1_human_review.csv
 RebbeGPT_V6_diagnostics.zip
 RebbeGPT_V7_diagnostics.zip
 V7_1_diagnostics.zip
+V7_2_diagnostics.zip
+reports/V7_2_human_review.csv
 
 # Jupyter
 .ipynb_checkpoints/

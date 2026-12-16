@@ -1,0 +1,8 @@
+{
+  "verified_queries_evaluated": 3,
+  "verified_queries_recall_at_3": 0.3333,
+  "negative_controls_evaluated": 2,
+  "negative_control_false_acceptance_rate": 0.0,
+  "avg_query_latency_ms": 5874.09,
+  "unreviewed_questions_status": "NOT EVALUATED (human relevance judgments pending in V7_2_human_review.csv)"
+}

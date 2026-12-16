@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-16T16:16:43.371596",
+  "total_consolidated_documents": 11036,
+  "total_consolidated_passages": 30742,
+  "total_consolidated_vectors": 30780,
+  "searchable_collections": [
+    "igrot_kodesh",
+    "toras_menachem",
+    "sefer_hasichos",
+    "likkutei_sichos",
+    "sichos_kodesh"
+  ],
+  "empty_collections": [],
+  "collections_detail": {
+    "igrot_kodesh": {
+      "name_he": "אגרות קודש",
+      "documents_count": 10646,
+      "passages_count": 24796,
+      "vector_rows_in_matrix": 24834,
+      "manifest_rows": 24834,
+      "vector_dimension": 1024,
+      "model": "BAAI/bge-m3",
+      "shards_count": 0,
+      "vector_passage_alignment_valid": true
+    },
+    "toras_menachem": {
+      "name_he": "תורת מנחם",
+      "documents_count": 100,
+      "passages_count": 593,
+      "vector_rows_in_matrix": 593,
+      "manifest_rows": 593,
+      "vector_dimension": 1024,
+      "model": "BAAI/bge-m3",
+      "shards_count": 3,
+      "vector_passage_alignment_valid": true
+    },
+    "sefer_hasichos": {
+      "name_he": "ספר השיחות",
+      "documents_count": 100,
+      "passages_count": 3036,
+      "vector_rows_in_matrix": 3036,
+      "manifest_rows": 3036,
+      "vector_dimension": 1024,
+      "model": "BAAI/bge-m3",
+      "shards_count": 12,
+      "vector_passage_alignment_valid": true
+    },
+    "likkutei_sichos": {
+      "name_he": "לקוטי שיחות",
+      "documents_count": 90,
+      "passages_count": 1879,
+      "vector_rows_in_matrix": 1879,
+      "manifest_rows": 1879,
+      "vector_dimension": 1024,
+      "model": "BAAI/bge-m3",
+      "shards_count": 8,
+      "vector_passage_alignment_valid": true
+    },
+    "sichos_kodesh": {
+      "name_he": "שיחות קודש",
+      "documents_count": 100,
+      "passages_count": 438,
+      "vector_rows_in_matrix": 438,
+      "manifest_rows": 438,
+      "vector_dimension": 1024,
+      "model": "BAAI/bge-m3",
+      "shards_count": 2,
+      "vector_passage_alignment_valid": true
+    }
+  }
+}

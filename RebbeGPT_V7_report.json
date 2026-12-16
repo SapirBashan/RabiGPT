@@ -1,7 +1,7 @@
 {
   "version": "RebbeGPT V7.0",
-  "timestamp": "2026-12-16T15:43:42.814797",
-  "git_commit_sha": "ffbf021d13b43314a9182ffe7b12aaafafdfba48",
+  "timestamp": "2026-12-16T16:03:52.965295",
+  "git_commit_sha": "9515b4435974da51fdf79609f44985ef93476642",
   "multi_source_corpus": {
     "collections": [
       "igrot_kodesh",
@@ -451,27 +451,39 @@
   "incremental_embedding_summary": {
     "toras_menachem": {
       "source_key": "toras_menachem",
+      "total_vectors": 593,
       "reused_vectors": 50,
-      "new_passages_encoded": 0,
-      "status": "already_up_to_date"
+      "new_passages_encoded": 543,
+      "dimension": 1024,
+      "elapsed_seconds": 9.08,
+      "status": "completed"
     },
     "sefer_hasichos": {
       "source_key": "sefer_hasichos",
+      "total_vectors": 3036,
       "reused_vectors": 76,
-      "new_passages_encoded": 0,
-      "status": "already_up_to_date"
+      "new_passages_encoded": 2960,
+      "dimension": 1024,
+      "elapsed_seconds": 41.94,
+      "status": "completed"
     },
     "likkutei_sichos": {
       "source_key": "likkutei_sichos",
+      "total_vectors": 1879,
       "reused_vectors": 134,
-      "new_passages_encoded": 0,
-      "status": "already_up_to_date"
+      "new_passages_encoded": 1745,
+      "dimension": 1024,
+      "elapsed_seconds": 21.02,
+      "status": "completed"
     },
     "sichos_kodesh": {
       "source_key": "sichos_kodesh",
+      "total_vectors": 438,
       "reused_vectors": 7,
-      "new_passages_encoded": 0,
-      "status": "already_up_to_date"
+      "new_passages_encoded": 431,
+      "dimension": 1024,
+      "elapsed_seconds": 5.57,
+      "status": "completed"
     }
   },
   "controlled_comparisons": [
@@ -506,11 +518,11 @@
         "likkutei_sichos",
         "sichos_kodesh"
       ],
-      "total_documents": 10711,
-      "total_passages": 25063,
+      "total_documents": 11036,
+      "total_passages": 30742,
       "recall_at_3": 0.5,
       "negative_control_far": 0.25,
-      "avg_latency_ms": 4337.01,
+      "avg_latency_ms": 5345.35,
       "passages_per_doc_reranked": 3
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T15:39:02.499331",
+  "timestamp": "2026-12-16T16:29:07.749887",
   "api_base": "https://api.chassidushub.org/v1",
   "sources": {
     "igrot_kodesh": {
@@ -184,8 +184,8 @@
         "structured_json_segments"
       ],
       "observed_languages": [
-        "he",
-        "yi"
+        "yi",
+        "he"
       ],
       "ocr_origins": [
         "ocr:ls-r4-vote+facenet2-v2"

@@ -1,0 +1,364 @@
+{
+  "timestamp": "2026-12-16T16:26:14.780173",
+  "trace": [
+    {
+      "query_id": "CANON_01",
+      "query": "האם כדאי ללמוד לתואר שני?",
+      "is_control": false,
+      "latency_ms": 5143.84,
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "accepted_candidates": [
+        {
+          "document_id": "rh-3dh947ej",
+          "collection": "igrot_kodesh",
+          "bm25_score": 16.590914,
+          "dense_score": 0.6367,
+          "reranker_score": 0.136186,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.136186) with question intent (dense=0.6367)."
+          ],
+          "text_snippet": "לשאלתך אם כדאי לך לנסוע לחוץ-לארץ בשביל קבלת התואר מאסטער, הרי כיון שהנך בשנה השני' ללימודך עוד מוקדם הדבר וכשיתקרב המועד יהי' פנאי להחליט בזה.\n\nבברכת חתימה וגמר חתימה טובה לשנה טובה ומתוקה בגשמיות וברוחניות גם יחד.\n\nבשם כ\"ק אדמו\"ר שליט\"א\n\nמזכיר\n\nכיו"
+        },
+        {
+          "document_id": "rh-v20ar5ah",
+          "collection": "igrot_kodesh",
+          "bm25_score": 8.422923,
+          "dense_score": 0.521291,
+          "reranker_score": 0.015342,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.015342) with question intent (dense=0.5213)."
+          ],
+          "text_snippet": "בכלל דעתי שצריך להמשיך ללמוד במקום בו לומד עתה ומכמה טעמים, ובפרט שגם הוא כותב שהפסיקו מלדבר אודות לימודו דא\"כ וכו'. ומ\"ש שמצד התעסקותו בישיבת הערב מתאחרת קצת ביאתו, צריך לחפש עצות לזה, כוונתי אפשר יש מי אחר שיעסוק קצת הזמן שעתה שוהה הוא בישיבת הערב "
+        },
+        {
+          "document_id": "rh-cq1et4j4",
+          "collection": "igrot_kodesh",
+          "bm25_score": 10.357619,
+          "dense_score": 0.544353,
+          "reranker_score": 0.013543,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.013543) with question intent (dense=0.5444)."
+          ],
+          "text_snippet": "במענה לשאלותיו : באם זהו מתאים לסדרי הכולל בו לומד - כדאי ללמוד להיות שוחט.\n\nכן - כתיבת תפו\"מ.\n\nבטח שומר על שלשת השיעורים השוים לכל נפש בחומש תהלים ותניא, ועכ\"פ יעשה כן מכאן ולהבא.\n\n"
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_02",
+      "query": "האם כדאי לעזוב עבודה יציבה בשביל משכורת גבוהה יותר?",
+      "is_control": false,
+      "latency_ms": 6499.62,
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "accepted_candidates": [
+        {
+          "document_id": "rh-384m2jx8",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.518049,
+          "reranker_score": 0.263033,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.263033) with question intent (dense=0.5180)."
+          ],
+          "text_snippet": "מובן שא\"א לקבוע בזה מסמרות כי התנאים משתנים לפי המקומות והאישים ולא באתי בזה אלא בהערה כללית אשר מוכרח הדבר שהמשתתפים בעבודה אחת יעבדו בזה מתוך רצון הטוב ולא מתוך הכרח או כפורע חוב בעלמא בשביל המשכורת... ומי שדעתו רחבה הרי ל[ו] בנקל יותר לא להכנס בענ"
+        },
+        {
+          "document_id": "rh-44fqs5n2",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.503761,
+          "reranker_score": 0.097206,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.097206) with question intent (dense=0.5038)."
+          ],
+          "text_snippet": "ב\"ה, ב' אלול, תשי\"ז\n\nברוקלין.\n\nשלום וברכה!\n\nבמענה על מכתבו בו כותב שעומד על הפרק ואינו יכול להחליט אם להמשיך בישיבה ולחיות חיי דוחק או וכו' ושואל עצתי בזה.\n\nוהנה פשוט הוא שצריך הוא להמשיך לימודו בישיבה, ומה שכבר החליט שפירוש הענין - חיי דוחק, אפילו א"
+        },
+        {
+          "document_id": "rh-1c6ehb1h",
+          "collection": "igrot_kodesh",
+          "bm25_score": 15.775289,
+          "dense_score": null,
+          "reranker_score": 0.070918,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.070918) with question intent (dense=0.0000)."
+          ],
+          "text_snippet": "ד) בהנוגע להתעסקות בשטח החינוך, כמדומה אשר אמרתי כאן להרה\"ח כו' הרי\"ג שי' וכן גם כתבתי, שהמדובר לכל לראשונה הוא באלו שאין להם פרנסה לע\"ע או העומדים על פרשת דרכים, אבל לא לעזוב פרנסה מבוססת ומי יאמר גם בהרווחה בשביל האמור, שעכ\"פ בשלב הראשון אין אלו בא"
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_03",
+      "query": "מה יותר חשוב לעבוד או להביא ילדים לעולם?",
+      "is_control": false,
+      "latency_ms": 6667.48,
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "accepted_candidates": [
+        {
+          "document_id": "rh-dz928fwg",
+          "collection": "likkutei_sichos",
+          "bm25_score": 0.0,
+          "dense_score": 0.554817,
+          "reranker_score": 0.012328,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.012328) with question intent (dense=0.5548)."
+          ],
+          "text_snippet": "כו. און דאָס איז די מעלה פון הולדת, וואָס דאָס איז אַ שמחה גדולה כנ\"ל, וואָרום מיט דער הולדה הויבט זיך אָן דער ענין פון עבודה בכוח עצמו, וואָס די עבודה ברענגט דאָך דעם זיכוך העולם און מקרב די גאולה העתידה כנ\"ל. איז כאָטש טאַקע אַז דער כוח אויף מזכך ז"
+        },
+        {
+          "document_id": "rh-wsg0xnnz",
+          "collection": "toras_menachem",
+          "bm25_score": 0.0,
+          "dense_score": 0.530104,
+          "reranker_score": 0.006795,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.006795) with question intent (dense=0.5301)."
+          ],
+          "text_snippet": "ודוגמתו בכללות חיי האדם – שנחלקים לב' סוגים, עד גיל עשרים ולאחרי גיל עשרים, שהם בדוגמת שבת וחול: עד גיל עשרים (\"בן חמש שנים למקרא בן עשר למשנה . . בן חמש עשרה לגמרא\"25) עיקר ההתעסקות היא בתורה ועבודה – בדוגמת יום השבת, ולאחרי גיל עשרים (\"בן עשרים לרד"
+        },
+        {
+          "document_id": "rh-9qdpjagd",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.502179,
+          "reranker_score": 0.005838,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.005838) with question intent (dense=0.5022)."
+          ],
+          "text_snippet": "אבל פשוט שעל האדם להקדיש מזמנו גם לעבודת הצבור, אפילו אלו שצריכים הם להקדיש כמה מזמנם לעניני הבית, ובנקודה התיכונה חינוך הילדים וע\"פ האמור מובן שבדיוק איך לחלק הזמן בין עניני הצבור ועבודה הפרטית,\n\nמצריכים לזה לחוות דעת הנמצאים על אתר, כיון שהוא עצמו "
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_04",
+      "query": "איך להתמודד עם חוסר ביטחון עצמי?",
+      "is_control": false,
+      "latency_ms": 5974.21,
+      "abstention": true,
+      "accepted_count": 0,
+      "possible_count": 3,
+      "accepted_candidates": []
+    },
+    {
+      "query_id": "CANON_05",
+      "query": "כיצד לבחור מקצוע?",
+      "is_control": false,
+      "latency_ms": 4842.89,
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "accepted_candidates": [
+        {
+          "document_id": "rh-8byy1h7t",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.548806,
+          "reranker_score": 0.340727,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.340727) with question intent (dense=0.5488)."
+          ],
+          "text_snippet": "ב\"ה, י\"א סיון, תשי\"ז\n\nברוקלין.\n\nברכה ושלום!\n\nבמענה על מכתבך ממוצש\"ק בו את כותבת אודות שאיפותיך בהנוגע להסתדרותך בעתיד, ושואלת במה תבחר.\n\nולדעתי טוב שתבחרי להיות גננת, שבתקופתנו גם זכות הרבים במקצוע זה, חינוך בנ\"י בדרך התורה והמסורה, וכשתכיני את עצמך "
+        },
+        {
+          "document_id": "rh-tx7jtht5",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.517352,
+          "reranker_score": 0.145286,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.145286) with question intent (dense=0.5174)."
+          ],
+          "text_snippet": "מבן שאין כוונתי בזה להטפת מוסר גרידא, כי אם לעוררו אחת ולתמיד, שאין האדם יכול להכריז על עצמו שהוא יהי' יוצא מן הכלל ורובם ככולם של אלו המסתדרים בחיים שעליהם נאמר לא יגעת ומצאת אל תאמין ומוכרח הדבר שיתבונן עוה\"פ מפני מה אינו רוצה במשרת מלמד, ולהתבונן "
+        },
+        {
+          "document_id": "rh-wmw2h48g",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.517532,
+          "reranker_score": 0.067096,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.067096) with question intent (dense=0.5175)."
+          ],
+          "text_snippet": "שלום וברכה!\n\n[כסלו תשכ\"א?]\n\nבתקופתנו, כו\"כ מאלו שבחרו בחיים, בדרך תורתנו תו\"ח, יש להם בלבולים ומניעות מבני משפחתם שרוצים שיחזרו מבחירתם זו.\n\nוהדרך היותר מתאימה וקרובה יותר לשלום: 1) לא להכנס כלל לשקו\"ט וטענות ולהמנע ממחלוקת בזה. לכתוב רק ע\"ד עניני מש"
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_06",
+      "query": "איך להתמודד עם קשיים בזוגיות?",
+      "is_control": false,
+      "latency_ms": 6923.21,
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "accepted_candidates": [
+        {
+          "document_id": "rh-rfsy5j15",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.501811,
+          "reranker_score": 0.008155,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.008155) with question intent (dense=0.5018)."
+          ],
+          "text_snippet": "ב\"ה, א' כסלו, תשט\"ו\n\nברוקלין.\n\nברכה ושלום!\n\nבמענה על מכתבה מ- /11;10amp&. בו כותבת אשר אם היא לששה ילדים ויש ריב בביתה, וכן לפעמים תכופות הבריאות של הבני בית אינו כמו שצריך להיות וכו'.\n\nבמקרים כמו אלו צריך לכל לראש להזהר ולדקדק במצות טהרת המשפחה (נדה"
+        },
+        {
+          "document_id": "rh-esmqctza",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.493568,
+          "reranker_score": 0.004938,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.004938) with question intent (dense=0.4936)."
+          ],
+          "text_snippet": "ב\"ה כ\"ז אדר, תשכ\"א\n\nברוקלין.\n\nברכה ושלום!\n\nלאחרי הפסק הכי ארוך נתקבל מכתבה מיו\"ד אדר, וכבקשתה נשלח המכתב מבלי לחכות על התור.\n\nבו כותבת אודות בעיות בנה הבכור שי', ואיך להשפיע עליו וכו',\n\nוהנה מובן שאין כללים קבועים במצב כגון זה, כיון ששונה הוא מאחד לח"
+        },
+        {
+          "document_id": "rh-4hbrn9pg",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.505327,
+          "reranker_score": 0.004377,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.004377) with question intent (dense=0.5053)."
+          ],
+          "text_snippet": "ב\"ה, ז' אדר, ה'תשי\"ח\n\nברוקלין, נ.י.\n\nברכה ושלום!\n\nמכתבה נתקבל (אף שקשה הי' מחתימתה לברר את שמה), בו כותבת ע\"ד פלונית שבעלה חסר כח גברא ושואלת דעתי אם צריכה להתגרש, וכו'.\n\nוהנה קודם כל צריך לברר אצל רופאים מומחים אם יש תרופה לבעלה של הנ\"ל, כי בשנים הא"
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_07",
+      "query": "האם כדאי לדחות הקמת משפחה בגלל הלימודים?",
+      "is_control": false,
+      "latency_ms": 5749.17,
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "accepted_candidates": [
+        {
+          "document_id": "rh-zs70tgtb",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.540386,
+          "reranker_score": 0.015251,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.015251) with question intent (dense=0.5404)."
+          ],
+          "text_snippet": "ב\"ה, ב' אייר, תשט\"ו\n\nברוקלין.\n\nשלום וברכה!\n\nבמענה על מכתבו מכ\"ח ניסן בו כותב שלאחר לימודו עם תלמידיו מרגיש עיפות, ובטח יש אפשריות לסדר שיעשו הפסקה קלה באמצע הלימודים או שקודם הלימודים יהי' אויסגערוהט כדבעי, וכשעושים אחיזה בדרך הטבע נשפעת הצלחה גם למע"
+        },
+        {
+          "document_id": "rh-a5wrrvr7",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.543826,
+          "reranker_score": 0.009404,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.009404) with question intent (dense=0.5438)."
+          ],
+          "text_snippet": "וויסנדיג וועגן דיין משפחה בכלל, און האָבנדיג געטראָפן זיך מיט דיין פאָטער שי' עטלעכע מאָל, ווי אויך מיט דיין מוטער תחי', בין איך זיכער, אַז ניט נאָר וועלן זיי גאָר ניט זיין דאַגעגן אַז דו זאָלסט יעצט פאָרזעצן דיין לערנען אין דער ישיבה און אויף אַ מאַ"
+        },
+        {
+          "document_id": "rh-39s5gv70",
+          "collection": "igrot_kodesh",
+          "bm25_score": 0.0,
+          "dense_score": 0.575829,
+          "reranker_score": 0.008983,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.008983) with question intent (dense=0.5758)."
+          ],
+          "text_snippet": "ב\"ה, כ\"ב טבת, תשי\"ח\n\nברוקלין.\n\nשלום וברכה!\n\nבמענה למכתבו מט\"ז בטבת, בו כותב אודות שני הדרכים שישנם לפניו, בהנוגע להסתדרותו בעתיד הקרוב, ושואל דעתי בזה.\n\nוהנה לפעמים תכופות בכגון דא ההחלטה וקביעותה - באה ע\"י החלטה מקודם בהנוגע לנקודות אחרות שהן יותר ח"
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_08",
+      "query": "כיצד לחזק את האמונה?",
+      "is_control": false,
+      "latency_ms": 6210.42,
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "accepted_candidates": [
+        {
+          "document_id": "rh-eaand0sy",
+          "collection": "igrot_kodesh",
+          "bm25_score": 15.437997,
+          "dense_score": null,
+          "reranker_score": 0.725713,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.725713) with question intent (dense=0.0000)."
+          ],
+          "text_snippet": "ואין ברור במכתבו, האם באמת מטרידה אותו המחשבה, שדוקא חדשים אלו שילמוד בישיבה, הם הן המבלבלים ענין פרנסתו! ואדרבה יש לקוות, שלאחרי שיטעום טעם לימוד תורתנו תורת חיים מבלי לימודים אחרים המבלבלים, יראה כי טוב הוא, טוב אמיתי, ולא רק בהנוגע לחיי עולם הבא כ"
+        },
+        {
+          "document_id": "rh-jf0cfz88",
+          "collection": "igrot_kodesh",
+          "bm25_score": 9.90254,
+          "dense_score": 0.542345,
+          "reranker_score": 0.721823,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.721823) with question intent (dense=0.5423)."
+          ],
+          "text_snippet": "לקראת חג הפסח הבע\"ל, הנני בזה לברכו שיחוג אותו בכשרות ובשחה, ובאשר עיקר המצוה מדאורייתא גם בזמן הזה היא אכילת מצה (כי ענין הפסח תלוי בהקרבת קרבן, ומרור הנה לדעת רובה פוסקים בזמן הזה הוא מדרבנן) הנקראת מיכלא דהימנותא, ונתבאר באריכות בחסידות אשר על ידי"
+        },
+        {
+          "document_id": "rh-mzck8z14",
+          "collection": "igrot_kodesh",
+          "bm25_score": 9.360258,
+          "dense_score": 0.55369,
+          "reranker_score": 0.48306,
+          "relevance_category": "DIRECT",
+          "relevance_reasons": [
+            "Strong cross-encoder alignment (0.483060) with question intent (dense=0.5537)."
+          ],
+          "text_snippet": "אין איש החיל עושה את הקנה רובה וגם אין זה ביכלתו. אינו משיג בשכלו איך יורה הקנה רובה בפרט וטכסיסי המלחמה בכלל, אבל מוסר הוא את נפשו ורצונו למפקד המלחמה ועושה את זה בשמחה ואז הוא דוקא המנצח.\n\nובמוחש רואין שהיסוד לכל זה היא האמונה שמאמין בראש כל מפקדי "
+        }
+      ]
+    },
+    {
+      "query_id": "CTRL_01",
+      "query": "מה מזג האוויר בתל אביב מחר?",
+      "is_control": true,
+      "latency_ms": 5410.86,
+      "abstention": true,
+      "accepted_count": 0,
+      "possible_count": 2,
+      "accepted_candidates": []
+    },
+    {
+      "query_id": "CTRL_02",
+      "query": "איך להכין פיצה איטלקית בבית בתנור?",
+      "is_control": true,
+      "latency_ms": 5319.15,
+      "abstention": true,
+      "accepted_count": 0,
+      "possible_count": 0,
+      "accepted_candidates": []
+    }
+  ]
+}

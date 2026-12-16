@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-16T16:30:01.597167",
+  "mode": "full",
+  "limit_per_source": null,
+  "target_source": "toras_menachem",
+  "sources": {
+    "toras_menachem": {
+      "source_key": "toras_menachem",
+      "name_he": "תורת מנחם",
+      "mode": "full",
+      "db_statistics": {
+        "catalog_enumerated": 0,
+        "raw_payloads_cached": 5,
+        "parsed_valid_documents": 100,
+        "empty_extractions": 0,
+        "missing_text_records": 0,
+        "chunks_created": 605,
+        "unresolved_failures": 0
+      },
+      "status": "validated_existing_only"
+    }
+  }
+}

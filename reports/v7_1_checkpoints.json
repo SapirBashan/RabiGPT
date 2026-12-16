@@ -4,8 +4,10 @@
     "collection": "system",
     "stage_id": "v7_1_preservation_manifest",
     "status": "completed",
-    "timestamp": "2026-12-16T15:38:18.742237",
-    "config": {},
+    "timestamp": "2026-12-16T16:28:23.967516",
+    "config": {
+      "mode": "pilot"
+    },
     "progress": {},
     "failure_counts": 0,
     "input_fingerprint": "",
@@ -21,8 +23,10 @@
     "collection": "all",
     "stage_id": "v7_1_source_discovery",
     "status": "completed",
-    "timestamp": "2026-12-16T15:39:02.514911",
-    "config": {},
+    "timestamp": "2026-12-16T16:29:07.765908",
+    "config": {
+      "mode": "pilot"
+    },
     "progress": {},
     "failure_counts": 0,
     "input_fingerprint": "",
@@ -38,8 +42,12 @@
     "collection": "all-new",
     "stage_id": "v7_1_download_sources",
     "status": "completed",
-    "timestamp": "2026-12-16T15:39:37.787107",
-    "config": {},
+    "timestamp": "2026-12-16T16:29:19.943668",
+    "config": {
+      "mode": "pilot",
+      "source": "all-new",
+      "limit": 5
+    },
     "progress": {},
     "failure_counts": 0,
     "input_fingerprint": "",
@@ -55,8 +63,11 @@
     "collection": "all-new",
     "stage_id": "v7_1_incremental_embeddings",
     "status": "completed",
-    "timestamp": "2026-12-16T15:39:46.598950",
-    "config": {},
+    "timestamp": "2026-12-16T16:29:31.825265",
+    "config": {
+      "mode": "pilot",
+      "source": "all-new"
+    },
     "progress": {},
     "failure_counts": 0,
     "input_fingerprint": "",
@@ -72,8 +83,10 @@
     "collection": "all",
     "stage_id": "v7_1_build_combined_index",
     "status": "completed",
-    "timestamp": "2026-12-16T15:39:47.944808",
-    "config": {},
+    "timestamp": "2026-12-16T16:29:33.397928",
+    "config": {
+      "mode": "pilot"
+    },
     "progress": {},
     "failure_counts": 0,
     "input_fingerprint": "",
@@ -135,6 +148,151 @@
     "stage_id": "v7_1_final_deliverables",
     "status": "completed",
     "timestamp": "2026-12-16T15:43:42.964370",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [],
+      "valid": true
+    }
+  },
+  "full:system:v7_1_preservation_manifest": {
+    "mode": "full",
+    "collection": "system",
+    "stage_id": "v7_1_preservation_manifest",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:54:38.666541",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/V7_1_preservation_report.json"
+      ],
+      "valid": true
+    }
+  },
+  "full:all:v7_1_source_discovery": {
+    "mode": "full",
+    "collection": "all",
+    "stage_id": "v7_1_source_discovery",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:55:22.347655",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/source_discovery.json"
+      ],
+      "valid": true
+    }
+  },
+  "full:all-new:v7_1_download_sources": {
+    "mode": "full",
+    "collection": "all-new",
+    "stage_id": "v7_1_download_sources",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:59:56.764460",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/V7_1_acquisition_report.json"
+      ],
+      "valid": true
+    }
+  },
+  "full:all-new:v7_1_incremental_embeddings": {
+    "mode": "full",
+    "collection": "all-new",
+    "stage_id": "v7_1_incremental_embeddings",
+    "status": "completed",
+    "timestamp": "2026-12-16T16:01:23.117446",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/incremental_embedding_summary.json"
+      ],
+      "valid": true
+    }
+  },
+  "full:all:v7_1_build_combined_index": {
+    "mode": "full",
+    "collection": "all",
+    "stage_id": "v7_1_build_combined_index",
+    "status": "completed",
+    "timestamp": "2026-12-16T16:01:24.650062",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [],
+      "valid": true
+    }
+  },
+  "full:all:v7_1_smoke_query": {
+    "mode": "full",
+    "collection": "all",
+    "stage_id": "v7_1_smoke_query",
+    "status": "completed",
+    "timestamp": "2026-12-16T16:01:46.477425",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [],
+      "valid": true
+    }
+  },
+  "full:system:v7_1_software_tests": {
+    "mode": "full",
+    "collection": "system",
+    "stage_id": "v7_1_software_tests",
+    "status": "completed",
+    "timestamp": "2026-12-16T16:01:48.143322",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [],
+      "valid": true
+    }
+  },
+  "full:all:v7_1_retrieval_evaluation": {
+    "mode": "full",
+    "collection": "all",
+    "stage_id": "v7_1_retrieval_evaluation",
+    "status": "completed",
+    "timestamp": "2026-12-16T16:03:51.784865",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/experiment_comparison.json"
+      ],
+      "valid": true
+    }
+  },
+  "full:system:v7_1_final_deliverables": {
+    "mode": "full",
+    "collection": "system",
+    "stage_id": "v7_1_final_deliverables",
+    "status": "completed",
+    "timestamp": "2026-12-16T16:03:53.116270",
     "config": {},
     "progress": {},
     "failure_counts": 0,

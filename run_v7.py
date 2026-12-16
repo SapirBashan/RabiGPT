@@ -63,10 +63,17 @@ def execute_stage(
     stage_id: str,
     desc: str,
     command: list,
-    required_artifacts: list = None
+    required_artifacts: list = None,
+    config: dict = None,
+    input_fingerprint: str = None
 ) -> bool:
     """Runs a stage respecting mode-aware checkpoints and validating required artifacts."""
-    if ckpt_mgr.is_completed(mode, collection, stage_id, required_artifacts=required_artifacts):
+    if ckpt_mgr.is_completed(
+        mode, collection, stage_id,
+        required_artifacts=required_artifacts,
+        config=config,
+        input_fingerprint=input_fingerprint
+    ):
         log.info("[CHECKPOINT SKIP] Stage '%s:%s:%s' (%s) already completed and validated.", mode, collection, stage_id, desc)
         return True
 
@@ -78,7 +85,7 @@ def execute_stage(
     ret = subprocess.call(command)
     if ret != 0:
         log.error("Stage '%s:%s:%s' failed with exit code %d.", mode, collection, stage_id, ret)
-        ckpt_mgr.record_checkpoint(mode, collection, stage_id, status="failed", failure_counts=1)
+        ckpt_mgr.record_checkpoint(mode, collection, stage_id, status="failed", failure_counts=1, config=config)
         return False
 
     # Validate output artifacts
@@ -87,7 +94,7 @@ def execute_stage(
             p = Path(art)
             if not p.exists() or p.stat().st_size == 0:
                 log.error("Output artifact %s is missing or empty after stage completion!", p)
-                ckpt_mgr.record_checkpoint(mode, collection, stage_id, status="incomplete", failure_counts=1)
+                ckpt_mgr.record_checkpoint(mode, collection, stage_id, status="incomplete", failure_counts=1, config=config)
                 return False
 
     elapsed = round(time.time() - t0, 1)
@@ -97,6 +104,8 @@ def execute_stage(
         collection=collection,
         stage_id=stage_id,
         status="completed",
+        config=config,
+        input_fingerprint=input_fingerprint or "",
         artifacts_verified=[str(a) for a in (required_artifacts or [])]
     )
     return True
@@ -107,6 +116,7 @@ def main():
     parser.add_argument("--pilot", action="store_true", help="Execute safe pilot acquisition (5 docs/source)")
     parser.add_argument("--full", action="store_true", help="Execute full multi-source acquisition and indexing")
     parser.add_argument("--source", default="all-new", help="Specific collection to process (default: all-new)")
+    parser.add_argument("--limit", type=int, default=5, help="Document limit per source in pilot mode (default: 5)")
     args = parser.parse_args()
 
     if not args.pilot and not args.full:
@@ -129,7 +139,8 @@ def main():
         ckpt_mgr, mode, "system", "v7_1_preservation_manifest",
         "Record and verify baseline preservation manifest",
         [py, "create_v7_1_preservation_manifest.py"],
-        required_artifacts=[Path("reports/V7_1_preservation_report.json")]
+        required_artifacts=[Path("reports/V7_1_preservation_report.json")],
+        config={"mode": mode}
     ): sys.exit(1)
 
     # Step 2: Source Discovery
@@ -137,22 +148,24 @@ def main():
         ckpt_mgr, mode, "all", "v7_1_source_discovery",
         "Discover and inspect live ChassidusHub source catalogs",
         [py, "main.py", "--stage", "discover-sources"],
-        required_artifacts=[Path("reports/source_discovery.json")]
+        required_artifacts=[Path("reports/source_discovery.json")],
+        config={"mode": mode}
     ): sys.exit(1)
 
-    # Step 3: Resumable Acquisition (Pilot limit=5 vs Full limit=None)
+    # Step 3: Resumable Acquisition (Pilot limit vs Full unlimited)
     download_cmd = [py, "main.py", "--stage", "download-sources", "--source", args.source]
     if args.pilot:
-        download_cmd.extend(["--limit-per-source", "5"])
+        download_cmd.extend(["--acquisition-mode", "pilot", "--limit-per-source", str(args.limit)])
     else:
-        # Full mode uses genuine catalog enumeration without pilot limit
-        download_cmd.extend(["--limit-per-source", "100"])
+        # Full mode has no document limit
+        download_cmd.extend(["--acquisition-mode", "full"])
 
     if not execute_stage(
         ckpt_mgr, mode, args.source, "v7_1_download_sources",
         f"Acquire texts for {args.source} (Mode: {mode})",
         download_cmd,
-        required_artifacts=[Path("reports/V7_1_acquisition_report.json")]
+        required_artifacts=[Path("reports/V7_1_acquisition_report.json")],
+        config={"mode": mode, "source": args.source, "limit": args.limit if args.pilot else None}
     ): sys.exit(1)
 
     # Step 4: Incremental Embeddings
@@ -160,14 +173,16 @@ def main():
         ckpt_mgr, mode, args.source, "v7_1_incremental_embeddings",
         f"Generate BGE-M3 embeddings incrementally for new passages in {args.source}",
         [py, "main.py", "--stage", "build-incremental", "--source", args.source, "--ml"],
-        required_artifacts=[Path("reports/incremental_embedding_summary.json")]
+        required_artifacts=[Path("reports/incremental_embedding_summary.json")],
+        config={"mode": mode, "source": args.source}
     ): sys.exit(1)
 
     # Step 5: Build Combined Index
     if not execute_stage(
         ckpt_mgr, mode, "all", "v7_1_build_combined_index",
         "Build and validate unified cross-collection active index",
-        [py, "main.py", "--stage", "build-combined-index", "--ml"]
+        [py, "main.py", "--stage", "build-combined-index", "--ml"],
+        config={"mode": mode}
     ): sys.exit(1)
 
     # Step 6: Smoke Query Test

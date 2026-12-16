@@ -28,7 +28,8 @@ def main():
                                       "ask-v7","interactive-v7","evaluate-v7","report-v7"],default="all")
     p.add_argument("--ml",action="store_true",help="Use isolated ML environment for neural translation/semantic indexing")
     p.add_argument("--source",default="all",help="Target collection source (all, all-new, igrot_kodesh, toras_menachem, etc.)")
-    p.add_argument("--limit-per-source",type=int,default=5,help="Document limit per source for downloads")
+    p.add_argument("--acquisition-mode",choices=["pilot","full"],default=None,help="Explicit acquisition mode: pilot (limited) or full (unlimited)")
+    p.add_argument("--limit-per-source",type=int,default=None,help="Document limit per source for downloads (applied in pilot mode)")
     p.add_argument("--question",default="חכמת התכונה")
     p.add_argument("--top-k",type=int,default=3,help="Number of accepted results to retrieve")
     p.add_argument("--show-full",action="store_true",help="Display the complete retrieved letters")
@@ -88,9 +89,11 @@ def main():
         return 0
     if args.stage=="download-sources":
         import download_sources
+        acq_mode = args.acquisition_mode or ("pilot" if args.limit_per_source is not None else "full")
+        limit = args.limit_per_source if acq_mode == "pilot" else None
         download_sources.run_multi_source_acquisition(
-            mode="pilot" if args.limit_per_source else "full",
-            limit_per_source=args.limit_per_source,
+            mode=acq_mode,
+            limit_per_source=limit,
             target_source=args.source
         )
         return 0

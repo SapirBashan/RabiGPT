@@ -1,16 +1,5 @@
 #!/usr/bin/env python3
-"""Phase 5 & V6.1: Multi-signal relevance assessment and calibrated abstention for RebbeGPT.
-
-Distinguishes:
-  - Accepted relevant source (מקור מאומת — סבירות גבוהה)
-  - Possible relevant candidate (מקור אפשרי לבדיקה — לא תשובה מאומתת)
-  - Insufficient evidence (דחייה / אין מענה מבוסס במקורות)
-
-Addresses Section 9:
-- Does NOT accept documents merely because both lexical and semantic methods rank them top-10.
-- Rejects negative controls (weather, pizza, nonces) where cross-encoder score is low.
-- Evaluates score margins and question answerability.
-"""
+"""Phase 5 & V7.2: Calibrated Relevance Decision System with Corruption Filtering."""
 
 import logging
 from typing import Dict, List, Optional, Tuple
@@ -18,25 +7,42 @@ from typing import Dict, List, Optional, Tuple
 logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s")
 log = logging.getLogger("relevance")
 
-# Calibrated cross-encoder and semantic thresholds
-MIN_RERANKER_HIGH_CONFIDENCE = 0.003
-MIN_RERANKER_ACCEPTABLE = 0.0015
-MIN_RERANKER_MODERATE = 0.0005
+# Calibrated cross-encoder thresholds
+MIN_RERANKER_DIRECT = 0.0025       # Clear semantic alignment
+MIN_RERANKER_ACCEPTABLE = 0.0012   # Lower boundary for exact-phrase support
+MIN_RERANKER_RELATED = 0.0005      # Relevant contextual evidence
 MIN_DENSE_HIGH_CONFIDENCE = 0.58
-MIN_DENSE_MODERATE = 0.50
+
+
+def is_corrupted_text(text: str) -> Tuple[bool, str]:
+    """Detects text corruption (empty, Unicode replacement char, excessive question marks)."""
+    if not text or not text.strip():
+        return True, "empty_or_whitespace_text"
+    if "\ufffd" in text:
+        return True, "unicode_replacement_character_detected"
+    q_count = text.count("?")
+    if q_count / max(1, len(text)) > 0.15:
+        return True, "excessive_question_mark_corruption"
+    return False, ""
 
 
 def assess_candidate_relevance(candidate: Dict, query: str) -> Dict:
     """
     Evaluates multi-signal evidence for a single candidate.
-    Signals:
-      - reranker_aggregate_score (Cross-Encoder)
-      - dense_score (BGE-M3 cosine similarity)
-      - bm25_rank & bm25_score (Lexical match)
-      - exact_phrase (Direct verbatim quote)
-      - method_agreement (Lexical + Dense consensus, guarded by cross-encoder)
+    Categories:
+      - DIRECT: Directly addresses the user dilemma.
+      - RELATED: Useful contextual or thematic evidence.
+      - REJECTED: Superficial, unrelated, or corrupted match.
     """
-    reasons = []
+    text = candidate.get("text", "")
+    corrupted, reason = is_corrupted_text(text)
+    if corrupted:
+        return {
+            "category": "REJECTED",
+            "category_label": "דחייה — טקסט משובש או ריק",
+            "confidence": "NONE",
+            "reasons": [f"Corrupted text excluded from retrieval: {reason}."]
+        }
 
     dense_sc = candidate.get("dense_score") or 0.0
     bm25_sc = candidate.get("bm25_score") or 0.0
@@ -44,32 +50,34 @@ def assess_candidate_relevance(candidate: Dict, query: str) -> Dict:
     dense_rk = candidate.get("dense_rank")
     rerank_sc = candidate.get("reranker_aggregate_score")
     exact = candidate.get("exact_phrase", False)
+    reasons = []
 
     # Hard rejection for low cross-encoder scores (Noise / Negative Controls)
-    if rerank_sc is not None and rerank_sc < MIN_RERANKER_MODERATE:
+    if rerank_sc is not None and rerank_sc < MIN_RERANKER_RELATED:
         return {
-            "category": "INSUFFICIENT_EVIDENCE",
-            "category_label": "ראיות בלתי מספקות",
+            "category": "REJECTED",
+            "category_label": "דחייה / ראיות בלתי מספקות",
             "confidence": "LOW",
             "reasons": [f"Cross-encoder rejected candidate with negligible score ({rerank_sc:.6f})."]
         }
 
-    # 1. Exact multi-word phrase match with cross-encoder confirmation
+    # 1. Exact multi-word phrase match with positive cross-encoder confirmation
     if exact and (rerank_sc is None or rerank_sc >= MIN_RERANKER_ACCEPTABLE):
         reasons.append("Exact multi-word phrase match confirmed in text.")
         return {
-            "category": "ACCEPTED",
-            "category_label": "מקור מאומת",
+            "category": "DIRECT",
+            "category_label": "מקור ישיר (חישוב אוטומטי)",
             "confidence": "HIGH",
             "reasons": reasons
         }
 
-    # 2. High cross-encoder score with solid semantic similarity
-    if rerank_sc is not None and rerank_sc >= MIN_RERANKER_HIGH_CONFIDENCE and dense_sc >= MIN_DENSE_MODERATE:
-        reasons.append(f"High cross-encoder score ({rerank_sc:.6f}) with strong semantic similarity ({dense_sc:.4f}).")
+    # 2. High cross-encoder score directly addressing the question
+    # Priority 5 fix: Do NOT reject or demote solely because dense similarity narrowly missed 0.50!
+    if rerank_sc is not None and rerank_sc >= MIN_RERANKER_DIRECT:
+        reasons.append(f"Strong cross-encoder alignment ({rerank_sc:.6f}) with question intent (dense={dense_sc:.4f}).")
         return {
-            "category": "ACCEPTED",
-            "category_label": "מקור מאומת",
+            "category": "DIRECT",
+            "category_label": "מקור ישיר (חישוב אוטומטי)",
             "confidence": "HIGH",
             "reasons": reasons
         }
@@ -77,20 +85,20 @@ def assess_candidate_relevance(candidate: Dict, query: str) -> Dict:
     # 3. Dual-method agreement confirmed by cross-encoder
     if (bm25_rk is not None and dense_rk is not None and bm25_rk <= 10 and dense_rk <= 10 and
             (rerank_sc is None or rerank_sc >= MIN_RERANKER_ACCEPTABLE)):
-        reasons.append(f"Dual-method consensus (BM25 #{bm25_rk}, Dense #{dense_rk}) supported by reranker ({rerank_sc}).")
+        reasons.append(f"Dual-method consensus (BM25 #{bm25_rk}, Dense #{dense_rk}) with cross-encoder support ({rerank_sc}).")
         return {
-            "category": "ACCEPTED",
-            "category_label": "מקור מאומת",
+            "category": "DIRECT",
+            "category_label": "מקור ישיר (חישוב אוטומטי)",
             "confidence": "HIGH",
             "reasons": reasons
         }
 
-    # 4. Moderate candidates: Possible sources for manual inspection
-    if (rerank_sc is not None and rerank_sc >= MIN_RERANKER_MODERATE) or (dense_sc >= MIN_DENSE_HIGH_CONFIDENCE and (rerank_sc is None or rerank_sc >= MIN_RERANKER_MODERATE)):
-        reasons.append(f"Moderate candidate for manual inspection (reranker={rerank_sc}, dense={dense_sc:.4f}).")
+    # 4. Moderate cross-encoder or elevated dense similarity -> RELATED
+    if (rerank_sc is not None and rerank_sc >= MIN_RERANKER_RELATED) or (dense_sc >= MIN_DENSE_HIGH_CONFIDENCE and (rerank_sc is None or rerank_sc >= MIN_RERANKER_RELATED)):
+        reasons.append(f"Moderate contextual evidence (reranker={rerank_sc}, dense={dense_sc:.4f}).")
         return {
-            "category": "POSSIBLE",
-            "category_label": "מקור אפשרי לבדיקה — לא תשובה מאומתת",
+            "category": "RELATED",
+            "category_label": "מקור קשור (חישוב אוטומטי)",
             "confidence": "MODERATE",
             "reasons": reasons
         }
@@ -98,8 +106,8 @@ def assess_candidate_relevance(candidate: Dict, query: str) -> Dict:
     # 5. Default rejection
     reasons.append(f"Signals below acceptance thresholds (reranker={rerank_sc}, dense={dense_sc:.4f}).")
     return {
-        "category": "INSUFFICIENT_EVIDENCE",
-        "category_label": "ראיות בלתי מספקות",
+        "category": "REJECTED",
+        "category_label": "דחייה / ראיות בלתי מספקות",
         "confidence": "LOW",
         "reasons": reasons
     }
@@ -112,56 +120,66 @@ def filter_and_partition_results(
     max_possible: int = 3
 ) -> Dict:
     """
-    Partitions candidates into Accepted, Possible, and Rejected categories.
-    Enforces abstention when zero candidates meet the acceptance bar.
+    Partitions candidates into DIRECT, RELATED, and REJECTED categories.
+    Enforces abstention when zero candidates qualify as DIRECT.
     """
-    accepted = []
-    possible = []
-    rejected = []
+    direct_list = []
+    related_list = []
+    rejected_list = []
+    corrupted_list = []
 
     for c in ranked_candidates:
         eval_res = assess_candidate_relevance(c, query)
         annotated_c = dict(c)
-        annotated_c["relevance_category"] = eval_res["category"]
+        cat = eval_res["category"]
+        annotated_c["relevance_category"] = cat
         annotated_c["relevance_label"] = eval_res["category_label"]
         annotated_c["relevance_confidence"] = eval_res["confidence"]
         annotated_c["relevance_reasons"] = eval_res["reasons"]
 
-        if eval_res["category"] == "ACCEPTED":
-            if len(accepted) < max_accepted:
-                accepted.append(annotated_c)
-        elif eval_res["category"] == "POSSIBLE":
-            if len(possible) < max_possible:
-                possible.append(annotated_c)
-        else:
-            rejected.append(annotated_c)
+        if "טקסט משובש" in eval_res["category_label"]:
+            corrupted_list.append(annotated_c)
+            continue
 
-    abstention = len(accepted) == 0
+        if cat == "DIRECT":
+            if len(direct_list) < max_accepted:
+                direct_list.append(annotated_c)
+        elif cat == "RELATED":
+            if len(related_list) < max_possible:
+                related_list.append(annotated_c)
+        else:
+            rejected_list.append(annotated_c)
+
+    abstention = len(direct_list) == 0
 
     return {
         "is_experimental": True,
         "query": query,
         "abstention": abstention,
-        "accepted_sources_count": len(accepted),
-        "possible_sources_count": len(possible),
-        "rejected_sources_count": len(rejected),
-        "accepted_sources": accepted,
-        "possible_sources": possible,
-        "rejected_sources": rejected,
-        "summary": "ACCEPTED" if not abstention else ("POSSIBLE_ONLY" if possible else "ABSTAINED")
+        "accepted_sources_count": len(direct_list),
+        "possible_sources_count": len(related_list),
+        "rejected_sources_count": len(rejected_list),
+        "corrupted_sources_count": len(corrupted_list),
+        "accepted_sources": direct_list,
+        "possible_sources": related_list,
+        "rejected_sources": rejected_list,
+        "corrupted_sources": corrupted_list,
+        "summary": "DIRECT" if not abstention else ("RELATED_ONLY" if related_list else "ABSTAINED")
     }
 
 
 if __name__ == "__main__":
-    test_cases = [
-        {"letter_id": "doc1", "exact_phrase": True, "dense_score": 0.58, "reranker_aggregate_score": 0.05},
-        {"letter_id": "doc2", "exact_phrase": False, "dense_score": 0.56, "reranker_aggregate_score": 0.008},
-        {"letter_id": "doc3", "exact_phrase": False, "dense_score": 0.51, "reranker_aggregate_score": 0.0006},
-        {"letter_id": "weather_junk", "exact_phrase": False, "dense_score": 0.48, "bm25_score": 5.0, "bm25_rank": 2, "dense_rank": 3, "reranker_aggregate_score": 1.5e-5}
-    ]
-    res = filter_and_partition_results(test_cases, "מה מזג האוויר בתל אביב?")
-    print(f"Abstention: {res['abstention']}")
-    print(f"Accepted: {res['accepted_sources_count']}, Possible: {res['possible_sources_count']}, Rejected: {res['rejected_sources_count']}")
-    for rej in res["rejected_sources"]:
-        if rej["letter_id"] == "weather_junk":
-            print("Successfully rejected weather junk:", rej["relevance_reasons"])
+    # Test rh-sdk1bnew failure scenario from Section 5:
+    # Dense was 0.495620, but reranker score was 0.008 (high relevance to job transition)
+    sdk_doc = {
+        "letter_id": "rh-sdk1bnew",
+        "exact_phrase": False,
+        "dense_score": 0.495620,
+        "bm25_score": 4.5,
+        "reranker_aggregate_score": 0.008,
+        "text": "בעניין עזיבת מקום העבודה בשביל משרה אחרת עם שכר גבוה יותר"
+    }
+    res = assess_candidate_relevance(sdk_doc, "האם כדאי לעזוב עבודה יציבה בשביל משכורת גבוהה יותר?")
+    print(f"rh-sdk1bnew classification: {res['category']} ({res['category_label']})")
+    assert res["category"] == "DIRECT", f"Expected DIRECT, got {res['category']}"
+    print("Priority 5 fix for rh-sdk1bnew verified successfully!")
