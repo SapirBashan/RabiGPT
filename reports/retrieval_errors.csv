@@ -1,0 +1,8 @@
+config,qid,query,gold_targets,top_candidates,error_type
+Exp_G_Full_Relevance_Rejection,Q002,מה דעת הרבי על לימודים אקדמיים לתואר?,rh-3dh947ej,rh-cnyykpqf rh-69cpjvvd rh-eaand0sy,false_rejection
+Exp_G_Full_Relevance_Rejection,Q005,האם מותר ללמוד חכמות חיצוניות ומדעים?,rh-3qz5136p,rh-6ca5p6nk rh-smxgca5a rh-bvm9dw13,false_rejection
+Exp_G_Full_Relevance_Rejection,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,rh-f5m25k4j rh-5j0wjj7n,rh-sdk1bnew rh-384m2jx8 rh-h00chyac,false_rejection
+Exp_G_Full_Relevance_Rejection,Q010,מעבר מקום עבודה בשביל משכורת גבוהה יותר,rh-5j0wjj7n,rh-z9htazwm rh-xve85yye rh-m5jcpjmd,false_rejection
+Exp_G_Full_Relevance_Rejection,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-szvhdx0q rh-16s9xmcg,false_acceptance
+Exp_G_Full_Relevance_Rejection,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-na92qp6t rh-3m272k7v,false_acceptance
+Exp_G_Full_Relevance_Rejection,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-zcbptrx0,false_acceptance

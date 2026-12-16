@@ -1,0 +1,856 @@
+{
+  "timestamp": "2026-12-16T14:02:07.782666",
+  "benchmark_size": 50,
+  "records": [
+    {
+      "chunk_id": "rh-bxvm85sr:50:630",
+      "letter_id": "rh-bxvm85sr",
+      "source_language": "yi",
+      "original_text": "איך בין געווען צופרידן צו לייענען אייער בריף פון ד' תבא, אין וועלכען איר שרייבט אז אייער מאן שי' פילט זיך בעסער אין געזונט, און אייער זון... שי' האט ארויסגעהאלפען אין געשעפט, און איך האף אז איר וועט קענען אנזאגען מיר בשורוות טובות פון אייך און פון אלע אייערע.\n\nעס האט מיך געפרייט צו לייענען אין אייער",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-w308gx4f:907:914",
+      "letter_id": "rh-w308gx4f",
+      "source_language": "und",
+      "original_text": "* * *\n\n",
+      "translation_status": "review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-8tej9yqz:5095:5994",
+      "letter_id": "rh-8tej9yqz",
+      "source_language": "yi",
+      "original_text": "מען אמאל זיג-זאגען, אבער ווען מען טראכט זיך אריין אין דאס אלץ אויבען געזאגטע, און מען וויל ניט זיך אליין אפנארן, פארלייגט מען זיך אויף דעם, אז די צאל זיג-זאגען זאל ווערן קלענער און זעלטענער, וואס דענסטמאל - קומט מען צו צום ציל וואס השם-יתברך האט געשטעלט פאר יעדער מענטשן, און פאר יעדן אידן ספיציעל, א",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-4dme8pr6:43:871",
+      "letter_id": "rh-4dme8pr6",
+      "source_language": "yi",
+      "original_text": "צו די אנקומענדע טעג פון י\"ב וי\"ג תמוז, גאולת כ\"ק מו\"ח אדמו\"ר זצוקללה\"ה נבג\"מ זי\"ע, וגאולתנו ופדות נפשנו, ווי עס איז באוואוסט דער ביאור אין דעם, אז ווען מען הויבט אויף די קאפ איז בדרך ממילא ווערט דער גאנצער גוף אפילו די פיס אויך דערהויבען:\n\nזאל השי\"ת העלפען אז עס זאלען פארקלענערט און דאן אראפגענומען ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-0gfwe292:44:804",
+      "letter_id": "rh-0gfwe292",
+      "source_language": "yi",
+      "original_text": "במענה על מכתבו מי\"ד מ\"ח והקודם לו, בם כותב אודות מצב \"עסקנות\" חב\"ד במקצועות שונים - ולאמר דבר בשם אומרו, הנה מורגל בפי הרה\"ח כו' וכו' הר\"ש שי' הלוי לעוויטין, אז ווען מען געפינט אפילו גוטע תירוצים, איז בפועל וועט פון דעם גארניט צוקומען. וה\"ה בנדון דידן. וכמש\"כ כ\"פ, כי לדידי אין נפק\"מ כ\"כ מי האשם ומי ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-5xw065d4:1298:1744",
+      "letter_id": "rh-5xw065d4",
+      "source_language": "yi",
+      "original_text": "זיכער היט אפ אייער פרוי תחי' דעם גוטען מנהג פון אידישע טעכטער צו געבען פאר צדקת רבי מאיר בעל הנס, יעדער מאל פאר ליכט צינדען ערב שבת און ערב יום טוב, און איר דארפט אנזאגען איר, שטריינג צו אפהיטען גיין מיט א צוגעדעקטער קאפ, איך האף אז איר ביידע וועט אויספאלגען דאס אויבענדערמאנטע וועט איר מיר קענען אנז",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-89zbn33x:345:568",
+      "letter_id": "rh-89zbn33x",
+      "source_language": "yi",
+      "original_text": "כן מזכיר הרה\"ג וכו' העכט שי' שיש לו עתה איזה דרך לכנוס לעסק, יהי רצון שיהי' בהצלחה ויקוים בו מה שהגיד כ\"ק מו\"ח אדמו\"ר בשם כ\"ק אדמו\"ר הזקן, בעל התניא והשו\"ע, דער אויבערשטער גיט אידן גשמיות און אידן מאכן פון גשמיות רוחניות.\n\n",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-q9sk4ttq:2029:2368",
+      "letter_id": "rh-q9sk4ttq",
+      "source_language": "yi",
+      "original_text": "דעריבער איז צו האָפן, אַז אין די דאָזיגע סגולה-טעג וועט זיך יעדער איינער און איינע אָפּרופן און קומען צו הילף דעם מוסד \"אהלי תורה\" אין דער פולסטער מאָס, אין איינקלאַנג מיט דער מצוה פון וספרתם לכם, וואָס דורכדעם ברענגט מען אַריין ליכטיקייט און לויטערקייט אין אייגענעם לעבן, אין אַלע בני-בית שיחיו, און",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-tsdh4nrm:101:886",
+      "letter_id": "rh-tsdh4nrm",
+      "source_language": "yi",
+      "original_text": "מסתם וועט איר דא זיין אויף פסח אי\"ה, ווען איך וועל האבן דעם פארגעניגערן מיט אייך דורכצושמועסן זיך בארוכה פערזענליך. איך האף, אז אייער פאמיליע שיחיו וועלן זיך גוט איינארדנען אויף פסח, און איך ווינש זיי א כשרן און פרייליכן יום-טוב.\n\nעס וואונדערט מיר וואס די געלט פון מר זאקס שי' איז נאך ניט אנגעקומען. ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-z8dqrwke:781:1238",
+      "letter_id": "rh-z8dqrwke",
+      "source_language": "yi",
+      "original_text": "וואס איר שרייבט, וועגען באזוכען זומער א ליובאוויטשער ישיבה, און אויך וועגען דעם בחור, וואס ליידער, לעצטענס, פירט ער זיך ניט אויף ווי געהעריג, און אפשר וועט ער אויך וועלען באזוכען אין די זומער חדשים, אין א ישיבה,\n\nדארפט איר זיך פארבינדען מיט דער ישיבה, ואוו איר זייט געווען, ד.ה. ישיבה לוד, וואס דורך ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-gvw9qmqj:274:715",
+      "letter_id": "rh-gvw9qmqj",
+      "source_language": "yi",
+      "original_text": "לויט אייער בקשה געפרעגט בא כ\"ק מו\"ח אדמו\"ר שליט\"א זיין מיינונג בנוגע מלחמה מיט רוסלאנד איצט. ער האלט עס איז איצט העכסט ניט ווארשיינליך, נאר מען שרעקט דעם עולם דערמיט.\n\nזיכער וועט אייך אינטערעסירען צו וויסן אז בהתועדות חג הגאולה האט כ\"ק מו\"ח אד\"ש געדרעפטעט תמימים יונגעלייט און תלמידים אויף אייניגע וו",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-rkpwkqrr:1416:1562",
+      "letter_id": "rh-rkpwkqrr",
+      "source_language": "und",
+      "original_text": "ז) ישלח (זאקאזנאיע אם אפשר) חמשים עקז' ספרנו ח\"א ישר ע\"פ האדרעס (ויודיענו יום השילוח): Escuelu Beth - Jacob montviduo 2317 constitucion uruguay.\n\n",
+      "translation_status": "review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-xzg1b4f8:893:1132",
+      "letter_id": "rh-xzg1b4f8",
+      "source_language": "yi",
+      "original_text": "דעריבער מוז זיך יעדער איינער אנשטרענגען צו נעמען א וואס גרעסערן אנטייל אין דער ארבעט און אויך משדפיע זיין אויף פריינט און באקאנטע צו האבן א חלק אין דער ארבעט, וואס דורך דעם עפנט מען צנורות צו מקבל זיין די ג-טליכע ברכות בגשמיות וברוחניות.\n\n",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-j15zn8qt:952:1553",
+      "letter_id": "rh-j15zn8qt",
+      "source_language": "yi",
+      "original_text": "מסתם ווייסט איר די מנהגים ווי מ'פירט זיך ווען מ'גייט אויפן בית החיים אויף קברי אבות, זיין אין וואסער בו ביום, טרינקען פארן גיין, אבער ניט עסן, וכו'.\n\nבנוגע צו א תיקון וואס איר בעט און אויך א באווא[ר]עניש אויף להבא, איז די ערשטע זאך דארף מען אויפהערן טראכטן וועגן דעם ענין, ווארום דער טראכטן אליין ברע",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-ybkj4jdm:979:1243",
+      "letter_id": "rh-ybkj4jdm",
+      "source_language": "yi",
+      "original_text": "געוויס האט איר איינטייל גענומען אין דער התועדות פון יום הבהיר י\"ט כסלו, און וועט אויך באטייליגען זיך אין דער התועדות פון יום ההילולא של כ\"ק מו\"ח אדמו\"ר זצוקללה\"ה נבג\"מ זי\"ע דעם קומענדען יו\"ד שבט הבא עלינו ועל כל ישראל לטובה, און השי\"ת זאל אייך אלעמען מצליח זיין.\n\n",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-pm2118w9:2212:2306",
+      "letter_id": "rh-pm2118w9",
+      "source_language": "yi",
+      "original_text": "ביישטיין געבענטשט צו ווערן פון דעם אויבערשטן אין אלץ וואס מען נויטיגט זיך בגשמיות וברוחניות.\n\n",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-rw0b4b8s:708:773",
+      "letter_id": "rh-rw0b4b8s",
+      "source_language": "yi",
+      "original_text": "דעם שווער שליט\"א האבן מיר ניט דערציילט דערווייל וועגן דעם אלעס.\n\n",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-2ggz5rse:2270:2729",
+      "letter_id": "rh-2ggz5rse",
+      "source_language": "yi",
+      "original_text": "עס איז דעריבער מיין בקשה און פעסטע האָפ[נ]ונג, אַז אַלע עסקנים און פריינט פון די דאָזיגע מוסדות פון חינוך הבנות על טהרת הקודש וועלן טאָן אַלץ וואָס עס איז פון זיי אָפּהענגיק, אַז די יערלעכע אונטערנעמונג און אַלע פעולות פון בית רבקה אַ גאַנץ יאָר זאָלן זיין בהצלחה גדולה, און דער זכות זאָל ביישטיין אַ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-21svj7ka:45:817",
+      "letter_id": "rh-21svj7ka",
+      "source_language": "yi",
+      "original_text": "איך האב באקומען אייער בריף פון ה' אד\"ר, און עס איז ריכטיג ווי איר שרייבט אז צו זיין אויף א חתונה בא א קינד איז דאס א גרויסער פארגעניגען און מען ווארט דאך אויף דעם פילע יארען, און דעריבער האב איך געשריבען אין מיין פאריגען בריף, אז וויבאלד דאס איז א גלייכע זאך וועט זיכער השי\"ת געבען אויף די הוצאות ווע",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-q9sk4ttq:135:934",
+      "letter_id": "rh-q9sk4ttq",
+      "source_language": "yi",
+      "original_text": "דער חודש אייר – וואָס אין דעם עלפטן טאָג פון דעם חודש קומט פאָר די יערלעכע מסיבה פאַר דעם מוסד חינוך על טהרת הקודש \"אהלי תורה\" – צייכנט זיך אויס פון אַלע אַנדערע חדשים דערמיט וואָס יעדער טאָג פון דעם חודש האָט די מצוה פון ספירת העומר.\n\nדער ענין פון ספירת העומר, ווי אונזערע חכמים ז\"ל דערציילן, האָט ז",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-3bp0q5ds:86:907",
+      "letter_id": "rh-3bp0q5ds",
+      "source_language": "yi",
+      "original_text": "אין ענטפער אוף אייער בריף פון ט\"ז אייר און דעם פריערדיקן, האט שוין הרה\"ח אי\"א נו\"נ עוסק בצ\"צ הרחמ\"א שי' חדקוב איבערגעגעבן מיין מיינונג, אז אויב די ידיעה דורך הרב ספעקטאר שי' איז א זיכערע, גיין אין דעם ביז טויזנט פונט, און מיין טעם איז, וויבאלד אז צווישנצייט וועט דורכגיין צווי חדשים, איז היינטיגע ציי",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-0espcb3v:1011:1700",
+      "letter_id": "rh-0espcb3v",
+      "source_language": "yi",
+      "original_text": "וכל המענות והתירוצים על זה אשר כללותם הוא שישנו מקום שהוא גרוע עוד יותר ושבכל אחד מענינים הנ\"ל יש מי האשם בזה ובמילא לא עלי צריכה להיות הטענה וכו' וכו', הנה דבר ברור שהתלמידים והתלמידות אינם אשמים בכל זה, ודבר ברור ג\"כ אשר חיים כולכם היום הוא ע\"י ואתם הדבקים בה' אלקיכם, ודבר ברור ג\"כ שהדבקות בה\"א הו",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-9y7df7sx:212:756",
+      "letter_id": "rh-9y7df7sx",
+      "source_language": "yi",
+      "original_text": "עס האט מיר געפרייט צו באקומען די ידיעה וועגן דער פארשטייענדער פייערונג, ביום א', ט\"ו כסלו, הבע\"ל. דער אויבערשטער זאל העלפן, אז עס זאל זיין בשעה טובה ומוצלחת, און אז די נייע שול זאל דינען סיי אלס בית-כנסת און סיי אלס בית-מדרש - וואו קדושה און באגייסטערונג קומען צום פולן אויסדרוק, סיי אין דאוונען מיט ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-qby54vh0:1381:2021",
+      "letter_id": "rh-qby54vh0",
+      "source_language": "yi",
+      "original_text": "- אין אנדערע ווערטער, דורך דעם וואס אידען אנערקענען דעם תכלית בריאת האדם, וואס איז לויטן אויסשפראך פון דער משנה, אני נבראתי לשמש את קוני, אז אלע זאכען זאלען זיין עבודת השם, בכל דרכיך דעהו, דורך דעם זיינען זיי כהנים,\n\nאון בא מתנות כהונה איז דאך א כלל - ווי געזאגט אין סיום פון דער סדרה - אז עס דארף זי",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-stawb01f:46:614",
+      "letter_id": "rh-stawb01f",
+      "source_language": "yi",
+      "original_text": "צו דעם שבועות און יובילעי נומער פון \"חבר\" וויל איך דא שרייבען א פאר ווערטער.\n\nדער יום-טוב וואס האט זיין נאמען \"שבועות\" ווייל \"שבעה שבועות תספר לך\" - זיבן וואכען זאלסטו ציילען איז גראדע דעם טאג פון יום-טוב אליין ציילט מען ניט. די אלע טעג ביז עם אבער מוז מען ציילען און דאן ערשט איז יום-טוב. און וואס ד",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-9wjmrmfr:1117:2008",
+      "letter_id": "rh-9wjmrmfr",
+      "source_language": "yi",
+      "original_text": "בנוגע צו אייער עצם פארשלאג אז הרב ר' שמואל רהיין זאל מאכן א רייזע אהערצו, איז לויט ווי ער שרייבט מיר זיין געזונט צושטאנד, רעכן איך אז דער טילטול הדרך און די ענדערונג פון געוואוינהייט, עסן און טרינקען און אלגעמיינעם לעבנס שטייגער, ווי אויך די אויפרעקונג (כאטש אפילו מתוך שמחה) וואלט געווען פאר אים צופ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-vj9rvhv2:861:1521",
+      "letter_id": "rh-vj9rvhv2",
+      "source_language": "yi",
+      "original_text": "צו דער עצם פראגע, וואס איר האט שוועריקייטען, אין אייער איצטיקען ארט, איז נעמענדיק אין באטראכט, אז דער מוסד איז לפי ערך נאך א נייער, איז קיין וואונדער וואס מ'טרעפט אן אויף שוועריקייטען, און במילא ווירקט דאס אויף די באקוועמליכקייטען אין וועלכע עס נויטיקען זיך די וועלכע זיינען אין מוסד, אבער ס'איז קיין",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-8grhp7gb:1959:1966",
+      "letter_id": "rh-8grhp7gb",
+      "source_language": "und",
+      "original_text": "* * *\n\n",
+      "translation_status": "review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-qby54vh0:104:957",
+      "letter_id": "rh-qby54vh0",
+      "source_language": "yi",
+      "original_text": "איך בין געווען צופרידען צו הערען אז איר וועט זעהן משתדל זיין זיך און באטייליגען זיך אין דער איינארדענונג און באיי זיין די התועדות שבת ראש חדש תמוז פרשת קרח הבע\"ל אין דער ביהכ\"נ אנשי ליובאוויטש, און זיכער וועט איר איבערגעבען גרוס אויך צו אלע איינטיילנעמער אין דער התועדות, וואס זיכער וועט גערעט ווערען",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-dhs5zw2q:253:380",
+      "letter_id": "rh-dhs5zw2q",
+      "source_language": "yi",
+      "original_text": "ובנוגע לשאלתו עוד הפעם ע\"ד ההעתקה, שאומרים לו שיש סכנת נפש ח\"ו באי ההעתקה, דער שווער האט זייער ניט האלט געהאט אזוינע גוזמאות,\n\n",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-1ezzqg6f:45:945",
+      "letter_id": "rh-1ezzqg6f",
+      "source_language": "yi",
+      "original_text": "איך האב באקומען אייער בריף פון כ' תמוז מיט דאס בייגעלייגטע, און איר דארפט גארניט איבערטראכטען ווארום אלע בריף וואס זיינען אדרעסירט אויף מיין נאמען עפען איך זיי אליין, און זעלבסט פארשטענדליך אז ווען דער וואס שרייבט וויל ניט אז אויסער מיר זאל עמיצער זעהען דעם בריף, ווערט דאס אויך געטאן, און אזוי איז א",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-8vh90wxa:41:903",
+      "letter_id": "rh-8vh90wxa",
+      "source_language": "yi",
+      "original_text": "נאך א ליינגערן שוויגען איז אנגעקומען אייער בריף פון ב' ניסן, פון וועלכען עס איז אויך ניט דייטליך די אורזאך וואס איר האט די גאנצע צייט ניט געלאזט וויסען פון אייער איינארדנונג אין...\n\nוואס איר שרייבט וועגן דער סביבה אין אייער יעצטיקען ארט, אויף וויפיל עס איז ניט ווי די סביבה אין מאנטרעאל, - איז זיכער ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-2qn5ts23:698:1400",
+      "letter_id": "rh-2qn5ts23",
+      "source_language": "yi",
+      "original_text": "והנני בזה להעירו על גודל הענין של אמירת היום תהלים (כפי שנחלק לימי החדש) בכל יום אחר תפלת שחרית, ולהשתדל אשר תפלת ערבית במוצש\"ק תהי' באופן כזה שלא יבואו ח\"ו לגרם חלול ש\"ק, ועל גודל החשיבות שהאבלים ר\"ל הבאים לומר קדיש יניחו ג\"כ תפילין, אשר פעמים רבות זוהי הדרך להרגילם בהנחת תפילין למשך ימי חייהם, וכו",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-5xays24b:120:1012",
+      "letter_id": "rh-5xays24b",
+      "source_language": "yi",
+      "original_text": "הנה בכלל כפי הידיעות בענין ההסתדרות בקנדה בפרנסה גשמית, אינה בנקל כ\"כ, וזה מכבר שכתבתי לאיזה מאנ\"ש מצרפת אשר מהנכון הי' במאד שישתדלו להעתיק ולהסתדר במאראקא (כמובן באחת משני הערים ששם נמצאים מוסדותינו, היינו מעק[נ] אס או קאסאבלאנקא) באוסטרליא או בדרום אמעריקא, אשר כפי הידיעות המתקבלות ובאות משם, אפשר",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-fj9tsth1:924:1574",
+      "letter_id": "rh-fj9tsth1",
+      "source_language": "yi",
+      "original_text": "עס איז באוואוסט, אז דער בעל שם טוב האט אנגעהויבן זיין הייליקע ארבעט, אלס באהעלפער, טראגנדיק אויף די הענט קליינע קינדערלעך אין חדר, און לערנען מיט זיי ברכות, קריאת שמע, אמן, יש\"ר, אד\"ג. גלייכצייטיק האט דער בעל שם טוב אנטפלעקט און געלערנט די טיפסטע און אינערלעכסטע ענינים און תורה און פנימיות התורה, וו",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-etwbz35y:2107:2792",
+      "letter_id": "rh-etwbz35y",
+      "source_language": "yi",
+      "original_text": "פונדעסטוועגן לערנט אונז די תורה, אז מ'זאל ח\"ו ניט פארלירן די האפנונג אויף ריינקייט פון דער נשמה און איר צוגעפאסטקייט צום מענטשליכן אידישן לעבן. נאר מ'דארף איר ארייננעמען אין א ווארימע טעמפעראטור, דאס הייסט אנווארימען מיט דער ווארימקייט פון תורה ומצוות, זי זאל זיך קאכן אין דעם און האבן אין דערויף א ל",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-vwd3dm64:619:1075",
+      "letter_id": "rh-vwd3dm64",
+      "source_language": "yi",
+      "original_text": "געוויס היט איר אפ דעם גוטען מנהג פון אידישע טעכטער, צו געבען אויף צדקה יעדער מאל פאר ליכט צינדען ערב שבת און ערב יום טוב, און עס וואלט געווען א גלייכע זאך אז מען זאל בודק זיין די מזוזות בא אייך אין דירה, אז זיי זאלען זיין אלע כשר'ה ווי דער דין איז, און אויך משתדל זיין איינגעוויינען דעם זון שי' ער זא",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-6x3tay6e:204:1094",
+      "letter_id": "rh-6x3tay6e",
+      "source_language": "yi",
+      "original_text": "מיט צופרידנהייט האב איך באקומען די מיטטיילונג וועגען דער פאראנשטאלטונג פון דעם אויבען געזאגטען באנקעט, פאר דעם צוועק פון באפעסטיגען און אויסברייטערען דעם בית הכנסת ובית המדרש אנשי ליובאוויטש שיקאגא צ אין אלע הינזיכטען.\n\nקומענדיג איצטער פון חג השבועות, זמן מתן תורתנו, וואס אידן האבן מקבל געווען בקדוש",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-qrx3ears:263:967",
+      "letter_id": "rh-qrx3ears",
+      "source_language": "yi",
+      "original_text": "לויט אייער בקשה, וועט מען אייך ביידען מזכיר זיין אויף דעם ציון הק' פון כ\"ק מו\"ח אדמו\"ר זצוקללה\"ה נבג\"מ זי\"ע צום געזונט בעסערונג סיי בגשמיות און סיי ברוחניות, וואס בא אידען גייען גשמיות און רוחניות צוזאמענגענומען, דער אונטערשייד איז נאר, וואס געזונט בגשמיות ביט השם יתברך, און געזונט ברוחניות וויל השם",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-bvpqpz9k:2137:2144",
+      "letter_id": "rh-bvpqpz9k",
+      "source_language": "und",
+      "original_text": "* * *\n\n",
+      "translation_status": "review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-059y690z:546:1301",
+      "letter_id": "rh-059y690z",
+      "source_language": "yi",
+      "original_text": "די מסירות-נפש'דיקע-בפועל-ממש ארבעט פון כ\"ק מו\"ח אדמו\"ר צו אויפהאלטן און פארשפרייטן תורה און מצוות, בפרט אין דעם געביט פון חינוך על טהרת הקדש, איז אייך זיכער באקאנט. דאס איז איינע פון די אייביקע גייסטיקע ירושות וואס דער רבי דער שווער האט איבערגעלאזן פארן כלל ישראל און ספעציעל פאר יעדן מאן און פרוי וו",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-rn562zyq:357:866",
+      "letter_id": "rh-rn562zyq",
+      "source_language": "yi",
+      "original_text": "דער אויבערשטער זאָל אייך בענטשן צוזאַמען מיט אייער פרוי שתחי' – פילע יאָרן צו טאָן אין ענינים פון אידישקייט תורה ומצוות בכלל, ובמיוחד – דורכגענומען מיט חסידישע וואַרעמקייט, מיטן גייסט פון אהבת השם, אהבת התורה און אהבת ישראל, וואָס דאָס ווערט דאָך דורכגעפירט אין חינוך וואָס ווערט געגעבן אין ישיבת תומ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-9c9b9yjq:605:967",
+      "letter_id": "rh-9c9b9yjq",
+      "source_language": "yi",
+      "original_text": "וואס שווערער דער נסיון, אלץ שטארקער דארף זיין די מדה פון אתכפיא (באצווינגען זיך בייצוקומען נסיונות). אויסער דער גרויסער מצוה וואס איז דערביי -פארבונדן, ווירקט די פעולה פון אתכפיא אויף דער אויסבעסערונג און אויסאיידלונג פון דעם \"זיך\". די מדה פון אתכפיא איז זייער טייער ביים אויבערשטן און עפנט אויסערגעו",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-hbgm1e25:636:1158",
+      "letter_id": "rh-hbgm1e25",
+      "source_language": "yi",
+      "original_text": "און בפרט אז ער האט זוכה געווען צו זיין א תלמיד אין דער ישיבה פון מיין שווער כ\"ק אדמו\"ר זצוקללה\"ה נבג\"מ זי\"ע, איז דאך באוואוסט דער פסק דין פון תורתנו הק', אז ענינים פון קדושה תורה ומצות, זיינען אייביגע, און קען ניט גיין פארלארען, און מוזען לאזען א צייכען, וועלכעס ווירקט סוף סוף אויף דעם טאג טעגליכען ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-npwkvj5c:771:894",
+      "letter_id": "rh-npwkvj5c",
+      "source_language": "yi",
+      "original_text": "ואחתום בברכה לזמן העשות בנו ש\"ז שי' בר מצוה (מוסג\"פ מכתב אליו) אז זיי זאלן האבן פון עם אידישן און חסידישן נחת בכל הפרטים.\n\n",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-rkgd8k0y:1176:1181",
+      "letter_id": "rh-rkgd8k0y",
+      "source_language": "und",
+      "original_text": "***\n\n",
+      "translation_status": "review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-9axcv7cg:81:612",
+      "letter_id": "rh-9axcv7cg",
+      "source_language": "yi",
+      "original_text": "אין ענטפער אויף אייער בריף פון יום ב', אין וועלכען איר פרעגט, אזוי ווי אין אייער אומגעבונג זיינען ניט פאראן קיין ארימע לייט, און פון דער אנדער זייט ווילט איר אבער מקיים זיין מצות הצדקה.\n\nא) בכלל אין אזא פאל, גיט מען צדקה און מען לייגט דאס אוועק אין א באזונדער ארט, און דערנאך שיקט מען דאס אפ צו [א] ב",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-pc0vw7sq:44:461",
+      "letter_id": "rh-pc0vw7sq",
+      "source_language": "yi",
+      "original_text": "אין ענטפער אויף אייער בריף פון 92/3, וועלכער איז אנגעקומען מיט א פארשפעטיגונג, אין וועלכען איר שרייבט, אז איר געפינט זיך צווישען חברים, וועלכע זיינען ניט רעליגיעז, און דאס האט געווירקט אויך אויף אייך, וויילע ס'איז שווער צו קעמפען מיט מענשן וועלכע מען באגעגענט זיך אין דער ארבעט וכו', און פרעגט וואס ק",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-ymxq9jp8:738:1042",
+      "letter_id": "rh-ymxq9jp8",
+      "source_language": "yi",
+      "original_text": "ע\"פ סיבה עברתי זה עתה עוה\"פ על מכתבי כהדר\"ג אלי משנות תש\"י-תשי\"ג, ורואה אני אשר בסך הכל יש גם מקום לשביעת רצון במידה ידועה. ומזה דן אני גם על עצמי ודכוותי, אשר אפשר שאם היו רושמים לפני שנים אחדות פרטי המבוקש לעתיד לבוא, הרי הבחינה בזה עתה הייתה מביאה להחלטה, אז דער אויבערשטער איז גאר ניט אזוי שטריינ",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    },
+    {
+      "chunk_id": "rh-pfegb9t6:4403:4977",
+      "letter_id": "rh-pfegb9t6",
+      "source_language": "yi",
+      "original_text": "וחכמים אומרים - די איבעריקע חכמים האבן געהאלטן, אז דער וועג איז א צו שטרענגער פאר אלעמען, ניט פיל קענען די שיטה דורכפירן, האבן זיי גענומען אין באטראכט אויך די חיצוניות, די אויסווייניקסטע פון אידן: עס טרעפט אמאל אז מ' ווערט ח\"ו נכשל, און בפרט \"מזבח הזהב\", וואס איז אפט פארקאכט אין זהב זאכן ביז דאס ברי",
+      "translation_status": "yiddish_review_required",
+      "hebrew_translation": null,
+      "model_used": null,
+      "evaluation_checklist": {
+        "meaning_preserved": null,
+        "names_correct": null,
+        "dates_numbers_correct": null,
+        "negations_preserved": null,
+        "religious_terminology_accurate": null,
+        "no_hallucinations": null
+      }
+    }
+  ]
+}

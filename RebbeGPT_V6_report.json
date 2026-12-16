@@ -1,0 +1,280 @@
+{
+  "project_version": "RebbeGPT V6.0",
+  "execution_timestamp": "2026-12-16T14:22:32.123904",
+  "environment_details": {
+    "python_version": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+    "working_directory": "/home/jupyter/rabiGPT",
+    "disk_space_gb": {
+      "total": 147.4,
+      "used": 63.85,
+      "free": 77.44
+    }
+  },
+  "gpu_details": {
+    "device": "NVIDIA A100-SXM4-40GB",
+    "cuda_available": true,
+    "gpu_vram_gb": 39.49
+  },
+  "corpus_counts": {
+    "total_letters": 10646,
+    "distinct_letter_ids": 10646,
+    "total_passages": 24796,
+    "embedding_rows": 24834,
+    "embedding_dimension": 1024
+  },
+  "models": {
+    "dense_embedding_model": {
+      "name": "BAAI/bge-m3",
+      "version": "v1.0",
+      "license": "Apache-2.0",
+      "role": "Multilingual dense vector similarity (1024-dim)"
+    },
+    "reranker_model": {
+      "name": "BAAI/bge-reranker-v2-m3",
+      "version": "v2.0",
+      "license": "Apache-2.0",
+      "role": "Multilingual cross-encoder passage-query scoring"
+    },
+    "translation_model": {
+      "name": "facebook/m2m100_418M",
+      "version": "418M",
+      "license": "MIT",
+      "role": "Translation into Hebrew for en, fr, de, ru (Yiddish safely quarantined)"
+    }
+  },
+  "translation_statistics": {
+    "original_hebrew": 20123,
+    "machine_translation": 38,
+    "review_required": 637,
+    "yiddish_review_required": 3998
+  },
+  "language_detection_audit": {
+    "previous": {
+      "he": 20123,
+      "de": 11,
+      "pt": 1,
+      "lt": 4,
+      "fr": 9,
+      "und": 636,
+      "yi": 3998,
+      "hr": 1,
+      "en": 8,
+      "es": 1,
+      "sk": 1,
+      "ro": 1,
+      "id": 1,
+      "ru": 1
+    },
+    "proposed": {
+      "he": 19131,
+      "de": 11,
+      "pt": 1,
+      "lt": 4,
+      "fr": 8,
+      "en": 9,
+      "und": 865,
+      "yi": 1779,
+      "mixed": 2982,
+      "hr": 1,
+      "es": 1,
+      "sk": 1,
+      "ro": 1,
+      "id": 1,
+      "ru": 1
+    },
+    "mixed_identified": 2982
+  },
+  "baseline_summary_v5": {
+    "dense_min": 0.62,
+    "known_failures_reproduced": [
+      "astronomy_riga: BM25 #2, Dense #1 (0.589) rejected by DENSE_MIN 0.62",
+      "job_change_salary: All 3 candidate letters rejected by DENSE_MIN 0.62"
+    ]
+  },
+  "experimental_results_summary": [
+    {
+      "config_name": "Exp_A_BM25_Only",
+      "queries_evaluated": 20,
+      "recall_at_1": 0.125,
+      "recall_at_3": 0.375,
+      "recall_at_5": 0.375,
+      "recall_at_10": 0.375,
+      "precision_at_1": 0.125,
+      "precision_at_3": 0.125,
+      "precision_at_5": 0.075,
+      "precision_at_10": 0.0375,
+      "mrr_at_5": 0.25,
+      "mrr_at_10": 0.25,
+      "ndcg_at_3": 0.2827,
+      "ndcg_at_5": 0.2827,
+      "ndcg_at_10": 0.2827,
+      "negative_control_false_acceptance_rate": 0.75,
+      "positive_query_false_rejection_rate": 0.625,
+      "latency_avg_ms": 3481.06,
+      "latency_median_ms": 3373.68,
+      "latency_p95_ms": 4839.51,
+      "peak_gpu_vram_gb": 4.24
+    },
+    {
+      "config_name": "Exp_B_Dense_Only",
+      "queries_evaluated": 20,
+      "recall_at_1": 0.4375,
+      "recall_at_3": 0.625,
+      "recall_at_5": 0.625,
+      "recall_at_10": 0.625,
+      "precision_at_1": 0.5,
+      "precision_at_3": 0.25,
+      "precision_at_5": 0.15,
+      "precision_at_10": 0.075,
+      "mrr_at_5": 0.5625,
+      "mrr_at_10": 0.5625,
+      "ndcg_at_3": 0.5789,
+      "ndcg_at_5": 0.5789,
+      "ndcg_at_10": 0.5789,
+      "negative_control_false_acceptance_rate": 1.0,
+      "positive_query_false_rejection_rate": 0.375,
+      "latency_avg_ms": 3481.41,
+      "latency_median_ms": 3346.59,
+      "latency_p95_ms": 4962.89,
+      "peak_gpu_vram_gb": 4.24
+    },
+    {
+      "config_name": "Exp_C_Hybrid_RRF",
+      "queries_evaluated": 20,
+      "recall_at_1": 0.375,
+      "recall_at_3": 0.5,
+      "recall_at_5": 0.5625,
+      "recall_at_10": 0.625,
+      "precision_at_1": 0.375,
+      "precision_at_3": 0.1667,
+      "precision_at_5": 0.125,
+      "precision_at_10": 0.075,
+      "mrr_at_5": 0.4479,
+      "mrr_at_10": 0.4479,
+      "ndcg_at_3": 0.4375,
+      "ndcg_at_5": 0.4799,
+      "ndcg_at_10": 0.4949,
+      "negative_control_false_acceptance_rate": 1.0,
+      "positive_query_false_rejection_rate": 0.375,
+      "latency_avg_ms": 3485.95,
+      "latency_median_ms": 3361.58,
+      "latency_p95_ms": 5000.66,
+      "peak_gpu_vram_gb": 4.24
+    },
+    {
+      "config_name": "Exp_D_Hybrid_Expansion",
+      "queries_evaluated": 20,
+      "recall_at_1": 0.5,
+      "recall_at_3": 0.5,
+      "recall_at_5": 0.5,
+      "recall_at_10": 0.625,
+      "precision_at_1": 0.5,
+      "precision_at_3": 0.1667,
+      "precision_at_5": 0.1,
+      "precision_at_10": 0.075,
+      "mrr_at_5": 0.5,
+      "mrr_at_10": 0.5208,
+      "ndcg_at_3": 0.5,
+      "ndcg_at_5": 0.5,
+      "ndcg_at_10": 0.5484,
+      "negative_control_false_acceptance_rate": 1.0,
+      "positive_query_false_rejection_rate": 0.375,
+      "latency_avg_ms": 3506.84,
+      "latency_median_ms": 3340.06,
+      "latency_p95_ms": 5088.23,
+      "peak_gpu_vram_gb": 4.24
+    },
+    {
+      "config_name": "Exp_E_Hybrid_Reranker",
+      "queries_evaluated": 20,
+      "recall_at_1": 0.5,
+      "recall_at_3": 0.5,
+      "recall_at_5": 0.5,
+      "recall_at_10": 0.5,
+      "precision_at_1": 0.5,
+      "precision_at_3": 0.1667,
+      "precision_at_5": 0.1,
+      "precision_at_10": 0.05,
+      "mrr_at_5": 0.5,
+      "mrr_at_10": 0.5,
+      "ndcg_at_3": 0.5,
+      "ndcg_at_5": 0.5,
+      "ndcg_at_10": 0.5,
+      "negative_control_false_acceptance_rate": 1.0,
+      "positive_query_false_rejection_rate": 0.5,
+      "latency_avg_ms": 3974.55,
+      "latency_median_ms": 3877.37,
+      "latency_p95_ms": 5536.71,
+      "peak_gpu_vram_gb": 4.53
+    },
+    {
+      "config_name": "Exp_F_Full_Pipeline",
+      "queries_evaluated": 20,
+      "recall_at_1": 0.5,
+      "recall_at_3": 0.5,
+      "recall_at_5": 0.5,
+      "recall_at_10": 0.5,
+      "precision_at_1": 0.5,
+      "precision_at_3": 0.1667,
+      "precision_at_5": 0.1,
+      "precision_at_10": 0.05,
+      "mrr_at_5": 0.5,
+      "mrr_at_10": 0.5,
+      "ndcg_at_3": 0.5,
+      "ndcg_at_5": 0.5,
+      "ndcg_at_10": 0.5,
+      "negative_control_false_acceptance_rate": 1.0,
+      "positive_query_false_rejection_rate": 0.5,
+      "latency_avg_ms": 3983.28,
+      "latency_median_ms": 3835.15,
+      "latency_p95_ms": 5457.21,
+      "peak_gpu_vram_gb": 4.53
+    },
+    {
+      "config_name": "Exp_G_Full_Relevance_Rejection",
+      "queries_evaluated": 20,
+      "recall_at_1": 0.5,
+      "recall_at_3": 0.5,
+      "recall_at_5": 0.5,
+      "recall_at_10": 0.5,
+      "precision_at_1": 0.5,
+      "precision_at_3": 0.1667,
+      "precision_at_5": 0.1,
+      "precision_at_10": 0.05,
+      "mrr_at_5": 0.5,
+      "mrr_at_10": 0.5,
+      "ndcg_at_3": 0.5,
+      "ndcg_at_5": 0.5,
+      "ndcg_at_10": 0.5,
+      "negative_control_false_acceptance_rate": 0.25,
+      "positive_query_false_rejection_rate": 0.5,
+      "latency_avg_ms": 4004.37,
+      "latency_median_ms": 3906.83,
+      "latency_p95_ms": 5613.3,
+      "peak_gpu_vram_gb": 4.53
+    }
+  ],
+  "benchmark_summary": {
+    "total_questions": 100,
+    "dev_split": 57,
+    "test_split": 43,
+    "verified_benchmark_questions": 5,
+    "provisional_benchmark_questions": 95
+  },
+  "test_results": {
+    "test_suite": "test_v6.py",
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0
+  },
+  "known_limitations": [
+    "Yiddish automatic translation requires fine-tuned domain models or verified human translations; M2M100 is unsuitable for rabbinic Yiddish and is safely bypassed.",
+    "Benchmark contains 100 questions but full multi-annotator relevance judgments remain provisional for non-control queries outside the core verified set.",
+    "Historical rabbinic abbreviations and homographs require continuous dictionary expansion."
+  ],
+  "recommended_next_steps": [
+    "Engage domain experts to complete the blind relevance grading in benchmark_review.csv.",
+    "Curate a rabbinic Yiddish parallel translation corpus for localized fine-tuning.",
+    "Implement generative LLM synthesis (Phase 14) constrained strictly to the top retrieved authentic letter excerpts."
+  ]
+}

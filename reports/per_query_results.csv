@@ -1,0 +1,141 @@
+config,qid,query,is_control,latency_ms,top_retrieved,gold_targets,gold_hit_top3
+Exp_A_BM25_Only,Q001,האם כדאי ללמוד לתואר שני באוניברסיטה?,False,3763.84,rh-ef8czg7f rh-5vjpwkm7 rh-e4d2xgs1,rh-3dh947ej,False
+Exp_A_BM25_Only,Q002,מה דעת הרבי על לימודים אקדמיים לתואר?,False,4771.31,rh-zr6pqxfn rh-j509m9sz rh-1dp1ktwr,rh-3dh947ej,False
+Exp_A_BM25_Only,Q005,האם מותר ללמוד חכמות חיצוניות ומדעים?,False,3117.13,rh-3ysq159p rh-hxtcxtpd rh-ebpj6m9b,rh-3qz5136p,False
+Exp_A_BM25_Only,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,False,4203.59,rh-f2cvqvh2 rh-fetyvqdc rh-y5dx7wab,rh-5j0wjj7n rh-f5m25k4j,False
+Exp_A_BM25_Only,Q010,מעבר מקום עבודה בשביל משכורת גבוהה יותר,False,3917.69,rh-zcbptrx0 rh-zx5mn38k rh-8xm716wk,rh-5j0wjj7n,False
+Exp_A_BM25_Only,Q041,"חכמת התכונה אצל הרמב""ם והאסטרונומיה",False,3215.24,rh-sm1wa097 rh-3qz5136p rh-smxgca5a,rh-3qz5136p,True
+Exp_A_BM25_Only,Q042,"באיזו איגרת מריגה שאל הרבי על חכמת התכונה אצל הרמב""ם?",False,4839.51,rh-3qz5136p rh-sm1wa097 rh-a15dtr7h,rh-3qz5136p,True
+Exp_A_BM25_Only,Q088,שאלת חכמת התכונה ותנועת גרמי השמיים,False,3184.27,rh-e9rp2pyf rh-3qz5136p rh-zmz2zcax,rh-3qz5136p,True
+Exp_A_BM25_Only,Q089,מה יהיה מזג האוויר בתל אביב מחר?,True,3450.43,rh-16s9xmcg rh-ve5t8697 rh-n0tg7vmg,NONE,False
+Exp_A_BM25_Only,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,True,3512.63,rh-hzmss0ch rh-e7g8j9f7 rh-m1xtrn96,NONE,False
+Exp_A_BM25_Only,Q091,תוצאות משחק הכדורגל אתמול בערב,True,2985.57,rh-0z7ackpd rh-4bp7bp7k rh-2t8cp957,NONE,False
+Exp_A_BM25_Only,Q092,איך להכין פיצה איטלקית בבית בתנור?,True,3373.68,rh-zcbptrx0 rh-ykgnvxcx rh-jsxw88gm,NONE,False
+Exp_A_BM25_Only,Q093,מחירי הדלק והנפט בעולם היום,True,3395.6,rh-0taxs41p rh-9syxnwyw rh-4a9w6wt2,NONE,False
+Exp_A_BM25_Only,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,True,3289.67,rh-6nqnaxyp rh-sxj497t3 rh-bkbj4e9s,NONE,False
+Exp_A_BM25_Only,Q095,טיסות זולות ללונדון ופריז בקיץ,True,2922.44,rh-y6xef587 rh-sev2xz8y rh-qa42fqk9,NONE,False
+Exp_A_BM25_Only,Q096,הוראות התקנה של מערכת הפעלה לינוקס,True,4087.54,rh-ptr0mfdf rh-6fg775t0 rh-ghg9w0cx,NONE,False
+Exp_A_BM25_Only,Q097,חדשות טכנולוגיה ובינה מלאכותית,True,3133.56,rh-57hxkfmy rh-183jgb0a rh-htm01h7h,NONE,False
+Exp_A_BM25_Only,Q098,zyxwvq fzkwpq blort grmph,True,2800.65,,NONE,False
+Exp_A_BM25_Only,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,True,2852.52,,NONE,False
+Exp_A_BM25_Only,Q100,qwertyuiop asdfghjkl zxcvbnm,True,2804.27,,NONE,False
+Exp_B_Dense_Only,Q001,האם כדאי ללמוד לתואר שני באוניברסיטה?,False,3346.59,rh-3dh947ej rh-6v493g3w rh-kwenye55,rh-3dh947ej,True
+Exp_B_Dense_Only,Q002,מה דעת הרבי על לימודים אקדמיים לתואר?,False,4962.89,rh-xsx0gxet rh-4q1fygfv rh-6cc3hy9f,rh-3dh947ej,False
+Exp_B_Dense_Only,Q005,האם מותר ללמוד חכמות חיצוניות ומדעים?,False,3180.34,rh-6ca5p6nk rh-smxgca5a rh-nwwb2mbt,rh-3qz5136p,False
+Exp_B_Dense_Only,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,False,4216.9,rh-5j0wjj7n rh-f5m25k4j rh-fd83rsh8,rh-5j0wjj7n rh-f5m25k4j,True
+Exp_B_Dense_Only,Q010,מעבר מקום עבודה בשביל משכורת גבוהה יותר,False,4008.04,rh-t81m5bvx rh-81katj23 rh-69dpr3wn,rh-5j0wjj7n,False
+Exp_B_Dense_Only,Q041,"חכמת התכונה אצל הרמב""ם והאסטרונומיה",False,3228.19,rh-3qz5136p rh-smxgca5a rh-dfcwn5a8,rh-3qz5136p,True
+Exp_B_Dense_Only,Q042,"באיזו איגרת מריגה שאל הרבי על חכמת התכונה אצל הרמב""ם?",False,4906.71,rh-3qz5136p rh-sg3sxed7 rh-pkpsvemx,rh-3qz5136p,True
+Exp_B_Dense_Only,Q088,שאלת חכמת התכונה ותנועת גרמי השמיים,False,2980.93,rh-tr7mjq0q rh-3qz5136p rh-0gch9dt0,rh-3qz5136p,True
+Exp_B_Dense_Only,Q089,מה יהיה מזג האוויר בתל אביב מחר?,True,3640.07,rh-na92qp6t rh-3m272k7v rh-ctazers1,NONE,False
+Exp_B_Dense_Only,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,True,3524.94,rh-na92qp6t rh-3m272k7v rh-frezpgsm,NONE,False
+Exp_B_Dense_Only,Q091,תוצאות משחק הכדורגל אתמול בערב,True,2958.45,rh-8yg1v08m rh-th9dtbqe rh-0j63ee5d,NONE,False
+Exp_B_Dense_Only,Q092,איך להכין פיצה איטלקית בבית בתנור?,True,3362.85,rh-m5j4461k rh-jf0cfz88 rh-fqztqkrt,NONE,False
+Exp_B_Dense_Only,Q093,מחירי הדלק והנפט בעולם היום,True,3167.94,rh-ca5xkbj1 rh-da6qqpjd rh-rw7zzfrq,NONE,False
+Exp_B_Dense_Only,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,True,3475.12,rh-68ke9tbv rh-17n91jax rh-8twygvj6,NONE,False
+Exp_B_Dense_Only,Q095,טיסות זולות ללונדון ופריז בקיץ,True,2929.01,rh-06dthsq5 rh-9wchx7nz rh-v2mbbxvm,NONE,False
+Exp_B_Dense_Only,Q096,הוראות התקנה של מערכת הפעלה לינוקס,True,4069.9,rh-kykyg6mm rh-9m15d2yq rh-xqjcx5f8,NONE,False
+Exp_B_Dense_Only,Q097,חדשות טכנולוגיה ובינה מלאכותית,True,2916.21,rh-zb7vwwvx rh-6p84n03y rh-fg3q0mbb,NONE,False
+Exp_B_Dense_Only,Q098,zyxwvq fzkwpq blort grmph,True,3012.57,rh-pqppfsg2 rh-tyh9tpre rh-ctvk4y0c,NONE,False
+Exp_B_Dense_Only,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,True,2883.98,rh-ecf3zt3h rh-dz7xhmck rh-3jesn6ek,NONE,False
+Exp_B_Dense_Only,Q100,qwertyuiop asdfghjkl zxcvbnm,True,2856.48,rh-008p0ehv rh-vmkpeke2 rh-42z28tpj,NONE,False
+Exp_C_Hybrid_RRF,Q001,האם כדאי ללמוד לתואר שני באוניברסיטה?,False,3368.85,rh-kenm7qf5 rh-b66t7mw9 rh-3dh947ej,rh-3dh947ej,True
+Exp_C_Hybrid_RRF,Q002,מה דעת הרבי על לימודים אקדמיים לתואר?,False,5000.66,rh-kyctd3qp rh-xsx0gxet rh-zr6pqxfn,rh-3dh947ej,False
+Exp_C_Hybrid_RRF,Q005,האם מותר ללמוד חכמות חיצוניות ומדעים?,False,3166.35,rh-smxgca5a rh-6ca5p6nk rh-ebpj6m9b,rh-3qz5136p,False
+Exp_C_Hybrid_RRF,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,False,4244.17,rh-h00chyac rh-fetyvqdc rh-b66t7mw9,rh-5j0wjj7n rh-f5m25k4j,False
+Exp_C_Hybrid_RRF,Q010,מעבר מקום עבודה בשביל משכורת גבוהה יותר,False,3794.34,rh-32yvyybn rh-t81m5bvx rh-zcbptrx0,rh-5j0wjj7n,False
+Exp_C_Hybrid_RRF,Q041,"חכמת התכונה אצל הרמב""ם והאסטרונומיה",False,3434.79,rh-3qz5136p rh-smxgca5a rh-ch2v83xz,rh-3qz5136p,True
+Exp_C_Hybrid_RRF,Q042,"באיזו איגרת מריגה שאל הרבי על חכמת התכונה אצל הרמב""ם?",False,4900.27,rh-3qz5136p rh-ch2v83xz rh-sg3sxed7,rh-3qz5136p,True
+Exp_C_Hybrid_RRF,Q088,שאלת חכמת התכונה ותנועת גרמי השמיים,False,3041.0,rh-3qz5136p rh-0ahasd3x rh-tr7mjq0q,rh-3qz5136p,True
+Exp_C_Hybrid_RRF,Q089,מה יהיה מזג האוויר בתל אביב מחר?,True,3470.09,rh-16s9xmcg rh-szvhdx0q rh-jfs4gt7g,NONE,False
+Exp_C_Hybrid_RRF,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,True,3717.39,rh-e7g8j9f7 rh-frezpgsm rh-na92qp6t,NONE,False
+Exp_C_Hybrid_RRF,Q091,תוצאות משחק הכדורגל אתמול בערב,True,2967.31,rh-8yg1v08m rh-0z7ackpd rh-th9dtbqe,NONE,False
+Exp_C_Hybrid_RRF,Q092,איך להכין פיצה איטלקית בבית בתנור?,True,3361.58,rh-zcbptrx0 rh-m5j4461k rh-jf0cfz88,NONE,False
+Exp_C_Hybrid_RRF,Q093,מחירי הדלק והנפט בעולם היום,True,3151.4,rh-0taxs41p rh-ca5xkbj1 rh-da6qqpjd,NONE,False
+Exp_C_Hybrid_RRF,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,True,3267.73,rh-4w9gk8nh rh-3mpb91tx rh-68ke9tbv,NONE,False
+Exp_C_Hybrid_RRF,Q095,טיסות זולות ללונדון ופריז בקיץ,True,3099.98,rh-e097m2pd rh-19b4q4cr rh-06dthsq5,NONE,False
+Exp_C_Hybrid_RRF,Q096,הוראות התקנה של מערכת הפעלה לינוקס,True,4083.9,rh-kykyg6mm rh-ptr0mfdf rh-9m15d2yq,NONE,False
+Exp_C_Hybrid_RRF,Q097,חדשות טכנולוגיה ובינה מלאכותית,True,2910.53,rh-zb7vwwvx rh-57hxkfmy rh-6p84n03y,NONE,False
+Exp_C_Hybrid_RRF,Q098,zyxwvq fzkwpq blort grmph,True,2850.36,rh-pqppfsg2 rh-tyh9tpre rh-ctvk4y0c,NONE,False
+Exp_C_Hybrid_RRF,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,True,3085.09,rh-ecf3zt3h rh-dz7xhmck rh-3jesn6ek,NONE,False
+Exp_C_Hybrid_RRF,Q100,qwertyuiop asdfghjkl zxcvbnm,True,2803.17,rh-008p0ehv rh-vmkpeke2 rh-42z28tpj,NONE,False
+Exp_D_Hybrid_Expansion,Q001,האם כדאי ללמוד לתואר שני באוניברסיטה?,False,3401.37,rh-3dh947ej rh-eaand0sy rh-6v493g3w,rh-3dh947ej,True
+Exp_D_Hybrid_Expansion,Q002,מה דעת הרבי על לימודים אקדמיים לתואר?,False,4886.46,rh-xsx0gxet rh-qsvm562w rh-4q1fygfv,rh-3dh947ej,False
+Exp_D_Hybrid_Expansion,Q005,האם מותר ללמוד חכמות חיצוניות ומדעים?,False,3340.06,rh-smxgca5a rh-6ca5p6nk rh-ebpj6m9b,rh-3qz5136p,False
+Exp_D_Hybrid_Expansion,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,False,4450.2,rh-h00chyac rh-sdk1bnew rh-fetyvqdc,rh-5j0wjj7n rh-f5m25k4j,False
+Exp_D_Hybrid_Expansion,Q010,מעבר מקום עבודה בשביל משכורת גבוהה יותר,False,3850.73,rh-7gfsdemh rh-32yvyybn rh-t81m5bvx,rh-5j0wjj7n,False
+Exp_D_Hybrid_Expansion,Q041,"חכמת התכונה אצל הרמב""ם והאסטרונומיה",False,3218.32,rh-3qz5136p rh-smxgca5a rh-ch2v83xz,rh-3qz5136p,True
+Exp_D_Hybrid_Expansion,Q042,"באיזו איגרת מריגה שאל הרבי על חכמת התכונה אצל הרמב""ם?",False,5088.23,rh-3qz5136p rh-ch2v83xz rh-sg3sxed7,rh-3qz5136p,True
+Exp_D_Hybrid_Expansion,Q088,שאלת חכמת התכונה ותנועת גרמי השמיים,False,3010.2,rh-3qz5136p rh-0ahasd3x rh-tr7mjq0q,rh-3qz5136p,True
+Exp_D_Hybrid_Expansion,Q089,מה יהיה מזג האוויר בתל אביב מחר?,True,3490.64,rh-16s9xmcg rh-szvhdx0q rh-jfs4gt7g,NONE,False
+Exp_D_Hybrid_Expansion,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,True,3518.4,rh-e7g8j9f7 rh-frezpgsm rh-na92qp6t,NONE,False
+Exp_D_Hybrid_Expansion,Q091,תוצאות משחק הכדורגל אתמול בערב,True,3176.68,rh-8yg1v08m rh-0z7ackpd rh-th9dtbqe,NONE,False
+Exp_D_Hybrid_Expansion,Q092,איך להכין פיצה איטלקית בבית בתנור?,True,3366.2,rh-zcbptrx0 rh-m5j4461k rh-jf0cfz88,NONE,False
+Exp_D_Hybrid_Expansion,Q093,מחירי הדלק והנפט בעולם היום,True,3170.36,rh-0taxs41p rh-ca5xkbj1 rh-da6qqpjd,NONE,False
+Exp_D_Hybrid_Expansion,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,True,3276.19,rh-4w9gk8nh rh-3mpb91tx rh-68ke9tbv,NONE,False
+Exp_D_Hybrid_Expansion,Q095,טיסות זולות ללונדון ופריז בקיץ,True,2934.27,rh-e097m2pd rh-19b4q4cr rh-06dthsq5,NONE,False
+Exp_D_Hybrid_Expansion,Q096,הוראות התקנה של מערכת הפעלה לינוקס,True,4284.62,rh-kykyg6mm rh-ptr0mfdf rh-9m15d2yq,NONE,False
+Exp_D_Hybrid_Expansion,Q097,חדשות טכנולוגיה ובינה מלאכותית,True,2949.72,rh-zb7vwwvx rh-57hxkfmy rh-6p84n03y,NONE,False
+Exp_D_Hybrid_Expansion,Q098,zyxwvq fzkwpq blort grmph,True,2820.65,rh-pqppfsg2 rh-tyh9tpre rh-ctvk4y0c,NONE,False
+Exp_D_Hybrid_Expansion,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,True,2884.25,rh-ecf3zt3h rh-dz7xhmck rh-3jesn6ek,NONE,False
+Exp_D_Hybrid_Expansion,Q100,qwertyuiop asdfghjkl zxcvbnm,True,3019.19,rh-008p0ehv rh-vmkpeke2 rh-42z28tpj,NONE,False
+Exp_E_Hybrid_Reranker,Q001,האם כדאי ללמוד לתואר שני באוניברסיטה?,False,3997.94,rh-3dh947ej rh-ef8czg7f rh-pdtpx0j3,rh-3dh947ej,True
+Exp_E_Hybrid_Reranker,Q002,מה דעת הרבי על לימודים אקדמיים לתואר?,False,5347.94,rh-cnyykpqf rh-69cpjvvd rh-eaand0sy,rh-3dh947ej,False
+Exp_E_Hybrid_Reranker,Q005,האם מותר ללמוד חכמות חיצוניות ומדעים?,False,3741.41,rh-6ca5p6nk rh-smxgca5a rh-bvm9dw13,rh-3qz5136p,False
+Exp_E_Hybrid_Reranker,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,False,4968.17,rh-sdk1bnew rh-384m2jx8 rh-w3p3hd3x,rh-5j0wjj7n rh-f5m25k4j,False
+Exp_E_Hybrid_Reranker,Q010,מעבר מקום עבודה בשביל משכורת גבוהה יותר,False,4349.41,rh-z9htazwm rh-xve85yye rh-m5jcpjmd,rh-5j0wjj7n,False
+Exp_E_Hybrid_Reranker,Q041,"חכמת התכונה אצל הרמב""ם והאסטרונומיה",False,3877.37,rh-3qz5136p rh-e9rp2pyf rh-hcqcaw0s,rh-3qz5136p,True
+Exp_E_Hybrid_Reranker,Q042,"באיזו איגרת מריגה שאל הרבי על חכמת התכונה אצל הרמב""ם?",False,5536.71,rh-3qz5136p rh-sg3sxed7 rh-7gfsdemh,rh-3qz5136p,True
+Exp_E_Hybrid_Reranker,Q088,שאלת חכמת התכונה ותנועת גרמי השמיים,False,3818.84,rh-3qz5136p rh-tr7mjq0q rh-e9rp2pyf,rh-3qz5136p,True
+Exp_E_Hybrid_Reranker,Q089,מה יהיה מזג האוויר בתל אביב מחר?,True,4049.24,rh-na92qp6t rh-3m272k7v rh-jfs4gt7g,NONE,False
+Exp_E_Hybrid_Reranker,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,True,4112.22,rh-na92qp6t rh-3m272k7v rh-e7g8j9f7,NONE,False
+Exp_E_Hybrid_Reranker,Q091,תוצאות משחק הכדורגל אתמול בערב,True,3497.26,rh-89tc4skb rh-0z7ackpd rh-2t8cp957,NONE,False
+Exp_E_Hybrid_Reranker,Q092,איך להכין פיצה איטלקית בבית בתנור?,True,4160.02,rh-kxwge6d6 rh-zcbptrx0 rh-7sh3fe12,NONE,False
+Exp_E_Hybrid_Reranker,Q093,מחירי הדלק והנפט בעולם היום,True,3635.81,rh-6p84n03y rh-4qtdd0s9 rh-0taxs41p,NONE,False
+Exp_E_Hybrid_Reranker,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,True,3787.34,rh-pmax9md8 rh-a230yzfd rh-e1577eg1,NONE,False
+Exp_E_Hybrid_Reranker,Q095,טיסות זולות ללונדון ופריז בקיץ,True,3487.88,rh-cam1417w rh-e0wwbvq3 rh-06dthsq5,NONE,False
+Exp_E_Hybrid_Reranker,Q096,הוראות התקנה של מערכת הפעלה לינוקס,True,4761.31,rh-xqjcx5f8 rh-7s3fcztp rh-0tfj5mc7,NONE,False
+Exp_E_Hybrid_Reranker,Q097,חדשות טכנולוגיה ובינה מלאכותית,True,3367.06,rh-6p84n03y rh-zb7vwwvx rh-57hxkfmy,NONE,False
+Exp_E_Hybrid_Reranker,Q098,zyxwvq fzkwpq blort grmph,True,2833.05,rh-47rdpjga rh-pqppfsg2 rh-0j63ee5d,NONE,False
+Exp_E_Hybrid_Reranker,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,True,3278.8,rh-qama957t rh-e1mn2nfv rh-2wqe8k3g,NONE,False
+Exp_E_Hybrid_Reranker,Q100,qwertyuiop asdfghjkl zxcvbnm,True,2883.16,rh-0j63ee5d rh-pqppfsg2 rh-tyh9tpre,NONE,False
+Exp_F_Full_Pipeline,Q001,האם כדאי ללמוד לתואר שני באוניברסיטה?,False,4101.15,rh-3dh947ej rh-ef8czg7f rh-pdtpx0j3,rh-3dh947ej,True
+Exp_F_Full_Pipeline,Q002,מה דעת הרבי על לימודים אקדמיים לתואר?,False,5436.59,rh-cnyykpqf rh-69cpjvvd rh-eaand0sy,rh-3dh947ej,False
+Exp_F_Full_Pipeline,Q005,האם מותר ללמוד חכמות חיצוניות ומדעים?,False,3762.1,rh-6ca5p6nk rh-smxgca5a rh-bvm9dw13,rh-3qz5136p,False
+Exp_F_Full_Pipeline,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,False,4927.39,rh-sdk1bnew rh-1c6ehb1h rh-384m2jx8,rh-5j0wjj7n rh-f5m25k4j,False
+Exp_F_Full_Pipeline,Q010,מעבר מקום עבודה בשביל משכורת גבוהה יותר,False,4650.57,rh-z9htazwm rh-xve85yye rh-m5jcpjmd,rh-5j0wjj7n,False
+Exp_F_Full_Pipeline,Q041,"חכמת התכונה אצל הרמב""ם והאסטרונומיה",False,3835.15,rh-3qz5136p rh-e9rp2pyf rh-hcqcaw0s,rh-3qz5136p,True
+Exp_F_Full_Pipeline,Q042,"באיזו איגרת מריגה שאל הרבי על חכמת התכונה אצל הרמב""ם?",False,5457.21,rh-3qz5136p rh-sg3sxed7 rh-7gfsdemh,rh-3qz5136p,True
+Exp_F_Full_Pipeline,Q088,שאלת חכמת התכונה ותנועת גרמי השמיים,False,3830.93,rh-3qz5136p rh-tr7mjq0q rh-e9rp2pyf,rh-3qz5136p,True
+Exp_F_Full_Pipeline,Q089,מה יהיה מזג האוויר בתל אביב מחר?,True,3983.22,rh-na92qp6t rh-3m272k7v rh-jfs4gt7g,NONE,False
+Exp_F_Full_Pipeline,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,True,4020.06,rh-na92qp6t rh-3m272k7v rh-e7g8j9f7,NONE,False
+Exp_F_Full_Pipeline,Q091,תוצאות משחק הכדורגל אתמול בערב,True,3450.5,rh-89tc4skb rh-0z7ackpd rh-2t8cp957,NONE,False
+Exp_F_Full_Pipeline,Q092,איך להכין פיצה איטלקית בבית בתנור?,True,3950.73,rh-kxwge6d6 rh-zcbptrx0 rh-7sh3fe12,NONE,False
+Exp_F_Full_Pipeline,Q093,מחירי הדלק והנפט בעולם היום,True,3830.56,rh-6p84n03y rh-4qtdd0s9 rh-0taxs41p,NONE,False
+Exp_F_Full_Pipeline,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,True,3795.82,rh-pmax9md8 rh-a230yzfd rh-e1577eg1,NONE,False
+Exp_F_Full_Pipeline,Q095,טיסות זולות ללונדון ופריז בקיץ,True,3453.94,rh-cam1417w rh-e0wwbvq3 rh-06dthsq5,NONE,False
+Exp_F_Full_Pipeline,Q096,הוראות התקנה של מערכת הפעלה לינוקס,True,4573.4,rh-xqjcx5f8 rh-7s3fcztp rh-0tfj5mc7,NONE,False
+Exp_F_Full_Pipeline,Q097,חדשות טכנולוגיה ובינה מלאכותית,True,3574.23,rh-6p84n03y rh-zb7vwwvx rh-57hxkfmy,NONE,False
+Exp_F_Full_Pipeline,Q098,zyxwvq fzkwpq blort grmph,True,2865.91,rh-47rdpjga rh-pqppfsg2 rh-0j63ee5d,NONE,False
+Exp_F_Full_Pipeline,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,True,3280.81,rh-qama957t rh-e1mn2nfv rh-2wqe8k3g,NONE,False
+Exp_F_Full_Pipeline,Q100,qwertyuiop asdfghjkl zxcvbnm,True,2885.39,rh-0j63ee5d rh-pqppfsg2 rh-tyh9tpre,NONE,False
+Exp_G_Full_Relevance_Rejection,Q001,האם כדאי ללמוד לתואר שני באוניברסיטה?,False,3916.91,rh-3dh947ej,rh-3dh947ej,True
+Exp_G_Full_Relevance_Rejection,Q002,מה דעת הרבי על לימודים אקדמיים לתואר?,False,5613.3,rh-cnyykpqf rh-69cpjvvd rh-eaand0sy,rh-3dh947ej,False
+Exp_G_Full_Relevance_Rejection,Q005,האם מותר ללמוד חכמות חיצוניות ומדעים?,False,3686.8,rh-6ca5p6nk rh-smxgca5a rh-bvm9dw13,rh-3qz5136p,False
+Exp_G_Full_Relevance_Rejection,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,False,4952.63,rh-sdk1bnew rh-384m2jx8 rh-h00chyac,rh-5j0wjj7n rh-f5m25k4j,False
+Exp_G_Full_Relevance_Rejection,Q010,מעבר מקום עבודה בשביל משכורת גבוהה יותר,False,4625.41,rh-z9htazwm rh-xve85yye rh-m5jcpjmd,rh-5j0wjj7n,False
+Exp_G_Full_Relevance_Rejection,Q041,"חכמת התכונה אצל הרמב""ם והאסטרונומיה",False,3901.35,rh-3qz5136p rh-hcqcaw0s rh-8jtmdf8z,rh-3qz5136p,True
+Exp_G_Full_Relevance_Rejection,Q042,"באיזו איגרת מריגה שאל הרבי על חכמת התכונה אצל הרמב""ם?",False,5578.67,rh-3qz5136p rh-sg3sxed7,rh-3qz5136p,True
+Exp_G_Full_Relevance_Rejection,Q088,שאלת חכמת התכונה ותנועת גרמי השמיים,False,3674.25,rh-3qz5136p rh-tr7mjq0q,rh-3qz5136p,True
+Exp_G_Full_Relevance_Rejection,Q089,מה יהיה מזג האוויר בתל אביב מחר?,True,4335.13,rh-szvhdx0q rh-16s9xmcg,NONE,False
+Exp_G_Full_Relevance_Rejection,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,True,4036.42,rh-na92qp6t rh-3m272k7v,NONE,False
+Exp_G_Full_Relevance_Rejection,Q091,תוצאות משחק הכדורגל אתמול בערב,True,3435.83,,NONE,False
+Exp_G_Full_Relevance_Rejection,Q092,איך להכין פיצה איטלקית בבית בתנור?,True,3906.83,rh-zcbptrx0,NONE,False
+Exp_G_Full_Relevance_Rejection,Q093,מחירי הדלק והנפט בעולם היום,True,3730.08,,NONE,False
+Exp_G_Full_Relevance_Rejection,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,True,3976.56,,NONE,False
+Exp_G_Full_Relevance_Rejection,Q095,טיסות זולות ללונדון ופריז בקיץ,True,3512.61,,NONE,False
+Exp_G_Full_Relevance_Rejection,Q096,הוראות התקנה של מערכת הפעלה לינוקס,True,4610.65,,NONE,False
+Exp_G_Full_Relevance_Rejection,Q097,חדשות טכנולוגיה ובינה מלאכותית,True,3362.33,,NONE,False
+Exp_G_Full_Relevance_Rejection,Q098,zyxwvq fzkwpq blort grmph,True,3057.92,,NONE,False
+Exp_G_Full_Relevance_Rejection,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,True,3264.21,,NONE,False
+Exp_G_Full_Relevance_Rejection,Q100,qwertyuiop asdfghjkl zxcvbnm,True,2909.43,,NONE,False

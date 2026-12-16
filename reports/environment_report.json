@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-12-16T14:01:28.268841",
+  "backup_directory": "backups/20261216_140122",
+  "system_info": {
+    "python_version": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+    "working_directory": "/home/jupyter/rabiGPT",
+    "disk_space_gb": {
+      "total": 147.4,
+      "used": 63.85,
+      "free": 77.44
+    }
+  },
+  "ml_environment": {
+    "cuda_available": true,
+    "device_name": "NVIDIA A100-SXM4-40GB",
+    "gpu_vram_gb": 39.49,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "sklearn": "1.6.1",
+      "torch": "2.7.1+cu126",
+      "transformers": "4.51.3",
+      "sentence_transformers": "4.1.0",
+      "sentencepiece": "0.2.0",
+      "langdetect": "installed"
+    }
+  },
+  "dataset_inspection": {
+    "original_letters_count": 10646,
+    "distinct_letter_ids": 10646,
+    "total_passages": 24796,
+    "language_distribution": {
+      "he": 20123,
+      "de": 11,
+      "pt": 1,
+      "lt": 4,
+      "fr": 9,
+      "und": 636,
+      "yi": 3998,
+      "hr": 1,
+      "en": 8,
+      "es": 1,
+      "sk": 1,
+      "ro": 1,
+      "id": 1,
+      "ru": 1
+    },
+    "translation_status_distribution": {
+      "original_hebrew": 20123,
+      "machine_translation": 38,
+      "review_required": 637,
+      "yiddish_review_required": 3998
+    },
+    "active_index": {
+      "key": "e0df412066b85aaa39c34ffa979157fe8f3300ece2af9389dd5a918cdb2ce7cd",
+      "model": "BAAI/bge-m3",
+      "rows": 24834,
+      "dimension": 1024
+    }
+  },
+  "cached_models": [
+    "facebook/m2m100_418M",
+    "BAAI/bge-reranker-v2-m3",
+    "BAAI/bge-m3"
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "timestamp": "2026-12-16T14:02:02.847968",
+  "baseline_version": "V5_production",
+  "parameters": {
+    "mode": "full",
+    "dense_min": 0.62,
+    "embedding_model": "BAAI/bge-m3",
+    "device": "cuda"
+  },
+  "target_id_corpus_verification": {
+    "rh-3qz5136p": {
+      "in_corpus": true,
+      "volume": "1",
+      "letter": "1",
+      "char_length": 974
+    },
+    "rh-3dh947ej": {
+      "in_corpus": true,
+      "volume": "22",
+      "letter": "314",
+      "char_length": 1203
+    },
+    "rh-5j0wjj7n": {
+      "in_corpus": true,
+      "volume": "7",
+      "letter": "248",
+      "char_length": 912
+    },
+    "rh-f5m25k4j": {
+      "in_corpus": true,
+      "volume": "12",
+      "letter": "457",
+      "char_length": 2817
+    },
+    "rh-fd83rsh8": {
+      "in_corpus": true,
+      "volume": "15",
+      "letter": "400",
+      "char_length": 3255
+    }
+  },
+  "query_results": [
+    {
+      "qid": "astronomy_riga",
+      "query": "חכמת התכונה",
+      "query_type": "known_positive",
+      "latency_ms": 6512.55,
+      "targets": {
+        "rh-3qz5136p": {
+          "bm25_rank": 2,
+          "bm25_score": 10.193463,
+          "dense_rank": 1,
+          "dense_score": 0.589288,
+          "prod_hybrid_rank": null,
+          "accepted_by_prod": false
+        }
+      },
+      "production_summary": {
+        "dense_min_threshold": 0.62,
+        "letters_above_dense_threshold": 0,
+        "accepted_count": 0,
+        "top_5_accepted_ids": []
+      },
+      "top20_bm25": [
+        {
+          "id": "rh-e9rp2pyf",
+          "score": 12.045045
+        },
+        {
+          "id": "rh-3qz5136p",
+          "score": 10.193463
+        },
+        {
+          "id": "rh-8jtmdf8z",
+          "score": 8.693848
+        },
+        {
+          "id": "rh-k25ws9mv",
+          "score": 8.502158
+        },
+        {
+          "id": "rh-sm1wa097",
+          "score": 8.332892
+        },
+        {
+          "id": "rh-3j10htbb",
+          "score": 8.161374
+        },
+        {
+          "id": "rh-k60mwmfn",
+          "score": 7.87692
+        },
+        {
+          "id": "rh-y6c2pbbt",
+          "score": 7.619931
+        },
+        {
+          "id": "rh-hcqcaw0s",
+          "score": 7.597562
+        },
+        {
+          "id": "rh-smxgca5a",
+          "score": 7.581256
+        },
+        {
+          "id": "rh-y3d299qk",
+          "score": 7.120556
+        },
+        {
+          "id": "rh-yn2np0q1",
+          "score": 7.030368
+        },
+        {
+          "id": "rh-5ghs28n4",
+          "score": 6.997433
+        },
+        {
+          "id": "rh-1y7qtsvh",
+          "score": 6.91336
+        },
+        {
+          "id": "rh-j6633we3",
+          "score": 6.67611
+        },
+        {
+          "id": "rh-mc6aay21",
+          "score": 6.497101
+        },
+        {
+          "id": "rh-zdnrmzjp",
+          "score": 6.468195
+        },
+        {
+          "id": "rh-ch2v83xz",
+          "score": 6.439545
+        },
+        {
+          "id": "rh-4yw0bp7a",
+          "score": 6.264522
+        },
+        {
+          "id": "rh-dfcwn5a8",
+          "score": 6.219172
+        }
+      ],
+      "top20_dense": [
+        {
+          "id": "rh-3qz5136p",
+          "score": 0.589288
+        },
+        {
+          "id": "rh-dfcwn5a8",
+          "score": 0.522859
+        },
+        {
+          "id": "rh-1y7qtsvh",
+          "score": 0.51153
+        },
+        {
+          "id": "rh-smxgca5a",
+          "score": 0.496372
+        },
+        {
+          "id": "rh-s1xxx3tn",
+          "score": 0.493163
+        },
+        {
+          "id": "rh-ekx98jse",
+          "score": 0.492739
+        },
+        {
+          "id": "rh-yn2np0q1",
+          "score": 0.486921
+        },
+        {
+          "id": "rh-6mjb7zeh",
+          "score": 0.485454
+        },
+        {
+          "id": "rh-1brh8ed1",
+          "score": 0.483347
+        },
+        {
+          "id": "rh-k25ws9mv",
+          "score": 0.482681
+        },
+        {
+          "id": "rh-wxgdh6pz",
+          "score": 0.482075
+        },
+        {
+          "id": "rh-3j10htbb",
+          "score": 0.481803
+        },
+        {
+          "id": "rh-z4qhck5r",
+          "score": 0.481387
+        },
+        {
+          "id": "rh-j6j7ffc0",
+          "score": 0.478329
+        },
+        {
+          "id": "rh-tb025q5f",
+          "score": 0.477962
+        },
+        {
+          "id": "rh-dxyh222x",
+          "score": 0.477569
+        },
+        {
+          "id": "rh-8agebxjt",
+          "score": 0.476581
+        },
+        {
+          "id": "rh-8314ck8q",
+          "score": 0.476373
+        },
+        {
+          "id": "rh-k5agv5cx",
+          "score": 0.475355
+        },
+        {
+          "id": "rh-sv9038ve",
+          "score": 0.475137
+        }
+      ],
+      "top20_prod_hybrid": []
+    },
+    {
+      "qid": "masters_degree",
+      "query": "האם כדאי ללמוד לתואר שני?",
+      "query_type": "known_positive",
+      "latency_ms": 6161.68,
+      "targets": {
+        "rh-3dh947ej": {
+          "bm25_rank": 420,
+          "bm25_score": 4.32412,
+          "dense_rank": 1,
+          "dense_score": 0.6367,
+          "prod_hybrid_rank": 1,
+          "accepted_by_prod": true
+        }
+      },
+      "production_summary": {
+        "dense_min_threshold": 0.62,
+        "letters_above_dense_threshold": 1,
+        "accepted_count": 1,
+        "top_5_accepted_ids": [
+          "rh-3dh947ej"
+        ]
+      },
+      "top20_bm25": [
+        {
+          "id": "rh-5vjpwkm7",
+          "score": 11.1622
+        },
+        {
+          "id": "rh-e4d2xgs1",
+          "score": 11.081237
+        },
+        {
+          "id": "rh-tqgq7j55",
+          "score": 10.981547
+        },
+        {
+          "id": "rh-er5bs08j",
+          "score": 10.39754
+        },
+        {
+          "id": "rh-gkk50588",
+          "score": 10.380224
+        },
+        {
+          "id": "rh-xtq0196s",
+          "score": 10.184523
+        },
+        {
+          "id": "rh-cq1et4j4",
+          "score": 9.91335
+        },
+        {
+          "id": "rh-pdtpx0j3",
+          "score": 9.69399
+        },
+        {
+          "id": "rh-zr6pqxfn",
+          "score": 9.651278
+        },
+        {
+          "id": "rh-6xdm1swx",
+          "score": 9.373748
+        },
+        {
+          "id": "rh-19fa20xw",
+          "score": 9.224608
+        },
+        {
+          "id": "rh-zsphfa51",
+          "score": 8.8765
+        },
+        {
+          "id": "rh-b6s8mcf8",
+          "score": 8.845219
+        },
+        {
+          "id": "rh-h1tv4vh5",
+          "score": 8.815462
+        },
+        {
+          "id": "rh-zj2dbjbh",
+          "score": 8.727471
+        },
+        {
+          "id": "rh-g4195bvh",
+          "score": 8.647958
+        },
+        {
+          "id": "rh-1mbcxmez",
+          "score": 8.624991
+        },
+        {
+          "id": "rh-vwf782tz",
+          "score": 8.454351
+        },
+        {
+          "id": "rh-83cb6xb5",
+          "score": 8.410201
+        },
+        {
+          "id": "rh-s7tc5rmh",
+          "score": 8.401082
+        }
+      ],
+      "top20_dense": [
+        {
+          "id": "rh-3dh947ej",
+          "score": 0.6367
+        },
+        {
+          "id": "rh-6v493g3w",
+          "score": 0.587717
+        },
+        {
+          "id": "rh-7yfeagc3",
+          "score": 0.586709
+        },
+        {
+          "id": "rh-cnyykpqf",
+          "score": 0.574444
+        },
+        {
+          "id": "rh-kwenye55",
+          "score": 0.574394
+        },
+        {
+          "id": "rh-ywbqey29",
+          "score": 0.568488
+        },
+        {
+          "id": "rh-8ynew3jz",
+          "score": 0.563376
+        },
+        {
+          "id": "rh-39s5gv70",
+          "score": 0.560033
+        },
+        {
+          "id": "rh-e9z3ry00",
+          "score": 0.556704
+        },
+        {
+          "id": "rh-6pndy4jr",
+          "score": 0.553333
+        },
+        {
+          "id": "rh-a5wrrvr7",
+          "score": 0.551522
+        },
+        {
+          "id": "rh-x1yzgkzx",
+          "score": 0.550778
+        },
+        {
+          "id": "rh-b66t7mw9",
+          "score": 0.550502
+        },
+        {
+          "id": "rh-nacdmafk",
+          "score": 0.545326
+        },
+        {
+          "id": "rh-mj81hvsc",
+          "score": 0.545101
+        },
+        {
+          "id": "rh-cq1et4j4",
+          "score": 0.544353
+        },
+        {
+          "id": "rh-fzfh6jrb",
+          "score": 0.54356
+        },
+        {
+          "id": "rh-vft95yk1",
+          "score": 0.543234
+        },
+        {
+          "id": "rh-1mnkcjw4",
+          "score": 0.542538
+        },
+        {
+          "id": "rh-44fqs5n2",
+          "score": 0.539512
+        }
+      ],
+      "top20_prod_hybrid": [
+        {
+          "letter_id": "rh-3dh947ej",
+          "bm25": 4.32412,
+          "dense": 0.6367,
+          "rrf": 0.018401
+        }
+      ]
+    },
+    {
+      "qid": "job_change_salary",
+      "query": "האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?",
+      "query_type": "known_positive",
+      "latency_ms": 6307.55,
+      "targets": {
+        "rh-fd83rsh8": {
+          "bm25_rank": 96,
+          "bm25_score": 8.477448,
+          "dense_rank": 3,
+          "dense_score": 0.53586,
+          "prod_hybrid_rank": null,
+          "accepted_by_prod": false
+        },
+        "rh-5j0wjj7n": {
+          "bm25_rank": 491,
+          "bm25_score": 5.735516,
+          "dense_rank": 1,
+          "dense_score": 0.552342,
+          "prod_hybrid_rank": null,
+          "accepted_by_prod": false
+        },
+        "rh-f5m25k4j": {
+          "bm25_rank": 94,
+          "bm25_score": 8.496727,
+          "dense_rank": 2,
+          "dense_score": 0.549304,
+          "prod_hybrid_rank": null,
+          "accepted_by_prod": false
+        }
+      },
+      "production_summary": {
+        "dense_min_threshold": 0.62,
+        "letters_above_dense_threshold": 0,
+        "accepted_count": 0,
+        "top_5_accepted_ids": []
+      },
+      "top20_bm25": [
+        {
+          "id": "rh-f2cvqvh2",
+          "score": 15.341973
+        },
+        {
+          "id": "rh-fetyvqdc",
+          "score": 15.021092
+        },
+        {
+          "id": "rh-y5dx7wab",
+          "score": 14.683845
+        },
+        {
+          "id": "rh-j7nvxq7h",
+          "score": 13.150532
+        },
+        {
+          "id": "rh-er5bs08j",
+          "score": 12.580721
+        },
+        {
+          "id": "rh-h00chyac",
+          "score": 12.570882
+        },
+        {
+          "id": "rh-w3p3hd3x",
+          "score": 12.551137
+        },
+        {
+          "id": "rh-0p70p2hw",
+          "score": 12.339799
+        },
+        {
+          "id": "rh-e4d2xgs1",
+          "score": 12.044243
+        },
+        {
+          "id": "rh-k2ymmcfd",
+          "score": 12.009521
+        },
+        {
+          "id": "rh-6b0dzdtn",
+          "score": 11.930397
+        },
+        {
+          "id": "rh-vb583q0x",
+          "score": 11.860354
+        },
+        {
+          "id": "rh-fms659rw",
+          "score": 11.79977
+        },
+        {
+          "id": "rh-cdt7ex7s",
+          "score": 11.754896
+        },
+        {
+          "id": "rh-katgb5fv",
+          "score": 11.754387
+        },
+        {
+          "id": "rh-t9kgv4ad",
+          "score": 11.413754
+        },
+        {
+          "id": "rh-1rqs7dyw",
+          "score": 11.30968
+        },
+        {
+          "id": "rh-9zn7k923",
+          "score": 11.266327
+        },
+        {
+          "id": "rh-817kw2yb",
+          "score": 11.190307
+        },
+        {
+          "id": "rh-5vjpwkm7",
+          "score": 11.1622
+        }
+      ],
+      "top20_dense": [
+        {
+          "id": "rh-5j0wjj7n",
+          "score": 0.552342
+        },
+        {
+          "id": "rh-f5m25k4j",
+          "score": 0.549304
+        },
+        {
+          "id": "rh-fd83rsh8",
+          "score": 0.53586
+        },
+        {
+          "id": "rh-kwenye55",
+          "score": 0.527409
+        },
+        {
+          "id": "rh-hcwn891y",
+          "score": 0.524871
+        },
+        {
+          "id": "rh-384m2jx8",
+          "score": 0.524785
+        },
+        {
+          "id": "rh-7yfeagc3",
+          "score": 0.517254
+        },
+        {
+          "id": "rh-h00chyac",
+          "score": 0.517055
+        },
+        {
+          "id": "rh-sdk1bnew",
+          "score": 0.516735
+        },
+        {
+          "id": "rh-s7tc5rmh",
+          "score": 0.515873
+        },
+        {
+          "id": "rh-b0nfxd8b",
+          "score": 0.515495
+        },
+        {
+          "id": "rh-pc6tkjxj",
+          "score": 0.514286
+        },
+        {
+          "id": "rh-sg53kct5",
+          "score": 0.514
+        },
+        {
+          "id": "rh-z9htazwm",
+          "score": 0.512682
+        },
+        {
+          "id": "rh-7gfsdemh",
+          "score": 0.512379
+        },
+        {
+          "id": "rh-zmmqxmm9",
+          "score": 0.512236
+        },
+        {
+          "id": "rh-q3d8w1ns",
+          "score": 0.511292
+        },
+        {
+          "id": "rh-8xm716wk",
+          "score": 0.510531
+        },
+        {
+          "id": "rh-nd5rengn",
+          "score": 0.508265
+        },
+        {
+          "id": "rh-44fqs5n2",
+          "score": 0.508058
+        }
+      ],
+      "top20_prod_hybrid": []
+    },
+    {
+      "qid": "weather_control",
+      "query": "מה יהיה מזג האוויר בתל אביב מחר?",
+      "query_type": "negative_control",
+      "latency_ms": 6411.36,
+      "targets": {},
+      "production_summary": {
+        "dense_min_threshold": 0.62,
+        "letters_above_dense_threshold": 0,
+        "accepted_count": 0,
+        "top_5_accepted_ids": []
+      },
+      "top20_bm25": [
+        {
+          "id": "rh-16s9xmcg",
+          "score": 17.559114
+        },
+        {
+          "id": "rh-ve5t8697",
+          "score": 17.082335
+        },
+        {
+          "id": "rh-n0tg7vmg",
+          "score": 15.957503
+        },
+        {
+          "id": "rh-b0nvx6m0",
+          "score": 15.034713
+        },
+        {
+          "id": "rh-6npngcwf",
+          "score": 14.185244
+        },
+        {
+          "id": "rh-1c9qvg2w",
+          "score": 13.904027
+        },
+        {
+          "id": "rh-smqpwpw3",
+          "score": 13.566055
+        },
+        {
+          "id": "rh-krx48vms",
+          "score": 13.29159
+        },
+        {
+          "id": "rh-szvhdx0q",
+          "score": 12.823578
+        },
+        {
+          "id": "rh-8qr2fa63",
+          "score": 12.481265
+        },
+        {
+          "id": "rh-he3nsmnk",
+          "score": 11.949624
+        },
+        {
+          "id": "rh-qn0092cy",
+          "score": 11.848685
+        },
+        {
+          "id": "rh-jfs4gt7g",
+          "score": 11.461424
+        },
+        {
+          "id": "rh-p72qew2c",
+          "score": 11.25217
+        },
+        {
+          "id": "rh-5yf1fb4s",
+          "score": 11.187193
+        },
+        {
+          "id": "rh-m2708sca",
+          "score": 11.109667
+        },
+        {
+          "id": "rh-ns2701xp",
+          "score": 11.048261
+        },
+        {
+          "id": "rh-0s6xx7ss",
+          "score": 10.841334
+        },
+        {
+          "id": "rh-39xjjbg8",
+          "score": 10.841334
+        },
+        {
+          "id": "rh-hzmss0ch",
+          "score": 10.74989
+        }
+      ],
+      "top20_dense": [
+        {
+          "id": "rh-3m272k7v",
+          "score": 0.487876
+        },
+        {
+          "id": "rh-na92qp6t",
+          "score": 0.487876
+        },
+        {
+          "id": "rh-ctazers1",
+          "score": 0.465293
+        },
+        {
+          "id": "rh-v2mbbxvm",
+          "score": 0.462237
+        },
+        {
+          "id": "rh-16s9xmcg",
+          "score": 0.461673
+        },
+        {
+          "id": "rh-w539vpm0",
+          "score": 0.461342
+        },
+        {
+          "id": "rh-w6hjffpm",
+          "score": 0.46125
+        },
+        {
+          "id": "rh-4dewa2wd",
+          "score": 0.460938
+        },
+        {
+          "id": "rh-szvhdx0q",
+          "score": 0.46079
+        },
+        {
+          "id": "rh-5anwjjg2",
+          "score": 0.460173
+        },
+        {
+          "id": "rh-948ydxkn",
+          "score": 0.46016
+        },
+        {
+          "id": "rh-r1dyy00v",
+          "score": 0.459736
+        },
+        {
+          "id": "rh-2tqymp6v",
+          "score": 0.457357
+        },
+        {
+          "id": "rh-cr6k2d3c",
+          "score": 0.455119
+        },
+        {
+          "id": "rh-j8ht0gy5",
+          "score": 0.454738
+        },
+        {
+          "id": "rh-xgwb6k6h",
+          "score": 0.451227
+        },
+        {
+          "id": "rh-6n3k9106",
+          "score": 0.451013
+        },
+        {
+          "id": "rh-g84rd8hg",
+          "score": 0.449951
+        },
+        {
+          "id": "rh-6am3fsvg",
+          "score": 0.448728
+        },
+        {
+          "id": "rh-jfs4gt7g",
+          "score": 0.448082
+        }
+      ],
+      "top20_prod_hybrid": []
+    }
+  ]
+}
