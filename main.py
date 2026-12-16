@@ -21,19 +21,61 @@ from environment import prepare, run
 def main():
     p=argparse.ArgumentParser(description="RebbeGPT | API letters, translation and retrieval")
     p.add_argument("--mode",choices=["pilot","full"],default="pilot")
-    p.add_argument("--stage",choices=["all","download","build","ask","show","doctor","test","audit"],default="all")
+    p.add_argument("--stage",choices=["all","download","build","ask","show","doctor","test","audit",
+                                      "inspect","baseline","build-v6","ask-v6","benchmark","language-audit",
+                                      "translation-pilot","experiments","interactive","report"],default="all")
     p.add_argument("--ml",action="store_true",help="Use isolated ML environment for neural translation/semantic indexing")
     p.add_argument("--question",default="חכמת התכונה")
+    p.add_argument("--top-k",type=int,default=3,help="Number of accepted results to retrieve")
     p.add_argument("--show-full",action="store_true",help="Display the complete retrieved letters")
     p.add_argument("--volume",default="1");p.add_argument("--letter",default="1")
     args=p.parse_args()
     root=DATA/args.mode;root.mkdir(parents=True,exist_ok=True)
+
+    # Automatic ML environment dispatch for ML/V6 stages
+    v6_ml_stages = {"baseline", "build-v6", "ask-v6", "benchmark", "translation-pilot", "experiments", "interactive"}
+    if (args.ml or args.stage in v6_ml_stages) and not sys.executable.endswith(".venv-ml-312/bin/python"):
+        import subprocess
+        from environment import child_env
+        py = HOME / ".venv-ml-312" / "bin" / "python"
+        if py.exists():
+            cmd = [str(py), "-u", str(Path(__file__).resolve())] + sys.argv[1:]
+            return subprocess.call(cmd, cwd=HOME, env=child_env())
+
     log_path=HOME/"logs"/f"{args.mode}_{time.strftime('%Y%m%d_%H%M%S')}_{args.stage}.log"
     setup_log(log_path)
     report_path=HOME/"RebbeGPT_report.json"
     if args.stage=="test":
         from tests.test_project import run_tests
         return run_tests(root,args.mode,report_path)
+    if args.stage=="inspect":
+        import inspect_project
+        inspect_project.main()
+        return 0
+    if args.stage=="baseline":
+        import baseline_v5
+        baseline_v5.evaluate_baseline(mode=args.mode)
+        return 0
+    if args.stage=="language-audit":
+        import language_audit
+        language_audit.run_language_audit(mode=args.mode)
+        return 0
+    if args.stage=="translation-pilot":
+        import translation_v6
+        translation_v6.build_translation_pilot_benchmark()
+        return 0
+    if args.stage=="benchmark":
+        import benchmark
+        benchmark.build_blind_review_pool(mode=args.mode)
+        return 0
+    if args.stage=="experiments":
+        import experiments
+        experiments.run_comparative_experiments(mode=args.mode)
+        return 0
+    if args.stage=="report":
+        import generate_final_package
+        generate_final_package.main()
+        return 0
     if args.stage=="audit":
         from retrieval_audit import run_audit
         mode=args.mode
@@ -41,6 +83,44 @@ def main():
             log.info("Pilot mode has no active ML index; auditing 'full' dataset.")
             mode="full"
         return run_audit(mode)
+
+    if args.stage in ("build-v6", "ask-v6", "interactive"):
+        from ml_worker import imports, load
+        from retrieval_v6 import HybridRetrieverV6
+        from reranker import MultilingualRerankerV6
+        from v6_pipeline import execute_v6_pipeline
+        docs = read_rows(root / "originals.jsonl")
+        chunks = read_rows(root / "chunks.jsonl")
+        docmap = {d["id"]: d for d in docs}
+        index = entries(chunks)
+
+        np_mod, torch_mod, Model, Tokenizer, Encoder, langdetect, device, versions = imports()
+        _, _, encoder, vectors = load(root, np_mod, Encoder, device)
+        retriever = HybridRetrieverV6(docs, chunks, index, vectors=vectors, encoder=encoder)
+        reranker = MultilingualRerankerV6(device=device)
+
+        if args.stage == "build-v6":
+            log.info("V6 Hybrid Retriever and Reranker successfully initialized and validated.")
+            return 0
+        elif args.stage == "ask-v6":
+            execute_v6_pipeline(args.question, retriever, reranker, docmap, top_k=args.top_k, show_full=args.show_full, output_dir=root)
+            return 0
+        elif args.stage == "interactive":
+            print("\n" + "="*60)
+            print("RebbeGPT V6 — Interactive Hebrew Consultation Console")
+            print("Type your question in Hebrew (or 'exit' / 'q' to quit):")
+            print("="*60)
+            while True:
+                try:
+                    q = input("\n[שאלה] > ").strip()
+                    if not q or q.lower() in ("exit", "quit", "q"):
+                        print("Exiting interactive console.")
+                        break
+                    execute_v6_pipeline(q, retriever, reranker, docmap, top_k=args.top_k, show_full=args.show_full, output_dir=root)
+                except (KeyboardInterrupt, EOFError):
+                    print("\nExiting interactive console.")
+                    break
+            return 0
     state=dict(mode=args.mode,stage=args.stage,ml=args.ml,status="running",started=now())
     t=time.monotonic()
     log.info("="*65)
