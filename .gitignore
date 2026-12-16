@@ -21,8 +21,10 @@ retrieval_audit.json
 benchmark_review.csv
 reports/language_review_sample.csv
 reports/translation_pilot_benchmark.json
+reports/V7_1_human_review.csv
 RebbeGPT_V6_diagnostics.zip
 RebbeGPT_V7_diagnostics.zip
+V7_1_diagnostics.zip
 
 # Jupyter
 .ipynb_checkpoints/

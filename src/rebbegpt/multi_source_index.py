@@ -1,10 +1,8 @@
-"""Phase 19 & 20: Multi-source index manager and duplicate suppression for RebbeGPT V7."""
+"""Phase 7 & V7.1: Multi-Source Index Manager with Strict Active Manifest Validation."""
 
 import hashlib
 import json
 import logging
-import os
-import re
 import unicodedata
 from pathlib import Path
 from typing import Dict, List, Optional, Set, Tuple
@@ -25,11 +23,13 @@ def normalize_fingerprint(text: str) -> str:
 
 
 class MultiSourceIndex:
-    """Manages cross-collection documents, chunks, BM25, and vectors."""
+    """Manages cross-collection documents, chunks, BM25, and vectors with active-manifest validation."""
 
     def __init__(self, base_dir: Path = Path(".")):
         self.base_dir = base_dir
+        self.searchable_collections: List[str] = []
         self.collections_loaded: List[str] = []
+        self.empty_registry_collections: List[str] = []
         self.docs: List[Dict] = []
         self.docmap: Dict[str, Dict] = {}
         self.chunks: List[Dict] = []
@@ -37,10 +37,10 @@ class MultiSourceIndex:
         self.index_entries: List[Dict] = []
         self.vectors: Optional[np.ndarray] = None
         self.vector_offsets: Dict[str, Tuple[int, int]] = {}
-        self.duplicate_hashes: Dict[str, str] = {}  # hash -> first seen doc_id
+        self.duplicate_hashes: Dict[str, str] = {}
 
     def load_collections(self, target_collections: Optional[List[str]] = None) -> None:
-        """Loads and consolidates documents, chunks, and embedding vectors from requested sources."""
+        """Loads and consolidates documents, chunks, and embedding vectors guided strictly by active_index.json."""
         if target_collections is None or "all" in target_collections:
             target_collections = list(SOURCES.keys())
 
@@ -49,6 +49,10 @@ class MultiSourceIndex:
         all_entries = []
         vector_shards = []
         current_vector_row = 0
+
+        self.searchable_collections = []
+        self.collections_loaded = self.searchable_collections
+        self.empty_registry_collections = []
 
         for skey in target_collections:
             if skey not in SOURCES:
@@ -60,11 +64,17 @@ class MultiSourceIndex:
             idx_file = dpath / "active_index.json"
             emb_dir = dpath / "embeddings"
 
-            if not orig_file.exists() or not chunk_file.exists():
-                log.info("Collection %s at %s not found or empty. Skipping.", skey, dpath)
+            if not orig_file.exists() or not chunk_file.exists() or not idx_file.exists():
+                self.empty_registry_collections.append(skey)
                 continue
 
-            log.info("Loading collection %s (%s)...", meta["name_he"], skey)
+            manifest = json.loads(idx_file.read_text(encoding="utf-8"))
+            expected_rows = manifest.get("rows", 0)
+            if expected_rows == 0:
+                self.empty_registry_collections.append(skey)
+                continue
+
+            log.info("Loading collection %s (%s, manifest rows=%d)...", meta["name_he"], skey, expected_rows)
 
             # Load originals
             col_docs = []
@@ -86,29 +96,37 @@ class MultiSourceIndex:
                     col_chunks.append(c)
             all_chunks.extend(col_chunks)
 
-            # Build index entries for this collection
+            # Build index entries for this collection (matching embedding rows)
             start_row = current_vector_row
+            col_entries = []
             for c in col_chunks:
-                all_entries.append(dict(chunk_id=c["chunk_id"], text=c["original"], collection=skey))
+                col_entries.append(dict(chunk_id=c["chunk_id"], text=c["original"], collection=skey))
                 if c.get("hebrew_translation") and c["hebrew_translation"] != c["original"]:
-                    all_entries.append(dict(chunk_id=c["chunk_id"], text=c["hebrew_translation"], collection=skey))
+                    col_entries.append(dict(chunk_id=c["chunk_id"], text=c["hebrew_translation"], collection=skey))
 
-            # Load embedding vectors if available
+            all_entries.extend(col_entries)
+
+            # Load embedding vectors strictly using manifest row count
             col_vectors = []
-            if emb_dir.exists() and idx_file.exists():
+            if emb_dir.exists():
                 shard_files = sorted(emb_dir.rglob("*.npy"))
                 for sf in shard_files:
                     col_vectors.append(np.load(sf))
 
             if col_vectors:
                 cat_vecs = np.concatenate(col_vectors, axis=0)
+                if len(cat_vecs) != expected_rows:
+                    log.warning("Vector count mismatch in %s: %d found vs %d in manifest. Slicing to manifest.",
+                                skey, len(cat_vecs), expected_rows)
+                    cat_vecs = cat_vecs[:expected_rows]
+
                 vector_shards.append(cat_vecs)
                 num_vec_rows = len(cat_vecs)
                 self.vector_offsets[skey] = (start_row, start_row + num_vec_rows)
                 current_vector_row += num_vec_rows
                 log.info("Loaded %d vectors for %s.", num_vec_rows, skey)
 
-            self.collections_loaded.append(skey)
+            self.searchable_collections.append(skey)
 
         self.docs = all_docs
         self.docmap = {d["id"]: d for d in all_docs}
@@ -120,12 +138,13 @@ class MultiSourceIndex:
             self.vectors = np.concatenate(vector_shards, axis=0)
             log.info("Total consolidated vector matrix: %s (shape=%s)", self.vectors.dtype, self.vectors.shape)
 
-        # Detect duplicates across loaded docs
+        # Detect and index duplicate hashes
         for d in self.docs:
             chash = d.get("content_hash") or normalize_fingerprint(d.get("original_text", ""))
             if chash:
                 if chash not in self.duplicate_hashes:
                     self.duplicate_hashes[chash] = d["id"]
 
-        log.info("MultiSourceIndex ready with %d collections, %d documents, %d passages, %d entries.",
-                 len(self.collections_loaded), len(self.docs), len(self.chunks), len(self.index_entries))
+        log.info("MultiSourceIndex ready. Searchable collections: %s | Empty: %s | Docs: %d | Passages: %d | Vectors: %d",
+                 self.searchable_collections, self.empty_registry_collections, len(self.docs), len(self.chunks),
+                 len(self.vectors) if self.vectors is not None else 0)

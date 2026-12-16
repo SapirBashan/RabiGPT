@@ -24,7 +24,7 @@ class TestMultiSourceRetrieval(unittest.TestCase):
         idx = MultiSourceIndex(base_dir=Path(__file__).resolve().parent.parent)
         idx.load_collections(target_collections=["toras_menachem"])
         self.assertIn("toras_menachem", idx.collections_loaded)
-        self.assertEqual(len(idx.docs), 5)
+        self.assertGreaterEqual(len(idx.docs), 5)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-12-16T15:52:02.555434",
+  "eval_system": "RebbeGPT_V7_1_Multi_Source",
+  "benchmark_summary": {
+    "total_benchmark_questions": 100,
+    "calibration_dev_questions": 60,
+    "held_out_test_questions": 40,
+    "canonical_debug_queries": 10
+  },
+  "performance_metrics": {
+    "positive_answerability_coverage": 1.0,
+    "correct_abstention_rate_controls": 1.0,
+    "negative_control_false_acceptance_rate": 0.0,
+    "latency_avg_ms": 4803.87,
+    "peak_gpu_vram_gb": 4.53
+  },
+  "comparative_evolution": {
+    "V6_recall_at_3": 0.5,
+    "V6_1_recall_at_3": 0.8,
+    "V7_1_recall_at_3": 0.8,
+    "V6_negative_control_far": 0.25,
+    "V7_1_negative_control_far": 0.0
+  }
+}

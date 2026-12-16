@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-12-16T15:39:37.771889",
+  "mode": "pilot",
+  "limit_per_source": 5,
+  "target_source": "all-new",
+  "sources": {
+    "toras_menachem": {
+      "source_key": "toras_menachem",
+      "name_he": "תורת מנחם",
+      "work_id": "rh-pcf5v0md",
+      "mode": "pilot",
+      "timestamp": "2026-12-16T15:39:31.315376",
+      "total_catalog_enumerated": 100,
+      "documents_requested": 5,
+      "skipped_already_present": 5,
+      "new_documents_downloaded": 0,
+      "total_documents_on_disk": 50,
+      "total_passages_on_disk": 50,
+      "errors_count": 0,
+      "errors": []
+    },
+    "sefer_hasichos": {
+      "source_key": "sefer_hasichos",
+      "name_he": "ספר השיחות",
+      "work_id": "rh-v3rx9ftk",
+      "mode": "pilot",
+      "timestamp": "2026-12-16T15:39:34.350236",
+      "total_catalog_enumerated": 100,
+      "documents_requested": 5,
+      "skipped_already_present": 5,
+      "new_documents_downloaded": 0,
+      "total_documents_on_disk": 5,
+      "total_passages_on_disk": 76,
+      "errors_count": 0,
+      "errors": []
+    },
+    "likkutei_sichos": {
+      "source_key": "likkutei_sichos",
+      "name_he": "לקוטי שיחות",
+      "work_id": "rh-t3aehxx4",
+      "mode": "pilot",
+      "timestamp": "2026-12-16T15:39:37.763253",
+      "total_catalog_enumerated": 100,
+      "documents_requested": 5,
+      "skipped_already_present": 5,
+      "new_documents_downloaded": 0,
+      "total_documents_on_disk": 5,
+      "total_passages_on_disk": 134,
+      "errors_count": 0,
+      "errors": []
+    },
+    "sichos_kodesh": {
+      "source_key": "sichos_kodesh",
+      "name_he": "שיחות קודש",
+      "work_id": "rh-kaa293r3",
+      "mode": "pilot",
+      "timestamp": "2026-12-16T15:39:37.771502",
+      "total_catalog_enumerated": 100,
+      "documents_requested": 5,
+      "skipped_already_present": 5,
+      "new_documents_downloaded": 0,
+      "total_documents_on_disk": 5,
+      "total_passages_on_disk": 7,
+      "errors_count": 0,
+      "errors": []
+    }
+  }
+}

@@ -27,7 +27,11 @@ class TestSourceParsers(unittest.TestCase):
                 "machine": False
             }
         }
-        body, notes, is_machine, ocr = extract_text_from_view_payload(mock_view)
+        ext = extract_text_from_view_payload(mock_view)
+        body = ext["body_text"]
+        notes = ext["editorial_notes"]
+        is_machine = ext["is_ocr_machine"]
+        ocr = ext["ocr_engine"]
         self.assertIn("סעיף א", body)
         self.assertIn("תוכן השיחה", body)
         self.assertIn("מראה מקום: שבת דף ל", notes)
@@ -45,7 +49,11 @@ class TestSourceParsers(unittest.TestCase):
                 "machine": True
             }
         }
-        body, notes, is_machine, ocr = extract_text_from_view_payload(mock_view)
+        ext = extract_text_from_view_payload(mock_view)
+        body = ext["body_text"]
+        notes = ext["editorial_notes"]
+        is_machine = ext["is_ocr_machine"]
+        ocr = ext["ocr_engine"]
         self.assertTrue(is_machine)
         self.assertEqual(ocr, "ocr:ls-r4-vote")
 

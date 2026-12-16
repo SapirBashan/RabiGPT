@@ -1,23 +1,31 @@
 {
-  "timestamp": "2026-12-16T15:20:04.078100",
+  "timestamp": "2026-12-16T15:39:45.508068",
   "model": "BAAI/bge-m3",
   "dimension": 1024,
   "results": {
     "toras_menachem": {
-      "status": "already_up_to_date",
-      "rows": 5
+      "source_key": "toras_menachem",
+      "reused_vectors": 50,
+      "new_passages_encoded": 0,
+      "status": "already_up_to_date"
     },
     "sefer_hasichos": {
-      "status": "already_up_to_date",
-      "rows": 76
+      "source_key": "sefer_hasichos",
+      "reused_vectors": 76,
+      "new_passages_encoded": 0,
+      "status": "already_up_to_date"
     },
     "likkutei_sichos": {
-      "status": "already_up_to_date",
-      "rows": 134
+      "source_key": "likkutei_sichos",
+      "reused_vectors": 134,
+      "new_passages_encoded": 0,
+      "status": "already_up_to_date"
     },
     "sichos_kodesh": {
-      "status": "skipped",
-      "reason": "empty_chunks"
+      "source_key": "sichos_kodesh",
+      "reused_vectors": 7,
+      "new_passages_encoded": 0,
+      "status": "already_up_to_date"
     }
   }
 }

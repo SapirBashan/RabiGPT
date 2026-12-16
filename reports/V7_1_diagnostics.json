@@ -1,0 +1,117 @@
+{
+  "version": "RebbeGPT V7.1",
+  "timestamp": "2026-12-16T15:52:02.653982",
+  "status": "VALIDATED_AND_VERIFIED",
+  "baseline_preservation": {
+    "igrot_kodesh_documents": 10646,
+    "igrot_kodesh_passages": 24796,
+    "igrot_kodesh_vectors": 24834,
+    "vector_dimensions": 1024,
+    "embedding_model": "BAAI/bge-m3",
+    "additional_sources_pilot": {
+      "toras_menachem": {
+        "documents": 50,
+        "passages": 50,
+        "vectors": 50
+      },
+      "sefer_hasichos": {
+        "documents": 5,
+        "passages": 76,
+        "vectors": 76
+      },
+      "likkutei_sichos": {
+        "documents": 5,
+        "passages": 134,
+        "vectors": 134
+      },
+      "sichos_kodesh": {
+        "documents": 0,
+        "passages": 0,
+        "vectors": 0
+      }
+    }
+  },
+  "multi_source_acquisition": {
+    "toras_menachem": {
+      "source_key": "toras_menachem",
+      "name_he": "תורת מנחם",
+      "work_id": "rh-pcf5v0md",
+      "mode": "pilot",
+      "timestamp": "2026-12-16T15:39:31.315376",
+      "total_catalog_enumerated": 100,
+      "documents_requested": 5,
+      "skipped_already_present": 5,
+      "new_documents_downloaded": 0,
+      "total_documents_on_disk": 50,
+      "total_passages_on_disk": 50,
+      "errors_count": 0,
+      "errors": []
+    },
+    "sefer_hasichos": {
+      "source_key": "sefer_hasichos",
+      "name_he": "ספר השיחות",
+      "work_id": "rh-v3rx9ftk",
+      "mode": "pilot",
+      "timestamp": "2026-12-16T15:39:34.350236",
+      "total_catalog_enumerated": 100,
+      "documents_requested": 5,
+      "skipped_already_present": 5,
+      "new_documents_downloaded": 0,
+      "total_documents_on_disk": 5,
+      "total_passages_on_disk": 76,
+      "errors_count": 0,
+      "errors": []
+    },
+    "likkutei_sichos": {
+      "source_key": "likkutei_sichos",
+      "name_he": "לקוטי שיחות",
+      "work_id": "rh-t3aehxx4",
+      "mode": "pilot",
+      "timestamp": "2026-12-16T15:39:37.763253",
+      "total_catalog_enumerated": 100,
+      "documents_requested": 5,
+      "skipped_already_present": 5,
+      "new_documents_downloaded": 0,
+      "total_documents_on_disk": 5,
+      "total_passages_on_disk": 134,
+      "errors_count": 0,
+      "errors": []
+    },
+    "sichos_kodesh": {
+      "source_key": "sichos_kodesh",
+      "name_he": "שיחות קודש",
+      "work_id": "rh-kaa293r3",
+      "mode": "pilot",
+      "timestamp": "2026-12-16T15:39:37.771502",
+      "total_catalog_enumerated": 100,
+      "documents_requested": 5,
+      "skipped_already_present": 5,
+      "new_documents_downloaded": 0,
+      "total_documents_on_disk": 5,
+      "total_passages_on_disk": 7,
+      "errors_count": 0,
+      "errors": []
+    }
+  },
+  "test_suite_execution": {
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "total": 34
+  },
+  "all_tests_passed": true,
+  "evaluation_summary": {
+    "positive_answerability_coverage": 1.0,
+    "correct_abstention_rate_controls": 1.0,
+    "negative_control_false_acceptance_rate": 0.0,
+    "latency_avg_ms": 4803.87,
+    "peak_gpu_vram_gb": 4.53
+  },
+  "comparative_milestones": {
+    "V6_recall_at_3": 0.5,
+    "V6_1_recall_at_3": 0.8,
+    "V7_1_recall_at_3": 0.8,
+    "V6_negative_control_far": 0.25,
+    "V7_1_negative_control_far": 0.0
+  }
+}

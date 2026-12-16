@@ -16,13 +16,13 @@ QUESTIONS = [
     {"id": "Q008", "q": "האם כדאי ללמוד רפואה?", "cat": "education", "split": "test", "gold": []},
 
     # 2. Career & Employment (9-16)
-    {"id": "Q009", "q": "האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?", "cat": "employment", "split": "dev", "gold": [{"letter_id": "rh-5j0wjj7n", "grade": 3, "status": "verified"}, {"letter_id": "rh-f5m25k4j", "grade": 2, "status": "verified"}]},
+    {"id": "Q009", "q": "האם כדאי לעזוב עבודה יציבה בשביל משכורת גבוהה יותר?", "cat": "employment", "split": "dev", "gold": [{"letter_id": "rh-5j0wjj7n", "grade": 3, "status": "verified"}, {"letter_id": "rh-f5m25k4j", "grade": 2, "status": "verified"}]},
     {"id": "Q010", "q": "מעבר מקום עבודה בשביל משכורת גבוהה יותר", "cat": "employment", "split": "dev", "gold": [{"letter_id": "rh-5j0wjj7n", "grade": 2, "status": "provisional"}]},
-    {"id": "Q011", "q": "האם לשנות מקצוע ומשרה באמצע החיים?", "cat": "employment", "split": "dev", "gold": []},
+    {"id": "Q011", "q": "כיצד לבחור מקצוע?", "cat": "employment", "split": "dev", "gold": []},
     {"id": "Q012", "q": "הצעת עבודה חדשה עם שכר גבוה אך שעות רבות", "cat": "employment", "split": "test", "gold": []},
     {"id": "Q013", "q": "קושי במציאת פרנסה והסתדרות בעבודה", "cat": "financial_difficulties", "split": "dev", "gold": []},
     {"id": "Q014", "q": "חובות כספיים ודאגות פרנסה בבית", "cat": "financial_difficulties", "split": "dev", "gold": []},
-    {"id": "Q015", "q": "האם לקחת שותף בעסק מסחרי?", "cat": "career_decisions", "split": "test", "gold": []},
+    {"id": "Q015", "q": "מה יותר חשוב לעבוד או להביא ילדים לעולם?", "cat": "career_decisions", "split": "test", "gold": []},
     {"id": "Q016", "q": "האם להשקיע בנדל\"ן ומסחר?", "cat": "career_decisions", "split": "test", "gold": []},
 
     # 3. Marriage & Family (17-24)
@@ -30,10 +30,10 @@ QUESTIONS = [
     {"id": "Q018", "q": "כיצד לבחור בן זוג לנישואין?", "cat": "marriage", "split": "dev", "gold": []},
     {"id": "Q019", "q": "ספקות והיסוסים לפני חתונה וסגירת שידוך", "cat": "marriage", "split": "dev", "gold": []},
     {"id": "Q020", "q": "עצה לשלום בית והבנה הדדית בין בני זוג", "cat": "family_relationships", "split": "dev", "gold": []},
-    {"id": "Q021", "q": "חילוקי דעות ומריבות בשלום בית", "cat": "family_relationships", "split": "test", "gold": []},
+    {"id": "Q021", "q": "איך להתמודד עם קשיים בזוגיות?", "cat": "family_relationships", "split": "test", "gold": []},
     {"id": "Q022", "q": "יחסים מתוחים עם הורים וחמות", "cat": "family_relationships", "split": "dev", "gold": []},
     {"id": "Q023", "q": "כיבוד אב ואם כאשר ההורים דורשים דברים מנוגדים", "cat": "family_relationships", "split": "test", "gold": []},
-    {"id": "Q024", "q": "התערבות הורים בחיי הנישואין של ילדיהם", "cat": "family_relationships", "split": "test", "gold": []},
+    {"id": "Q024", "q": "האם כדאי לדחות הקמת משפחה בגלל הלימודים?", "cat": "family_relationships", "split": "test", "gold": []},
 
     # 4. Raising Children & Chinuch (25-32)
     {"id": "Q025", "q": "עצות בחינוך ילדים לתורה ויראת שמיים", "cat": "raising_children", "split": "dev", "gold": []},
@@ -59,7 +59,7 @@ QUESTIONS = [
     {"id": "Q041", "q": "חכמת התכונה אצל הרמב\"ם והאסטרונומיה", "cat": "faith_philosophy", "split": "dev", "gold": [{"letter_id": "rh-3qz5136p", "grade": 3, "status": "verified"}]},
     {"id": "Q042", "q": "באיזו איגרת מריגה שאל הרבי על חכמת התכונה אצל הרמב\"ם?", "cat": "faith_philosophy", "split": "dev", "gold": [{"letter_id": "rh-3qz5136p", "grade": 3, "status": "verified"}]},
     {"id": "Q043", "q": "אמונה והשגחה פרטית בעולם ובטבע", "cat": "faith_philosophy", "split": "test", "gold": []},
-    {"id": "Q044", "q": "התמודדות עם שאלות באמונה וספקות פילוסופיים", "cat": "faith_philosophy", "split": "dev", "gold": []},
+    {"id": "Q044", "q": "כיצד לחזק את האמונה?", "cat": "faith_philosophy", "split": "dev", "gold": []},
     {"id": "Q045", "q": "היחס בין מדע ותורה בעניין גיל העולם", "cat": "faith_philosophy", "split": "test", "gold": []},
     {"id": "Q046", "q": "בריאת העולם והתפתחות הבריאה", "cat": "faith_philosophy", "split": "dev", "gold": []},
     {"id": "Q047", "q": "ביטחון בהשם יתברך בזמנים קשים", "cat": "faith_philosophy", "split": "test", "gold": []},
@@ -68,7 +68,7 @@ QUESTIONS = [
     # 7. Personal Difficulties & Emotional Well-being (49-56)
     {"id": "Q049", "q": "התמודדות עם מרה שחורה ועצבות ודאגות", "cat": "personal_difficulties", "split": "dev", "gold": []},
     {"id": "Q050", "q": "עצה להתגבר על חרדה ופחדים פנימיים", "cat": "personal_difficulties", "split": "dev", "gold": []},
-    {"id": "Q051", "q": "חוסר ביטחון עצמי והרגשת נחיתות", "cat": "personal_difficulties", "split": "test", "gold": []},
+    {"id": "Q051", "q": "איך להתמודד עם חוסר ביטחון עצמי?", "cat": "personal_difficulties", "split": "test", "gold": []},
     {"id": "Q052", "q": "עבודה על מידת הכעס והקפדה", "cat": "personal_difficulties", "split": "dev", "gold": []},
     {"id": "Q053", "q": "מחשבות טורדניות ובלבול המוחין", "cat": "personal_difficulties", "split": "test", "gold": []},
     {"id": "Q054", "q": "חיזוק השמחה והאופטימיות בחיי היום יום", "cat": "personal_difficulties", "split": "dev", "gold": []},

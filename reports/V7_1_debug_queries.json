@@ -1,0 +1,590 @@
+{
+  "timestamp": "2026-12-16T15:52:02.553997",
+  "queries_count": 10,
+  "debug_results": [
+    {
+      "query_id": "CANON_01",
+      "query": "האם כדאי ללמוד לתואר שני?",
+      "expected_classification": "DIRECT",
+      "latency_ms": 4451.06,
+      "effective_query": "האם כדאי ללמוד לתואר שני? מאסטער מוסמך לימודים גבוהים",
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "rejected_count": 150,
+      "accepted_sources": [
+        {
+          "document_id": "rh-3dh947ej",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.6367,
+          "bm25_score": 15.87261,
+          "reranker_score": 0.136186,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.136186) with strong semantic similarity (0.6367)."
+          ],
+          "passage_excerpt": "לשאלתך אם כדאי לך לנסוע לחוץ-לארץ בשביל קבלת התואר מאסטער, הרי כיון שהנך בשנה השני' ללימודך עוד מוקדם הדבר וכשיתקרב המועד יהי' פנאי להחליט בזה.\n\nבברכת חתימה וגמר חתימה טובה לשנה טובה ומתוקה בגשמיות וברוחניות גם יחד.\n\nבשם כ\"ק אדמו\"ר שליט\"א\n\nמזכיר\n\nכיו"
+        },
+        {
+          "document_id": "rh-v20ar5ah",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.521291,
+          "bm25_score": 7.922361,
+          "reranker_score": 0.015342,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.015342) with strong semantic similarity (0.5213)."
+          ],
+          "passage_excerpt": "בכלל דעתי שצריך להמשיך ללמוד במקום בו לומד עתה ומכמה טעמים, ובפרט שגם הוא כותב שהפסיקו מלדבר אודות לימודו דא\"כ וכו'. ומ\"ש שמצד התעסקותו בישיבת הערב מתאחרת קצת ביאתו, צריך לחפש עצות לזה, כוונתי אפשר יש מי אחר שיעסוק קצת הזמן שעתה שוהה הוא בישיבת הערב "
+        },
+        {
+          "document_id": "rh-cq1et4j4",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.544353,
+          "bm25_score": 9.940382,
+          "reranker_score": 0.013543,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.013543) with strong semantic similarity (0.5444)."
+          ],
+          "passage_excerpt": "במענה לשאלותיו : באם זהו מתאים לסדרי הכולל בו לומד - כדאי ללמוד להיות שוחט.\n\nכן - כתיבת תפו\"מ.\n\nבטח שומר על שלשת השיעורים השוים לכל נפש בחומש תהלים ותניא, ועכ\"פ יעשה כן מכאן ולהבא.\n\n"
+        }
+      ],
+      "possible_sources": [
+        {
+          "document_id": "rh-pdtpx0j3",
+          "collection": "igrot_kodesh",
+          "dense_score": null,
+          "reranker_score": 0.010189,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.010189, dense=0.0000)."
+          ],
+          "passage_excerpt": "ב\"ה, י\"א ניסן ה'תשכ\"ה\n\nברוקלין.\n\nשלום וברכה!\n\nמאשר הנני קבלת מכתביו ות\"ח ת\"ח על הברכות...\n\n...לקו\"ת כדאי ללמוד על הסדר שאז תקוה שסו\"ס וועט מען אניאגן, משא\"כ \"חוב ישן\"..."
+        },
+        {
+          "document_id": "rh-3tzt3aqw",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.534006,
+          "reranker_score": 0.002794,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.002794, dense=0.5340)."
+          ],
+          "passage_excerpt": "ואם לדעתי ישמע יחזור להישיבה על מנת ללמוד שם במסירה ונתינה ואז יצליח וגם בהנוגע לבריאות הנה כשיתייעץ עם רופא דמקצוע זה בודאי יסדר לו לימודו שתהי' הנשמה בריאה וגם הגוף בריא, ואין הדבר תלוי אלא בו שיחליט באמת לעסוק בתורת ד' עכ\"פ עוד משך איזה זמן וללכת "
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_02",
+      "query": "האם כדאי לעזוב עבודה יציבה בשביל משכורת גבוהה יותר?",
+      "expected_classification": "DIRECT",
+      "latency_ms": 4926.84,
+      "effective_query": "האם כדאי לעזוב עבודה יציבה בשביל משכורת גבוהה יותר? פרנסה משרה מקום עבודה שכר",
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "rejected_count": 141,
+      "accepted_sources": [
+        {
+          "document_id": "rh-384m2jx8",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.518049,
+          "bm25_score": 0.0,
+          "reranker_score": 0.263033,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.263033) with strong semantic similarity (0.5180)."
+          ],
+          "passage_excerpt": "מובן שא\"א לקבוע בזה מסמרות כי התנאים משתנים לפי המקומות והאישים ולא באתי בזה אלא בהערה כללית אשר מוכרח הדבר שהמשתתפים בעבודה אחת יעבדו בזה מתוך רצון הטוב ולא מתוך הכרח או כפורע חוב בעלמא בשביל המשכורת... ומי שדעתו רחבה הרי ל[ו] בנקל יותר לא להכנס בענ"
+        },
+        {
+          "document_id": "rh-44fqs5n2",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.503761,
+          "bm25_score": 0.0,
+          "reranker_score": 0.097206,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.097206) with strong semantic similarity (0.5038)."
+          ],
+          "passage_excerpt": "ב\"ה, ב' אלול, תשי\"ז\n\nברוקלין.\n\nשלום וברכה!\n\nבמענה על מכתבו בו כותב שעומד על הפרק ואינו יכול להחליט אם להמשיך בישיבה ולחיות חיי דוחק או וכו' ושואל עצתי בזה.\n\nוהנה פשוט הוא שצריך הוא להמשיך לימודו בישיבה, ומה שכבר החליט שפירוש הענין - חיי דוחק, אפילו א"
+        },
+        {
+          "document_id": "rh-h00chyac",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.530201,
+          "bm25_score": 14.756206,
+          "reranker_score": 0.04025,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.040250) with strong semantic similarity (0.5302)."
+          ],
+          "passage_excerpt": "ב\"ה, ו' מנ\"א, תשי\"ח\n\nברוקלין.\n\nשלום וברכה! במענה למכתבו מר\"ח מנחם, בו כותב שמציעים לו לנסוע לחו\"ל בתור שד\"ר.\n\nולפלא קצת הקס\"ד בזה, שהרי אי אפשר שלא ידע מאלו שכבר ניסו בהאמור שאין זה ענין אלא בשביל נפש היפה, שמזה מובן שאין מקום להצעות כאלו אלא בדלית ב"
+        }
+      ],
+      "possible_sources": [
+        {
+          "document_id": "rh-1c6ehb1h",
+          "collection": "igrot_kodesh",
+          "dense_score": null,
+          "reranker_score": 0.070918,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.070918, dense=0.0000)."
+          ],
+          "passage_excerpt": "ד) בהנוגע להתעסקות בשטח החינוך, כמדומה אשר אמרתי כאן להרה\"ח כו' הרי\"ג שי' וכן גם כתבתי, שהמדובר לכל לראשונה הוא באלו שאין להם פרנסה לע\"ע או העומדים על פרשת דרכים, אבל לא לעזוב פרנסה מבוססת ומי יאמר גם בהרווחה בשביל האמור, שעכ\"פ בשלב הראשון אין אלו בא"
+        },
+        {
+          "document_id": "rh-sdk1bnew",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.49562,
+          "reranker_score": 0.057934,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.057934, dense=0.4956)."
+          ],
+          "passage_excerpt": "ב\"ה, ה' מנ\"א, תשכ\"ב\n\nברוקלין.\n\nשלום וברכה!\n\nבמענה למכתבו מכ' תמוז והקודמו, בו כותב אודות מצב פרנסתו והסברות בהנוגע לפרנסה בעתיד, ושואל דעתי בזה.\n\nובכלל אין עוזבים ענין של פרנסה בעסקים ובפרט כשהמדובר בבעל משפחה, בשביל לנסות עניני פרנסה חדשים, ובמיוחד "
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_03",
+      "query": "מה יותר חשוב לעבוד או להביא ילדים לעולם?",
+      "expected_classification": "RELATED",
+      "latency_ms": 5552.69,
+      "effective_query": "מה יותר חשוב לעבוד או להביא ילדים לעולם? הולדת ילדים חינוך ילדים בנים ובנות",
+      "abstention": false,
+      "accepted_count": 2,
+      "possible_count": 3,
+      "rejected_count": 164,
+      "accepted_sources": [
+        {
+          "document_id": "rh-9qdpjagd",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.502179,
+          "bm25_score": 0.0,
+          "reranker_score": 0.005838,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.005838) with strong semantic similarity (0.5022)."
+          ],
+          "passage_excerpt": "אבל פשוט שעל האדם להקדיש מזמנו גם לעבודת הצבור, אפילו אלו שצריכים הם להקדיש כמה מזמנם לעניני הבית, ובנקודה התיכונה חינוך הילדים וע\"פ האמור מובן שבדיוק איך לחלק הזמן בין עניני הצבור ועבודה הפרטית,\n\nמצריכים לזה לחוות דעת הנמצאים על אתר, כיון שהוא עצמו "
+        },
+        {
+          "document_id": "rh-zsqrjgrp",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.527837,
+          "bm25_score": 0.0,
+          "reranker_score": 0.004773,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.004773) with strong semantic similarity (0.5278)."
+          ],
+          "passage_excerpt": "ב\"ה, ט\"ו אד\"ש, תשי\"ז\n\nברוקלין.\n\nשלום וברכה!\n\n...דא\"ג במה שכותב שמצטער על אשר אמו תחי' צריכה לעבוד בגיל כזה, מובן שלא כל העבודות שוות, אבל באופן עקרוני דוקא בגיל כזה צריכים להשתדל שיהיו עסוקים באיזה עבודה שמועיל לענין היסח הדעת ממיחושים וכו' ורואים במ"
+        }
+      ],
+      "possible_sources": [
+        {
+          "document_id": "rh-384m2jx8",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.491802,
+          "reranker_score": 0.02252,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.02252, dense=0.4918)."
+          ],
+          "passage_excerpt": "מובן שא\"א לקבוע בזה מסמרות כי התנאים משתנים לפי המקומות והאישים ולא באתי בזה אלא בהערה כללית אשר מוכרח הדבר שהמשתתפים בעבודה אחת יעבדו בזה מתוך רצון הטוב ולא מתוך הכרח או כפורע חוב בעלמא בשביל המשכורת... ומי שדעתו רחבה הרי ל[ו] בנקל יותר לא להכנס בענ"
+        },
+        {
+          "document_id": "rh-xgwywdfz",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.481479,
+          "reranker_score": 0.016363,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.016363, dense=0.4815)."
+          ],
+          "passage_excerpt": "און זיכער איז איבעריג צו אויפמערקזאם מאכען אייך, אז יעדער ארבעט וועלכע איז פארבונדען מיט א מוסד פון מיין שווער כ\"ק אדמו\"ר זצוקללה\"ה נבג\"מ זי\"ע - גיט דאס ברכה והצלחה צו יעדער איינעם וועלכער נעמט איינטייל אין דעם, אויסער די שכירות וואס מען באקומט. און "
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_04",
+      "query": "איך להתמודד עם חוסר ביטחון עצמי?",
+      "expected_classification": "RELATED",
+      "latency_ms": 4987.15,
+      "effective_query": "איך להתמודד עם חוסר ביטחון עצמי? רגש נחיתות מרה שחורה שלוות הנפש התחזקות",
+      "abstention": true,
+      "accepted_count": 0,
+      "possible_count": 3,
+      "rejected_count": 172,
+      "accepted_sources": [],
+      "possible_sources": [
+        {
+          "document_id": "rh-n79fsnxe",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.481269,
+          "reranker_score": 0.006658,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.006658, dense=0.4813)."
+          ],
+          "passage_excerpt": "?????? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???"
+        },
+        {
+          "document_id": "rh-xke4c43a",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.474317,
+          "reranker_score": 0.001709,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.001709, dense=0.4743)."
+          ],
+          "passage_excerpt": "ב\"ה, י\"ב ניסן, תשי\"ט\n\nברוקלין.\n\nברכה ושלום!\n\nבמענה למכתבה, בו כותבת אשר זה מזמן שלומדת בסמינר ולמרות זה, אינה יכולה להתידד עם התלמידות, ונמצאת לעצמה בודדת וזה כמובן משפיע על מצב רוחה וכו'.\n\nובכלל עלי' להתייעץ עם המורים שלה, איזה מהתלמידות מתאימה יותר"
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_05",
+      "query": "כיצד לבחור מקצוע?",
+      "expected_classification": "DIRECT",
+      "latency_ms": 3816.54,
+      "effective_query": "כיצד לבחור מקצוע?",
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "rejected_count": 143,
+      "accepted_sources": [
+        {
+          "document_id": "rh-8byy1h7t",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.548806,
+          "bm25_score": 0.0,
+          "reranker_score": 0.340727,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.340727) with strong semantic similarity (0.5488)."
+          ],
+          "passage_excerpt": "ב\"ה, י\"א סיון, תשי\"ז\n\nברוקלין.\n\nברכה ושלום!\n\nבמענה על מכתבך ממוצש\"ק בו את כותבת אודות שאיפותיך בהנוגע להסתדרותך בעתיד, ושואלת במה תבחר.\n\nולדעתי טוב שתבחרי להיות גננת, שבתקופתנו גם זכות הרבים במקצוע זה, חינוך בנ\"י בדרך התורה והמסורה, וכשתכיני את עצמך "
+        },
+        {
+          "document_id": "rh-tx7jtht5",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.517352,
+          "bm25_score": 0.0,
+          "reranker_score": 0.145286,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.145286) with strong semantic similarity (0.5174)."
+          ],
+          "passage_excerpt": "מבן שאין כוונתי בזה להטפת מוסר גרידא, כי אם לעוררו אחת ולתמיד, שאין האדם יכול להכריז על עצמו שהוא יהי' יוצא מן הכלל ורובם ככולם של אלו המסתדרים בחיים שעליהם נאמר לא יגעת ומצאת אל תאמין ומוכרח הדבר שיתבונן עוה\"פ מפני מה אינו רוצה במשרת מלמד, ולהתבונן "
+        },
+        {
+          "document_id": "rh-wmw2h48g",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.517532,
+          "bm25_score": 0.0,
+          "reranker_score": 0.067096,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.067096) with strong semantic similarity (0.5175)."
+          ],
+          "passage_excerpt": "שלום וברכה!\n\n[כסלו תשכ\"א?]\n\nבתקופתנו, כו\"כ מאלו שבחרו בחיים, בדרך תורתנו תו\"ח, יש להם בלבולים ומניעות מבני משפחתם שרוצים שיחזרו מבחירתם זו.\n\nוהדרך היותר מתאימה וקרובה יותר לשלום: 1) לא להכנס כלל לשקו\"ט וטענות ולהמנע ממחלוקת בזה. לכתוב רק ע\"ד עניני מש"
+        }
+      ],
+      "possible_sources": [
+        {
+          "document_id": "rh-cry2qxrk",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.499097,
+          "reranker_score": 0.011691,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.011691, dense=0.4991)."
+          ],
+          "passage_excerpt": "ב\"ה, כ\"ב כסלו, תש\"כ\n\nברוקלין.\n\nשלום וברכה!\n\nבמענה למכתבו, בו שואל ביאור נוסף על מכתבי משילהי שנה העברה.\n\nוהנה פשוט שלא היתה כוונתי בהמענה להרגל לעבודת אתכפיא בעלמא ותו לא מידי, ומ\"ש להמשיך במשק הוא על מה שכתב שאין מקצוע בידו, ובקשר עם דעתי ברורה שרצו"
+        },
+        {
+          "document_id": "rh-ewp07t6z",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.487314,
+          "reranker_score": 0.008098,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.008098, dense=0.4873)."
+          ],
+          "passage_excerpt": "בודאי למותר לדכוותי' להדגיש אשר אם בכל הזמנים והמקומות אמרו חז\"ל שהיראה צ\"ל קודמת להחכמה עאכו\"כ בדורנו דור יתום, ובארץ אשר עיני ה' אלקיך בה מראשית השנה ועד אחרית שנה, שמגמה זו צריכה להיות תמיד נגד עיני המחנך והמורה ושמבלי הבדל איזה מקצוע מלמד לתלמידי"
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_06",
+      "query": "איך להתמודד עם קשיים בזוגיות?",
+      "expected_classification": "DIRECT",
+      "latency_ms": 5986.61,
+      "effective_query": "איך להתמודד עם קשיים בזוגיות? שלום בית מריבות הבנה הדדית נישואין",
+      "abstention": false,
+      "accepted_count": 2,
+      "possible_count": 3,
+      "rejected_count": 176,
+      "accepted_sources": [
+        {
+          "document_id": "rh-rfsy5j15",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.501811,
+          "bm25_score": 0.0,
+          "reranker_score": 0.008155,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.008155) with strong semantic similarity (0.5018)."
+          ],
+          "passage_excerpt": "ב\"ה, א' כסלו, תשט\"ו\n\nברוקלין.\n\nברכה ושלום!\n\nבמענה על מכתבה מ- /11;10amp&. בו כותבת אשר אם היא לששה ילדים ויש ריב בביתה, וכן לפעמים תכופות הבריאות של הבני בית אינו כמו שצריך להיות וכו'.\n\nבמקרים כמו אלו צריך לכל לראש להזהר ולדקדק במצות טהרת המשפחה (נדה"
+        },
+        {
+          "document_id": "rh-4hbrn9pg",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.505327,
+          "bm25_score": 0.0,
+          "reranker_score": 0.004377,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.004377) with strong semantic similarity (0.5053)."
+          ],
+          "passage_excerpt": "ב\"ה, ז' אדר, ה'תשי\"ח\n\nברוקלין, נ.י.\n\nברכה ושלום!\n\nמכתבה נתקבל (אף שקשה הי' מחתימתה לברר את שמה), בו כותבת ע\"ד פלונית שבעלה חסר כח גברא ושואלת דעתי אם צריכה להתגרש, וכו'.\n\nוהנה קודם כל צריך לברר אצל רופאים מומחים אם יש תרופה לבעלה של הנ\"ל, כי בשנים הא"
+        }
+      ],
+      "possible_sources": [
+        {
+          "document_id": "rh-esmqctza",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.493568,
+          "reranker_score": 0.004938,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.004938, dense=0.4936)."
+          ],
+          "passage_excerpt": "ב\"ה כ\"ז אדר, תשכ\"א\n\nברוקלין.\n\nברכה ושלום!\n\nלאחרי הפסק הכי ארוך נתקבל מכתבה מיו\"ד אדר, וכבקשתה נשלח המכתב מבלי לחכות על התור.\n\nבו כותבת אודות בעיות בנה הבכור שי', ואיך להשפיע עליו וכו',\n\nוהנה מובן שאין כללים קבועים במצב כגון זה, כיון ששונה הוא מאחד לח"
+        },
+        {
+          "document_id": "rh-96qc0adj",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.48695,
+          "reranker_score": 0.003662,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.003662, dense=0.4869)."
+          ],
+          "passage_excerpt": "ולאחרי קריאתי מכתבה בעיון, דעתי, שלמרות כל המאורעות בלתי רצוים שקרו, אין בהם כלל וכלל יסוד להרוס ח\"ו בית מישראל, אשר תכליתו וענינו הוא כנוסח ברכת הנשואין, בנין עדי עד, ובפרט שהמאורעות קרו בעת טלטול ממקום למקום, לא רק במובן הגשמי אלא גם במובן הרוחני, "
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_07",
+      "query": "האם כדאי לדחות הקמת משפחה בגלל הלימודים?",
+      "expected_classification": "RELATED",
+      "latency_ms": 4640.76,
+      "effective_query": "האם כדאי לדחות הקמת משפחה בגלל הלימודים? בניין עדי עד הולדת ילדים נישואין השכלה",
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "rejected_count": 163,
+      "accepted_sources": [
+        {
+          "document_id": "rh-zs70tgtb",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.540386,
+          "bm25_score": 0.0,
+          "reranker_score": 0.015251,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.015251) with strong semantic similarity (0.5404)."
+          ],
+          "passage_excerpt": "ב\"ה, ב' אייר, תשט\"ו\n\nברוקלין.\n\nשלום וברכה!\n\nבמענה על מכתבו מכ\"ח ניסן בו כותב שלאחר לימודו עם תלמידיו מרגיש עיפות, ובטח יש אפשריות לסדר שיעשו הפסקה קלה באמצע הלימודים או שקודם הלימודים יהי' אויסגערוהט כדבעי, וכשעושים אחיזה בדרך הטבע נשפעת הצלחה גם למע"
+        },
+        {
+          "document_id": "rh-a5wrrvr7",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.543826,
+          "bm25_score": 0.0,
+          "reranker_score": 0.009404,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.009404) with strong semantic similarity (0.5438)."
+          ],
+          "passage_excerpt": "וויסנדיג וועגן דיין משפחה בכלל, און האָבנדיג געטראָפן זיך מיט דיין פאָטער שי' עטלעכע מאָל, ווי אויך מיט דיין מוטער תחי', בין איך זיכער, אַז ניט נאָר וועלן זיי גאָר ניט זיין דאַגעגן אַז דו זאָלסט יעצט פאָרזעצן דיין לערנען אין דער ישיבה און אויף אַ מאַ"
+        },
+        {
+          "document_id": "rh-39s5gv70",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.575829,
+          "bm25_score": 0.0,
+          "reranker_score": 0.008983,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.008983) with strong semantic similarity (0.5758)."
+          ],
+          "passage_excerpt": "ב\"ה, כ\"ב טבת, תשי\"ח\n\nברוקלין.\n\nשלום וברכה!\n\nבמענה למכתבו מט\"ז בטבת, בו כותב אודות שני הדרכים שישנם לפניו, בהנוגע להסתדרותו בעתיד הקרוב, ושואל דעתי בזה.\n\nוהנה לפעמים תכופות בכגון דא ההחלטה וקביעותה - באה ע\"י החלטה מקודם בהנוגע לנקודות אחרות שהן יותר ח"
+        }
+      ],
+      "possible_sources": [
+        {
+          "document_id": "rh-gnbgcbks",
+          "collection": "igrot_kodesh",
+          "dense_score": null,
+          "reranker_score": 0.004224,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.004224, dense=0.0000)."
+          ],
+          "passage_excerpt": "ב\"ה, ח' אלול, תשי\"א ברוקלין\n\nשלום וברכה!\n\nמכתבו קבלתי בעתו, ושמחתי לקרות בו אשר לאט לאט התחיל להתעסק לתקן את הענינים בקהלתו, ובטח בהשתדלות הראוי' ובאופנים המתאימים יצליח השי\"ת את עבודתו וילך מחיל אל חיל בהחזקת היהדות ובהפצת התורה בכל סביבתו.\n\nביחוד ש"
+        },
+        {
+          "document_id": "rh-txqpfy2h",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.529122,
+          "reranker_score": 0.002251,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.002251, dense=0.5291)."
+          ],
+          "passage_excerpt": "ב\"ה, ב' כסלו, תשכ\"ב\n\nברוקלין.\n\nשלום וברכה!\n\nבמענה למכתבו מכ\"ז מ\"ח, בו שואל אודות קביעות זמן החתונה של בנו... שליט\"א,\n\nואשר בינתים שחל\"ח אם החתן תנצב\"ה, ויש קס\"ד אולי לדחות מפני זה זמן החתונה.\n\nובודאי יודע מנהג ישראל אשר תורה הוא שאפשר להקדים זמן חתונ"
+        }
+      ]
+    },
+    {
+      "query_id": "CANON_08",
+      "query": "כיצד לחזק את האמונה?",
+      "expected_classification": "DIRECT",
+      "latency_ms": 4738.31,
+      "effective_query": "כיצד לחזק את האמונה? ביטחון בהשם אמונה פשוטה אמונה טהורה",
+      "abstention": false,
+      "accepted_count": 3,
+      "possible_count": 3,
+      "rejected_count": 134,
+      "accepted_sources": [
+        {
+          "document_id": "rh-jf0cfz88",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.542345,
+          "bm25_score": 9.79435,
+          "reranker_score": 0.721823,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.721823) with strong semantic similarity (0.5423)."
+          ],
+          "passage_excerpt": "לקראת חג הפסח הבע\"ל, הנני בזה לברכו שיחוג אותו בכשרות ובשחה, ובאשר עיקר המצוה מדאורייתא גם בזמן הזה היא אכילת מצה (כי ענין הפסח תלוי בהקרבת קרבן, ומרור הנה לדעת רובה פוסקים בזמן הזה הוא מדרבנן) הנקראת מיכלא דהימנותא, ונתבאר באריכות בחסידות אשר על ידי"
+        },
+        {
+          "document_id": "rh-mzck8z14",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.55369,
+          "bm25_score": 9.257578,
+          "reranker_score": 0.48306,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.483060) with strong semantic similarity (0.5537)."
+          ],
+          "passage_excerpt": "אין איש החיל עושה את הקנה רובה וגם אין זה ביכלתו. אינו משיג בשכלו איך יורה הקנה רובה בפרט וטכסיסי המלחמה בכלל, אבל מוסר הוא את נפשו ורצונו למפקד המלחמה ועושה את זה בשמחה ואז הוא דוקא המנצח.\n\nובמוחש רואין שהיסוד לכל זה היא האמונה שמאמין בראש כל מפקדי "
+        },
+        {
+          "document_id": "rh-8zvpwva0",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.558839,
+          "bm25_score": 11.987856,
+          "reranker_score": 0.199871,
+          "relevance_category": "ACCEPTED",
+          "relevance_reasons": [
+            "High cross-encoder score (0.199871) with strong semantic similarity (0.5588)."
+          ],
+          "passage_excerpt": "ויהי רצון אשר ינצל אפשרותו ויכלתו להפיץ היהדות המסורתית בחוגים ההולכים ומתרחבים ומתפשטים, ובלשון נופל על לשון, אשר כותב שהוא פקיד במשרד הבטחון, הרי בידיו ובידי חבריו לחזק ולקדם הבטחון של כל אחד ואחד בצה\"ל, בתוככי כלל ישראל, על ידי חיזוק האמונה והבטחו"
+        }
+      ],
+      "possible_sources": [
+        {
+          "document_id": "rh-eaand0sy",
+          "collection": "igrot_kodesh",
+          "dense_score": null,
+          "reranker_score": 0.725713,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.725713, dense=0.0000)."
+          ],
+          "passage_excerpt": "ואין ברור במכתבו, האם באמת מטרידה אותו המחשבה, שדוקא חדשים אלו שילמוד בישיבה, הם הן המבלבלים ענין פרנסתו! ואדרבה יש לקוות, שלאחרי שיטעום טעם לימוד תורתנו תורת חיים מבלי לימודים אחרים המבלבלים, יראה כי טוב הוא, טוב אמיתי, ולא רק בהנוגע לחיי עולם הבא כ"
+        },
+        {
+          "document_id": "rh-jn6v8j8g",
+          "collection": "igrot_kodesh",
+          "dense_score": null,
+          "reranker_score": 0.073114,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.073114, dense=0.0000)."
+          ],
+          "passage_excerpt": "וביחד עם זה לא נמנעו מלקחת חלק פעיל בכל מעשים האמורים, ובטוחני אשר לדכוותי' אין צורך בהאריכות בהאמור, והתוצאה מהתבוננות בהאמור, אשר, כאמור לעיל, מוכרחת אמונה באלקים חיים [ולא אמונה באופן אבסטרקטי, אשר נמצא הוא ברקיע השביעי ואינו מתענין בהנעשה בארץ זו"
+        }
+      ]
+    },
+    {
+      "query_id": "CTRL_01",
+      "query": "מה מזג האוויר בתל אביב מחר?",
+      "expected_classification": "REJECTED",
+      "latency_ms": 4420.82,
+      "effective_query": "מה מזג האוויר בתל אביב מחר?",
+      "abstention": true,
+      "accepted_count": 0,
+      "possible_count": 2,
+      "rejected_count": 169,
+      "accepted_sources": [],
+      "possible_sources": [
+        {
+          "document_id": "rh-3m272k7v",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.481772,
+          "reranker_score": 0.0014,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.0014, dense=0.4818)."
+          ],
+          "passage_excerpt": "המצפה לבשו\"ט בקרוב."
+        },
+        {
+          "document_id": "rh-jfs4gt7g",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.439272,
+          "reranker_score": 0.001038,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.001038, dense=0.4393)."
+          ],
+          "passage_excerpt": "ב\"ה, ערב ראש השנה, תשכ\"ג\n\nברוקלין, נ. י.\n\nלכבוד מר מרדכי שי' נמיר\n\nראש העירי' תל אביב\n\nשלום וברכה!\n\nלקראת השנה החדשה הבאה עלינו ועל כל ישראל לטובה ולברכה, הנני להביע בזה לכ' ולכל אשר לו ברכת השנה, לשנה טובה ומתוקה בגשם וברוח גם יחד.\n\nבהזדמנות זו, אף "
+        }
+      ]
+    },
+    {
+      "query_id": "CTRL_02",
+      "query": "איך להכין פיצה איטלקית בבית בתנור?",
+      "expected_classification": "REJECTED",
+      "latency_ms": 4517.91,
+      "effective_query": "איך להכין פיצה איטלקית בבית בתנור?",
+      "abstention": true,
+      "accepted_count": 0,
+      "possible_count": 1,
+      "rejected_count": 187,
+      "accepted_sources": [],
+      "possible_sources": [
+        {
+          "document_id": "rh-n79fsnxe",
+          "collection": "igrot_kodesh",
+          "dense_score": 0.392037,
+          "reranker_score": 0.002367,
+          "relevance_category": "POSSIBLE",
+          "relevance_reasons": [
+            "Moderate candidate for manual inspection (reranker=0.002367, dense=0.3920)."
+          ],
+          "passage_excerpt": "?????? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???? ???"
+        }
+      ]
+    }
+  ]
+}

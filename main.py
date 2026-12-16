@@ -88,10 +88,11 @@ def main():
         return 0
     if args.stage=="download-sources":
         import download_sources
-        if args.source == "all-new":
-            download_sources.run_pilot_acquisition(limit_per_source=args.limit_per_source)
-        else:
-            download_sources.download_source_collection(args.source, limit=args.limit_per_source)
+        download_sources.run_multi_source_acquisition(
+            mode="pilot" if args.limit_per_source else "full",
+            limit_per_source=args.limit_per_source,
+            target_source=args.source
+        )
         return 0
     if args.stage=="build-incremental":
         import incremental_embeddings

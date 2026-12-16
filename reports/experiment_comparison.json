@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T15:17:00.070059",
+  "timestamp": "2026-12-16T15:43:40.220364",
   "evaluation_queries_count": 20,
   "comparative_systems": [
     {
@@ -33,11 +33,11 @@
         "likkutei_sichos",
         "sichos_kodesh"
       ],
-      "total_documents": 10661,
-      "total_passages": 25011,
+      "total_documents": 10711,
+      "total_passages": 25063,
       "recall_at_3": 0.5,
       "negative_control_far": 0.25,
-      "avg_latency_ms": 4338.45,
+      "avg_latency_ms": 4337.01,
       "passages_per_doc_reranked": 3
     }
   ]

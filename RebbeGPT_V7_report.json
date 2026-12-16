@@ -1,7 +1,7 @@
 {
   "version": "RebbeGPT V7.0",
-  "timestamp": "2026-12-16T15:20:34.454964",
-  "git_commit_sha": "b011fa043646d7f448a4f89e463cf3b51f41845e",
+  "timestamp": "2026-12-16T15:43:42.814797",
+  "git_commit_sha": "ffbf021d13b43314a9182ffe7b12aaafafdfba48",
   "multi_source_corpus": {
     "collections": [
       "igrot_kodesh",
@@ -201,8 +201,8 @@
         "structured_json_segments"
       ],
       "observed_languages": [
-        "yi",
-        "he"
+        "he",
+        "yi"
       ],
       "ocr_origins": [
         "ocr:ls-r4-vote+facenet2-v2"
@@ -450,20 +450,28 @@
   },
   "incremental_embedding_summary": {
     "toras_menachem": {
-      "status": "already_up_to_date",
-      "rows": 5
+      "source_key": "toras_menachem",
+      "reused_vectors": 50,
+      "new_passages_encoded": 0,
+      "status": "already_up_to_date"
     },
     "sefer_hasichos": {
-      "status": "already_up_to_date",
-      "rows": 76
+      "source_key": "sefer_hasichos",
+      "reused_vectors": 76,
+      "new_passages_encoded": 0,
+      "status": "already_up_to_date"
     },
     "likkutei_sichos": {
-      "status": "already_up_to_date",
-      "rows": 134
+      "source_key": "likkutei_sichos",
+      "reused_vectors": 134,
+      "new_passages_encoded": 0,
+      "status": "already_up_to_date"
     },
     "sichos_kodesh": {
-      "status": "skipped",
-      "reason": "empty_chunks"
+      "source_key": "sichos_kodesh",
+      "reused_vectors": 7,
+      "new_passages_encoded": 0,
+      "status": "already_up_to_date"
     }
   },
   "controlled_comparisons": [
@@ -498,11 +506,11 @@
         "likkutei_sichos",
         "sichos_kodesh"
       ],
-      "total_documents": 10661,
-      "total_passages": 25011,
+      "total_documents": 10711,
+      "total_passages": 25063,
       "recall_at_3": 0.5,
       "negative_control_far": 0.25,
-      "avg_latency_ms": 4338.45,
+      "avg_latency_ms": 4337.01,
       "passages_per_doc_reranked": 3
     }
   ],

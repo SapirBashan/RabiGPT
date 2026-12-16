@@ -1,0 +1,147 @@
+{
+  "pilot:system:v7_1_preservation_manifest": {
+    "mode": "pilot",
+    "collection": "system",
+    "stage_id": "v7_1_preservation_manifest",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:38:18.742237",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/V7_1_preservation_report.json"
+      ],
+      "valid": true
+    }
+  },
+  "pilot:all:v7_1_source_discovery": {
+    "mode": "pilot",
+    "collection": "all",
+    "stage_id": "v7_1_source_discovery",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:39:02.514911",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/source_discovery.json"
+      ],
+      "valid": true
+    }
+  },
+  "pilot:all-new:v7_1_download_sources": {
+    "mode": "pilot",
+    "collection": "all-new",
+    "stage_id": "v7_1_download_sources",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:39:37.787107",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/V7_1_acquisition_report.json"
+      ],
+      "valid": true
+    }
+  },
+  "pilot:all-new:v7_1_incremental_embeddings": {
+    "mode": "pilot",
+    "collection": "all-new",
+    "stage_id": "v7_1_incremental_embeddings",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:39:46.598950",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/incremental_embedding_summary.json"
+      ],
+      "valid": true
+    }
+  },
+  "pilot:all:v7_1_build_combined_index": {
+    "mode": "pilot",
+    "collection": "all",
+    "stage_id": "v7_1_build_combined_index",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:39:47.944808",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [],
+      "valid": true
+    }
+  },
+  "pilot:all:v7_1_smoke_query": {
+    "mode": "pilot",
+    "collection": "all",
+    "stage_id": "v7_1_smoke_query",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:40:57.868545",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [],
+      "valid": true
+    }
+  },
+  "pilot:system:v7_1_software_tests": {
+    "mode": "pilot",
+    "collection": "system",
+    "stage_id": "v7_1_software_tests",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:41:59.455564",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [],
+      "valid": true
+    }
+  },
+  "pilot:all:v7_1_retrieval_evaluation": {
+    "mode": "pilot",
+    "collection": "all",
+    "stage_id": "v7_1_retrieval_evaluation",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:43:41.652527",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [
+        "reports/experiment_comparison.json"
+      ],
+      "valid": true
+    }
+  },
+  "pilot:system:v7_1_final_deliverables": {
+    "mode": "pilot",
+    "collection": "system",
+    "stage_id": "v7_1_final_deliverables",
+    "status": "completed",
+    "timestamp": "2026-12-16T15:43:42.964370",
+    "config": {},
+    "progress": {},
+    "failure_counts": 0,
+    "input_fingerprint": "",
+    "output_validation": {
+      "artifacts_verified": [],
+      "valid": true
+    }
+  }
+}
