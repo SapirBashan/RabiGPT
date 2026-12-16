@@ -1,0 +1,42 @@
+{
+  "v7_step1_inspect": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:18:40.885512"
+  },
+  "v7_step2_record_hashes": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:18:41.859517"
+  },
+  "v7_step3_discover_sources": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:19:29.465811"
+  },
+  "v7_step4_download_sources": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:19:56.265835"
+  },
+  "v7_step5_incremental_embeddings": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:20:05.146163"
+  },
+  "v7_step6_build_combined_index": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:20:06.497478"
+  },
+  "v7_step7_smoke_query": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:20:26.521282"
+  },
+  "v7_step8_verify_preservation": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:20:27.164787"
+  },
+  "v7_step9_software_tests": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:20:33.302249"
+  },
+  "v7_step10_compile_reports": {
+    "status": "completed",
+    "completed_at": "2026-12-16T15:20:34.606077"
+  }
+}

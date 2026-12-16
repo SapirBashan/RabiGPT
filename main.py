@@ -23,8 +23,12 @@ def main():
     p.add_argument("--mode",choices=["pilot","full"],default="pilot")
     p.add_argument("--stage",choices=["all","download","build","ask","show","doctor","test","audit",
                                       "inspect","baseline","build-v6","ask-v6","benchmark","language-audit",
-                                      "translation-pilot","experiments","interactive","report"],default="all")
+                                      "translation-pilot","experiments","interactive","report",
+                                      "discover-sources","download-sources","build-incremental","build-combined-index",
+                                      "ask-v7","interactive-v7","evaluate-v7","report-v7"],default="all")
     p.add_argument("--ml",action="store_true",help="Use isolated ML environment for neural translation/semantic indexing")
+    p.add_argument("--source",default="all",help="Target collection source (all, all-new, igrot_kodesh, toras_menachem, etc.)")
+    p.add_argument("--limit-per-source",type=int,default=5,help="Document limit per source for downloads")
     p.add_argument("--question",default="חכמת התכונה")
     p.add_argument("--top-k",type=int,default=3,help="Number of accepted results to retrieve")
     p.add_argument("--show-full",action="store_true",help="Display the complete retrieved letters")
@@ -32,9 +36,11 @@ def main():
     args=p.parse_args()
     root=DATA/args.mode;root.mkdir(parents=True,exist_ok=True)
 
-    # Automatic ML environment dispatch for ML/V6 stages
+    # Automatic ML environment dispatch for ML/V6/V7 stages
     v6_ml_stages = {"baseline", "build-v6", "ask-v6", "benchmark", "translation-pilot", "experiments", "interactive"}
-    if (args.ml or args.stage in v6_ml_stages) and not sys.executable.endswith(".venv-ml-312/bin/python"):
+    v7_ml_stages = {"build-incremental", "build-combined-index", "ask-v7", "interactive-v7", "evaluate-v7"}
+    all_ml_stages = v6_ml_stages | v7_ml_stages
+    if (args.ml or args.stage in all_ml_stages) and not sys.executable.endswith(".venv-ml-312/bin/python"):
         import subprocess
         from environment import child_env
         py = HOME / ".venv-ml-312" / "bin" / "python"
@@ -75,6 +81,74 @@ def main():
     if args.stage=="report":
         import generate_final_package
         generate_final_package.main()
+        return 0
+    if args.stage=="discover-sources":
+        import source_discovery
+        source_discovery.run_discovery()
+        return 0
+    if args.stage=="download-sources":
+        import download_sources
+        if args.source == "all-new":
+            download_sources.run_pilot_acquisition(limit_per_source=args.limit_per_source)
+        else:
+            download_sources.download_source_collection(args.source, limit=args.limit_per_source)
+        return 0
+    if args.stage=="build-incremental":
+        import incremental_embeddings
+        if args.source in ("all", "all-new"):
+            incremental_embeddings.build_incremental_embeddings_all()
+        else:
+            incremental_embeddings.generate_embeddings_for_collection(args.source)
+        return 0
+    if args.stage=="build-combined-index":
+        from multi_source_index import MultiSourceIndex
+        idx = MultiSourceIndex(base_dir=HOME)
+        idx.load_collections()
+        log.info("Combined multi-source index built and validated successfully.")
+        return 0
+    if args.stage in ("ask-v7", "interactive-v7"):
+        from ml_worker import imports
+        from multi_source_index import MultiSourceIndex
+        from multi_source_retrieval import MultiSourceRetrieverV7
+        from reranker import MultilingualRerankerV6
+        from v7_pipeline import execute_v7_query
+        from sentence_transformers import SentenceTransformer
+
+        idx = MultiSourceIndex(base_dir=HOME)
+        target_cols = None if args.source == "all" else [args.source]
+        idx.load_collections(target_collections=target_cols)
+
+        np_mod, torch_mod, Model, Tokenizer, Encoder, langdetect, device, versions = imports()
+        encoder = SentenceTransformer("BAAI/bge-m3", device=device)
+        reranker = MultilingualRerankerV6(device=device)
+        retriever = MultiSourceRetrieverV7(idx, encoder=encoder, reranker=reranker)
+
+        if args.stage == "ask-v7":
+            execute_v7_query(args.question, retriever, sources=target_cols, top_k=args.top_k, show_full=args.show_full)
+            return 0
+        elif args.stage == "interactive-v7":
+            print("\n" + "="*60)
+            print("RebbeGPT V7 — Multi-Source Interactive Console")
+            print("Type your question in Hebrew (or 'exit' / 'q' to quit):")
+            print("="*60)
+            while True:
+                try:
+                    q = input("\n[שאילתא רב-מקורית] > ").strip()
+                    if not q or q.lower() in ("exit", "quit", "q"):
+                        print("Exiting V7 console.")
+                        break
+                    execute_v7_query(q, retriever, sources=target_cols, top_k=args.top_k, show_full=args.show_full)
+                except (KeyboardInterrupt, EOFError):
+                    print("\nExiting V7 console.")
+                    break
+            return 0
+    if args.stage=="evaluate-v7":
+        import evaluate_v7
+        evaluate_v7.run_v7_evaluation()
+        return 0
+    if args.stage=="report-v7":
+        import generate_v7_package
+        generate_v7_package.main()
         return 0
     if args.stage=="audit":
         from retrieval_audit import run_audit

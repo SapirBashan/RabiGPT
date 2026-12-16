@@ -1,0 +1,519 @@
+{
+  "version": "RebbeGPT V7.0",
+  "timestamp": "2026-12-16T15:20:34.454964",
+  "git_commit_sha": "b011fa043646d7f448a4f89e463cf3b51f41845e",
+  "multi_source_corpus": {
+    "collections": [
+      "igrot_kodesh",
+      "toras_menachem",
+      "sefer_hasichos",
+      "likkutei_sichos",
+      "sichos_kodesh"
+    ],
+    "total_documents_indexed": 10661,
+    "total_passages_indexed": 25011,
+    "total_embedding_vectors": 25049,
+    "embedding_model": "BAAI/bge-m3 (1024-dim, normalized)",
+    "existing_igrot_kodesh_embeddings_recomputed": false,
+    "new_passages_embedded": 215,
+    "new_embeddings_generated": 215
+  },
+  "source_discovery_summary": {
+    "igrot_kodesh": {
+      "source_key": "igrot_kodesh",
+      "name_he": "אגרות קודש",
+      "work_id": "rh-v460k9ex",
+      "document_type": "letter",
+      "title": null,
+      "license": "Commercial / All Rights Reserved",
+      "credit": "Kehot Publication Society / ChassidusHub",
+      "total_catalog_units": 11059,
+      "linked_counts": {
+        "groups": [
+          {
+            "type": "unit",
+            "field": "work",
+            "count": 11059
+          },
+          {
+            "type": "work",
+            "field": "addition.to",
+            "count": 61
+          },
+          {
+            "type": "publication",
+            "field": "work",
+            "count": 39
+          }
+        ]
+      },
+      "sample_inspected_count": 5,
+      "sample_text_available": 5,
+      "sample_missing_content": 0,
+      "observed_formats": [
+        "structured_json_segments"
+      ],
+      "observed_languages": [
+        "he"
+      ],
+      "ocr_origins": [],
+      "sample_units": [
+        {
+          "id": "rh-3qz5136p",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-khpywp3c",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-a15dtr7h",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-zfavq6vt",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-hcxa6qhs",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        }
+      ]
+    },
+    "toras_menachem": {
+      "source_key": "toras_menachem",
+      "name_he": "תורת מנחם",
+      "work_id": "rh-pcf5v0md",
+      "document_type": "farbrengen",
+      "title": null,
+      "license": "Commercial / All Rights Reserved",
+      "credit": "Kehot Publication Society / ChassidusHub",
+      "total_catalog_units": 2269,
+      "linked_counts": {
+        "groups": [
+          {
+            "type": "unit",
+            "field": "work",
+            "count": 2269
+          },
+          {
+            "type": "publication",
+            "field": "work",
+            "count": 106
+          },
+          {
+            "type": "work",
+            "field": "addition.to",
+            "count": 1
+          }
+        ]
+      },
+      "sample_inspected_count": 5,
+      "sample_text_available": 5,
+      "sample_missing_content": 0,
+      "observed_formats": [
+        "structured_json_segments"
+      ],
+      "observed_languages": [
+        "he"
+      ],
+      "ocr_origins": [],
+      "sample_units": [
+        {
+          "id": "rh-fecgv50n",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-jhqzbs0g",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-twaarzq2",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-czsf7g00",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-f5cxvraq",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        }
+      ]
+    },
+    "sefer_hasichos": {
+      "source_key": "sefer_hasichos",
+      "name_he": "ספר השיחות",
+      "work_id": "rh-v3rx9ftk",
+      "document_type": "talk",
+      "title": null,
+      "license": "Commercial / All Rights Reserved",
+      "credit": "Kehot Publication Society / ChassidusHub",
+      "total_catalog_units": 284,
+      "linked_counts": {
+        "groups": [
+          {
+            "type": "unit",
+            "field": "work",
+            "count": 284
+          },
+          {
+            "type": "publication",
+            "field": "work",
+            "count": 14
+          }
+        ]
+      },
+      "sample_inspected_count": 5,
+      "sample_text_available": 5,
+      "sample_missing_content": 0,
+      "observed_formats": [
+        "structured_json_segments"
+      ],
+      "observed_languages": [
+        "yi",
+        "he"
+      ],
+      "ocr_origins": [
+        "ocr:ls-r4-vote+facenet2-v2"
+      ],
+      "sample_units": [
+        {
+          "id": "rh-xtgtqfyb",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-jpr48f89",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-48vzkv8y",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-n0f9p77n",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-pp31ymjm",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "he",
+          "ocr_detected": true
+        }
+      ]
+    },
+    "likkutei_sichos": {
+      "source_key": "likkutei_sichos",
+      "name_he": "לקוטי שיחות",
+      "work_id": "rh-t3aehxx4",
+      "document_type": "talk",
+      "title": null,
+      "license": "Commercial / All Rights Reserved",
+      "credit": "Kehot Publication Society / ChassidusHub",
+      "total_catalog_units": 10553,
+      "linked_counts": {
+        "groups": [
+          {
+            "type": "unit",
+            "field": "work",
+            "count": 10553
+          },
+          {
+            "type": "publication",
+            "field": "work",
+            "count": 39
+          },
+          {
+            "type": "work",
+            "field": "addition.to",
+            "count": 15
+          }
+        ]
+      },
+      "sample_inspected_count": 5,
+      "sample_text_available": 5,
+      "sample_missing_content": 0,
+      "observed_formats": [
+        "structured_json_segments"
+      ],
+      "observed_languages": [
+        "yi"
+      ],
+      "ocr_origins": [
+        "ocr:ls-r4-vote+facenet2-v2"
+      ],
+      "sample_units": [
+        {
+          "id": "rh-8gwvgx30",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-6pf00641",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-w1kkr4pg",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-npky3bpz",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-55pt3dmt",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        }
+      ]
+    },
+    "sichos_kodesh": {
+      "source_key": "sichos_kodesh",
+      "name_he": "שיחות קודש",
+      "work_id": "rh-kaa293r3",
+      "document_type": "talk",
+      "title": null,
+      "license": "Commercial / All Rights Reserved",
+      "credit": "Kehot Publication Society / ChassidusHub",
+      "total_catalog_units": 260,
+      "linked_counts": {
+        "groups": [
+          {
+            "type": "unit",
+            "field": "work",
+            "count": 260
+          },
+          {
+            "type": "publication",
+            "field": "work",
+            "count": 85
+          },
+          {
+            "type": "work",
+            "field": "addition.to",
+            "count": 2
+          }
+        ]
+      },
+      "sample_inspected_count": 5,
+      "sample_text_available": 5,
+      "sample_missing_content": 0,
+      "observed_formats": [
+        "structured_json_segments"
+      ],
+      "observed_languages": [
+        "yi"
+      ],
+      "ocr_origins": [
+        "ocr:chassidushub-kraken-sk-v1+wordfix"
+      ],
+      "sample_units": [
+        {
+          "id": "rh-11bbnh2r",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-2dynrjqq",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-1qdr21p3",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-ctsw9ytd",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        },
+        {
+          "id": "rh-4kxxnny6",
+          "has_text": true,
+          "format": "structured_json_segments",
+          "language": "yi",
+          "ocr_detected": true
+        }
+      ]
+    }
+  },
+  "incremental_acquisition_summary": {
+    "toras_menachem": {
+      "source_key": "toras_menachem",
+      "name_he": "תורת מנחם",
+      "work_id": "rh-pcf5v0md",
+      "timestamp": "2026-12-16T15:19:37.218870",
+      "total_catalog_available": 50,
+      "documents_downloaded": 5,
+      "passages_created": 5,
+      "errors_count": 0,
+      "errors": []
+    },
+    "sefer_hasichos": {
+      "source_key": "sefer_hasichos",
+      "name_he": "ספר השיחות",
+      "work_id": "rh-v3rx9ftk",
+      "timestamp": "2026-12-16T15:19:44.611556",
+      "total_catalog_available": 50,
+      "documents_downloaded": 5,
+      "passages_created": 76,
+      "errors_count": 0,
+      "errors": []
+    },
+    "likkutei_sichos": {
+      "source_key": "likkutei_sichos",
+      "name_he": "לקוטי שיחות",
+      "work_id": "rh-t3aehxx4",
+      "timestamp": "2026-12-16T15:19:51.807300",
+      "total_catalog_available": 50,
+      "documents_downloaded": 5,
+      "passages_created": 134,
+      "errors_count": 0,
+      "errors": []
+    },
+    "sichos_kodesh": {
+      "source_key": "sichos_kodesh",
+      "name_he": "שיחות קודש",
+      "work_id": "rh-kaa293r3",
+      "timestamp": "2026-12-16T15:19:56.249248",
+      "total_catalog_available": 50,
+      "documents_downloaded": 0,
+      "passages_created": 0,
+      "errors_count": 0,
+      "errors": []
+    }
+  },
+  "incremental_embedding_summary": {
+    "toras_menachem": {
+      "status": "already_up_to_date",
+      "rows": 5
+    },
+    "sefer_hasichos": {
+      "status": "already_up_to_date",
+      "rows": 76
+    },
+    "likkutei_sichos": {
+      "status": "already_up_to_date",
+      "rows": 134
+    },
+    "sichos_kodesh": {
+      "status": "skipped",
+      "reason": "empty_chunks"
+    }
+  },
+  "controlled_comparisons": [
+    {
+      "version": "RebbeGPT V6.0 (Igrot Kodesh Only)",
+      "corpus_sources": [
+        "igrot_kodesh"
+      ],
+      "total_documents": 10646,
+      "recall_at_3": 0.5,
+      "negative_control_far": 0.25,
+      "avg_latency_ms": 4133.71,
+      "passages_per_doc_reranked": 1
+    },
+    {
+      "version": "RebbeGPT V6.1 (Igrot Kodesh Improved)",
+      "corpus_sources": [
+        "igrot_kodesh"
+      ],
+      "total_documents": 10646,
+      "recall_at_3": 0.8,
+      "negative_control_far": 0.25,
+      "avg_latency_ms": 4094.98,
+      "passages_per_doc_reranked": 3
+    },
+    {
+      "version": "RebbeGPT V7.0 (Multi-Source Teachings)",
+      "corpus_sources": [
+        "igrot_kodesh",
+        "toras_menachem",
+        "sefer_hasichos",
+        "likkutei_sichos",
+        "sichos_kodesh"
+      ],
+      "total_documents": 10661,
+      "total_passages": 25011,
+      "recall_at_3": 0.5,
+      "negative_control_far": 0.25,
+      "avg_latency_ms": 4338.45,
+      "passages_per_doc_reranked": 3
+    }
+  ],
+  "test_suite_status": {
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "total": 34
+  },
+  "research_roadmap": {
+    "triplet_dataset_generator": "src/rebbegpt/training_dataset.py",
+    "future_llm_interface": "retrieve_sources(question, collections, top_k)"
+  }
+}

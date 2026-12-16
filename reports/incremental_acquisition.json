@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-12-16T15:19:56.249716",
+  "pilot_limit": 5,
+  "sources": {
+    "toras_menachem": {
+      "source_key": "toras_menachem",
+      "name_he": "תורת מנחם",
+      "work_id": "rh-pcf5v0md",
+      "timestamp": "2026-12-16T15:19:37.218870",
+      "total_catalog_available": 50,
+      "documents_downloaded": 5,
+      "passages_created": 5,
+      "errors_count": 0,
+      "errors": []
+    },
+    "sefer_hasichos": {
+      "source_key": "sefer_hasichos",
+      "name_he": "ספר השיחות",
+      "work_id": "rh-v3rx9ftk",
+      "timestamp": "2026-12-16T15:19:44.611556",
+      "total_catalog_available": 50,
+      "documents_downloaded": 5,
+      "passages_created": 76,
+      "errors_count": 0,
+      "errors": []
+    },
+    "likkutei_sichos": {
+      "source_key": "likkutei_sichos",
+      "name_he": "לקוטי שיחות",
+      "work_id": "rh-t3aehxx4",
+      "timestamp": "2026-12-16T15:19:51.807300",
+      "total_catalog_available": 50,
+      "documents_downloaded": 5,
+      "passages_created": 134,
+      "errors_count": 0,
+      "errors": []
+    },
+    "sichos_kodesh": {
+      "source_key": "sichos_kodesh",
+      "name_he": "שיחות קודש",
+      "work_id": "rh-kaa293r3",
+      "timestamp": "2026-12-16T15:19:56.249248",
+      "total_catalog_available": 50,
+      "documents_downloaded": 0,
+      "passages_created": 0,
+      "errors_count": 0,
+      "errors": []
+    }
+  }
+}

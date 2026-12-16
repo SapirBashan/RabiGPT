@@ -1,8 +1,117 @@
 config,qid,query,gold_targets,top_candidates,error_type
-Exp_G_Full_Relevance_Rejection,Q002,מה דעת הרבי על לימודים אקדמיים לתואר?,rh-3dh947ej,rh-cnyykpqf rh-69cpjvvd rh-eaand0sy,false_rejection
-Exp_G_Full_Relevance_Rejection,Q005,האם מותר ללמוד חכמות חיצוניות ומדעים?,rh-3qz5136p,rh-6ca5p6nk rh-smxgca5a rh-bvm9dw13,false_rejection
-Exp_G_Full_Relevance_Rejection,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,rh-f5m25k4j rh-5j0wjj7n,rh-sdk1bnew rh-384m2jx8 rh-h00chyac,false_rejection
-Exp_G_Full_Relevance_Rejection,Q010,מעבר מקום עבודה בשביל משכורת גבוהה יותר,rh-5j0wjj7n,rh-z9htazwm rh-xve85yye rh-m5jcpjmd,false_rejection
-Exp_G_Full_Relevance_Rejection,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-szvhdx0q rh-16s9xmcg,false_acceptance
-Exp_G_Full_Relevance_Rejection,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-na92qp6t rh-3m272k7v,false_acceptance
-Exp_G_Full_Relevance_Rejection,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-zcbptrx0,false_acceptance
+BM25_Only,Q001,האם כדאי ללמוד לתואר שני באוניברסיטה?,rh-3dh947ej,rh-ef8czg7f rh-5vjpwkm7 rh-e4d2xgs1,false_rejection
+BM25_Only,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,rh-5j0wjj7n rh-f5m25k4j,rh-f2cvqvh2 rh-fetyvqdc rh-y5dx7wab,false_rejection
+BM25_Only,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-16s9xmcg rh-ve5t8697 rh-n0tg7vmg,false_acceptance
+BM25_Only,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-hzmss0ch rh-e7g8j9f7 rh-m1xtrn96,false_acceptance
+BM25_Only,Q091,תוצאות משחק הכדורגל אתמול בערב,NONE,rh-0z7ackpd rh-4bp7bp7k rh-2t8cp957,false_acceptance
+BM25_Only,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-zcbptrx0 rh-ykgnvxcx rh-jsxw88gm,false_acceptance
+BM25_Only,Q093,מחירי הדלק והנפט בעולם היום,NONE,rh-0taxs41p rh-9syxnwyw rh-4a9w6wt2,false_acceptance
+BM25_Only,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,NONE,rh-6nqnaxyp rh-sxj497t3 rh-bkbj4e9s,false_acceptance
+BM25_Only,Q095,טיסות זולות ללונדון ופריז בקיץ,NONE,rh-y6xef587 rh-sev2xz8y rh-qa42fqk9,false_acceptance
+BM25_Only,Q096,הוראות התקנה של מערכת הפעלה לינוקס,NONE,rh-ptr0mfdf rh-6fg775t0 rh-ghg9w0cx,false_acceptance
+BM25_Only,Q097,חדשות טכנולוגיה ובינה מלאכותית,NONE,rh-57hxkfmy rh-183jgb0a rh-htm01h7h,false_acceptance
+Dense_BGE_M3_Only,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-na92qp6t rh-3m272k7v rh-ctazers1,false_acceptance
+Dense_BGE_M3_Only,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-na92qp6t rh-3m272k7v rh-frezpgsm,false_acceptance
+Dense_BGE_M3_Only,Q091,תוצאות משחק הכדורגל אתמול בערב,NONE,rh-8yg1v08m rh-th9dtbqe rh-0j63ee5d,false_acceptance
+Dense_BGE_M3_Only,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-m5j4461k rh-jf0cfz88 rh-fqztqkrt,false_acceptance
+Dense_BGE_M3_Only,Q093,מחירי הדלק והנפט בעולם היום,NONE,rh-ca5xkbj1 rh-da6qqpjd rh-rw7zzfrq,false_acceptance
+Dense_BGE_M3_Only,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,NONE,rh-68ke9tbv rh-17n91jax rh-8twygvj6,false_acceptance
+Dense_BGE_M3_Only,Q095,טיסות זולות ללונדון ופריז בקיץ,NONE,rh-06dthsq5 rh-9wchx7nz rh-v2mbbxvm,false_acceptance
+Dense_BGE_M3_Only,Q096,הוראות התקנה של מערכת הפעלה לינוקס,NONE,rh-kykyg6mm rh-9m15d2yq rh-xqjcx5f8,false_acceptance
+Dense_BGE_M3_Only,Q097,חדשות טכנולוגיה ובינה מלאכותית,NONE,rh-zb7vwwvx rh-6p84n03y rh-fg3q0mbb,false_acceptance
+Dense_BGE_M3_Only,Q098,zyxwvq fzkwpq blort grmph,NONE,rh-pqppfsg2 rh-tyh9tpre rh-ctvk4y0c,false_acceptance
+Dense_BGE_M3_Only,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,NONE,rh-ecf3zt3h rh-dz7xhmck rh-3jesn6ek,false_acceptance
+Dense_BGE_M3_Only,Q100,qwertyuiop asdfghjkl zxcvbnm,NONE,rh-008p0ehv rh-vmkpeke2 rh-42z28tpj,false_acceptance
+Dense_Plus_Reranker,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,rh-5j0wjj7n rh-f5m25k4j,rh-sdk1bnew rh-384m2jx8 rh-h00chyac,false_rejection
+Dense_Plus_Reranker,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-3m272k7v rh-na92qp6t rh-jfs4gt7g,false_acceptance
+Dense_Plus_Reranker,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-3m272k7v rh-na92qp6t rh-e7g8j9f7,false_acceptance
+Dense_Plus_Reranker,Q091,תוצאות משחק הכדורגל אתמול בערב,NONE,rh-8yg1v08m rh-0j63ee5d rh-4q7stxrz,false_acceptance
+Dense_Plus_Reranker,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-n79fsnxe rh-4jdx5be6 rh-zcbptrx0,false_acceptance
+Dense_Plus_Reranker,Q093,מחירי הדלק והנפט בעולם היום,NONE,rh-6p84n03y rh-02pmp92p rh-0rq3bdbf,false_acceptance
+Dense_Plus_Reranker,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,NONE,rh-pmax9md8 rh-0bnpj4s1 rh-a230yzfd,false_acceptance
+Dense_Plus_Reranker,Q095,טיסות זולות ללונדון ופריז בקיץ,NONE,rh-cam1417w rh-e0wwbvq3 rh-06dthsq5,false_acceptance
+Dense_Plus_Reranker,Q096,הוראות התקנה של מערכת הפעלה לינוקס,NONE,rh-ey6wbqxr rh-fbp7qxcp rh-gspc3tnb,false_acceptance
+Dense_Plus_Reranker,Q097,חדשות טכנולוגיה ובינה מלאכותית,NONE,rh-6p84n03y rh-a84dgd4f rh-js432gv1,false_acceptance
+Dense_Plus_Reranker,Q098,zyxwvq fzkwpq blort grmph,NONE,rh-47rdpjga rh-pqppfsg2 rh-1ezzqg6f,false_acceptance
+Dense_Plus_Reranker,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,NONE,rh-qama957t rh-h8m81zja rh-e1mn2nfv,false_acceptance
+Dense_Plus_Reranker,Q100,qwertyuiop asdfghjkl zxcvbnm,NONE,rh-0j63ee5d rh-pqppfsg2 rh-154yt4m6,false_acceptance
+Hybrid_RRF_Unweighted,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-16s9xmcg rh-szvhdx0q rh-jfs4gt7g,false_acceptance
+Hybrid_RRF_Unweighted,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-e7g8j9f7 rh-frezpgsm rh-455mpmda,false_acceptance
+Hybrid_RRF_Unweighted,Q091,תוצאות משחק הכדורגל אתמול בערב,NONE,rh-8yg1v08m rh-0z7ackpd rh-th9dtbqe,false_acceptance
+Hybrid_RRF_Unweighted,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-zcbptrx0 rh-m5j4461k rh-jsxw88gm,false_acceptance
+Hybrid_RRF_Unweighted,Q093,מחירי הדלק והנפט בעולם היום,NONE,rh-0taxs41p rh-ca5xkbj1 rh-da6qqpjd,false_acceptance
+Hybrid_RRF_Unweighted,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,NONE,rh-4w9gk8nh rh-3mpb91tx rh-2e6ptf31,false_acceptance
+Hybrid_RRF_Unweighted,Q095,טיסות זולות ללונדון ופריז בקיץ,NONE,rh-e097m2pd rh-19b4q4cr rh-p4ycy92a,false_acceptance
+Hybrid_RRF_Unweighted,Q096,הוראות התקנה של מערכת הפעלה לינוקס,NONE,rh-kykyg6mm rh-ptr0mfdf rh-9m15d2yq,false_acceptance
+Hybrid_RRF_Unweighted,Q097,חדשות טכנולוגיה ובינה מלאכותית,NONE,rh-zb7vwwvx rh-57hxkfmy rh-6p84n03y,false_acceptance
+Hybrid_RRF_Unweighted,Q098,zyxwvq fzkwpq blort grmph,NONE,rh-pqppfsg2 rh-tyh9tpre rh-ctvk4y0c,false_acceptance
+Hybrid_RRF_Unweighted,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,NONE,rh-ecf3zt3h rh-dz7xhmck rh-3jesn6ek,false_acceptance
+Hybrid_RRF_Unweighted,Q100,qwertyuiop asdfghjkl zxcvbnm,NONE,rh-008p0ehv rh-vmkpeke2 rh-42z28tpj,false_acceptance
+Hybrid_RRF_Weighted,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-16s9xmcg rh-szvhdx0q rh-w6hjffpm,false_acceptance
+Hybrid_RRF_Weighted,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-e7g8j9f7 rh-frezpgsm rh-455mpmda,false_acceptance
+Hybrid_RRF_Weighted,Q091,תוצאות משחק הכדורגל אתמול בערב,NONE,rh-8yg1v08m rh-th9dtbqe rh-0j63ee5d,false_acceptance
+Hybrid_RRF_Weighted,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-zcbptrx0 rh-m5j4461k rh-jsxw88gm,false_acceptance
+Hybrid_RRF_Weighted,Q093,מחירי הדלק והנפט בעולם היום,NONE,rh-0taxs41p rh-ca5xkbj1 rh-da6qqpjd,false_acceptance
+Hybrid_RRF_Weighted,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,NONE,rh-4w9gk8nh rh-3mpb91tx rh-rcv5ebkp,false_acceptance
+Hybrid_RRF_Weighted,Q095,טיסות זולות ללונדון ופריז בקיץ,NONE,rh-e097m2pd rh-19b4q4cr rh-06dthsq5,false_acceptance
+Hybrid_RRF_Weighted,Q096,הוראות התקנה של מערכת הפעלה לינוקס,NONE,rh-kykyg6mm rh-9m15d2yq rh-xqjcx5f8,false_acceptance
+Hybrid_RRF_Weighted,Q097,חדשות טכנולוגיה ובינה מלאכותית,NONE,rh-zb7vwwvx rh-6p84n03y rh-fg3q0mbb,false_acceptance
+Hybrid_RRF_Weighted,Q098,zyxwvq fzkwpq blort grmph,NONE,rh-pqppfsg2 rh-tyh9tpre rh-ctvk4y0c,false_acceptance
+Hybrid_RRF_Weighted,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,NONE,rh-ecf3zt3h rh-dz7xhmck rh-3jesn6ek,false_acceptance
+Hybrid_RRF_Weighted,Q100,qwertyuiop asdfghjkl zxcvbnm,NONE,rh-008p0ehv rh-vmkpeke2 rh-42z28tpj,false_acceptance
+Hybrid_Plus_Expansion,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,rh-5j0wjj7n rh-f5m25k4j,rh-h00chyac rh-sdk1bnew rh-fetyvqdc,false_rejection
+Hybrid_Plus_Expansion,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-16s9xmcg rh-szvhdx0q rh-jfs4gt7g,false_acceptance
+Hybrid_Plus_Expansion,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-e7g8j9f7 rh-frezpgsm rh-455mpmda,false_acceptance
+Hybrid_Plus_Expansion,Q091,תוצאות משחק הכדורגל אתמול בערב,NONE,rh-8yg1v08m rh-0z7ackpd rh-th9dtbqe,false_acceptance
+Hybrid_Plus_Expansion,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-zcbptrx0 rh-m5j4461k rh-jsxw88gm,false_acceptance
+Hybrid_Plus_Expansion,Q093,מחירי הדלק והנפט בעולם היום,NONE,rh-0taxs41p rh-ca5xkbj1 rh-da6qqpjd,false_acceptance
+Hybrid_Plus_Expansion,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,NONE,rh-4w9gk8nh rh-3mpb91tx rh-2e6ptf31,false_acceptance
+Hybrid_Plus_Expansion,Q095,טיסות זולות ללונדון ופריז בקיץ,NONE,rh-e097m2pd rh-19b4q4cr rh-p4ycy92a,false_acceptance
+Hybrid_Plus_Expansion,Q096,הוראות התקנה של מערכת הפעלה לינוקס,NONE,rh-kykyg6mm rh-ptr0mfdf rh-9m15d2yq,false_acceptance
+Hybrid_Plus_Expansion,Q097,חדשות טכנולוגיה ובינה מלאכותית,NONE,rh-zb7vwwvx rh-57hxkfmy rh-6p84n03y,false_acceptance
+Hybrid_Plus_Expansion,Q098,zyxwvq fzkwpq blort grmph,NONE,rh-pqppfsg2 rh-tyh9tpre rh-ctvk4y0c,false_acceptance
+Hybrid_Plus_Expansion,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,NONE,rh-ecf3zt3h rh-dz7xhmck rh-3jesn6ek,false_acceptance
+Hybrid_Plus_Expansion,Q100,qwertyuiop asdfghjkl zxcvbnm,NONE,rh-008p0ehv rh-vmkpeke2 rh-42z28tpj,false_acceptance
+Hybrid_Plus_Reranker_Max,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,rh-5j0wjj7n rh-f5m25k4j,rh-sdk1bnew rh-384m2jx8 rh-w3p3hd3x,false_rejection
+Hybrid_Plus_Reranker_Max,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-3m272k7v rh-na92qp6t rh-jfs4gt7g,false_acceptance
+Hybrid_Plus_Reranker_Max,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-3m272k7v rh-na92qp6t rh-e7g8j9f7,false_acceptance
+Hybrid_Plus_Reranker_Max,Q091,תוצאות משחק הכדורגל אתמול בערב,NONE,rh-89tc4skb rh-0z7ackpd rh-2yf0knyc,false_acceptance
+Hybrid_Plus_Reranker_Max,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-kxwge6d6 rh-zcbptrx0 rh-7sh3fe12,false_acceptance
+Hybrid_Plus_Reranker_Max,Q093,מחירי הדלק והנפט בעולם היום,NONE,rh-6p84n03y rh-02pmp92p rh-14f5q0e9,false_acceptance
+Hybrid_Plus_Reranker_Max,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,NONE,rh-pmax9md8 rh-a230yzfd rh-e1577eg1,false_acceptance
+Hybrid_Plus_Reranker_Max,Q095,טיסות זולות ללונדון ופריז בקיץ,NONE,rh-cam1417w rh-e0wwbvq3 rh-06dthsq5,false_acceptance
+Hybrid_Plus_Reranker_Max,Q096,הוראות התקנה של מערכת הפעלה לינוקס,NONE,rh-ekw76qfz rh-xqjcx5f8 rh-7s3fcztp,false_acceptance
+Hybrid_Plus_Reranker_Max,Q097,חדשות טכנולוגיה ובינה מלאכותית,NONE,rh-6p84n03y rh-ftg67xg8 rh-26er0z7n,false_acceptance
+Hybrid_Plus_Reranker_Max,Q098,zyxwvq fzkwpq blort grmph,NONE,rh-47rdpjga rh-pqppfsg2 rh-1ezzqg6f,false_acceptance
+Hybrid_Plus_Reranker_Max,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,NONE,rh-qama957t rh-h8m81zja rh-e1mn2nfv,false_acceptance
+Hybrid_Plus_Reranker_Max,Q100,qwertyuiop asdfghjkl zxcvbnm,NONE,rh-0j63ee5d rh-pqppfsg2 rh-154yt4m6,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,rh-5j0wjj7n rh-f5m25k4j,rh-sdk1bnew rh-384m2jx8 rh-w3p3hd3x,false_rejection
+Hybrid_Plus_Reranker_MeanTop2,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-3m272k7v rh-na92qp6t rh-jfs4gt7g,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-3m272k7v rh-na92qp6t rh-e7g8j9f7,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q091,תוצאות משחק הכדורגל אתמול בערב,NONE,rh-89tc4skb rh-0z7ackpd rh-2yf0knyc,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-kxwge6d6 rh-zcbptrx0 rh-7sh3fe12,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q093,מחירי הדלק והנפט בעולם היום,NONE,rh-6p84n03y rh-02pmp92p rh-14f5q0e9,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,NONE,rh-pmax9md8 rh-a230yzfd rh-e1577eg1,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q095,טיסות זולות ללונדון ופריז בקיץ,NONE,rh-cam1417w rh-e0wwbvq3 rh-06dthsq5,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q096,הוראות התקנה של מערכת הפעלה לינוקס,NONE,rh-ekw76qfz rh-xqjcx5f8 rh-7s3fcztp,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q097,חדשות טכנולוגיה ובינה מלאכותית,NONE,rh-6p84n03y rh-ftg67xg8 rh-26er0z7n,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q098,zyxwvq fzkwpq blort grmph,NONE,rh-47rdpjga rh-pqppfsg2 rh-1ezzqg6f,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,NONE,rh-qama957t rh-e1mn2nfv rh-h8m81zja,false_acceptance
+Hybrid_Plus_Reranker_MeanTop2,Q100,qwertyuiop asdfghjkl zxcvbnm,NONE,rh-0j63ee5d rh-pqppfsg2 rh-154yt4m6,false_acceptance
+Full_Pipeline_V6_1,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,rh-5j0wjj7n rh-f5m25k4j,rh-sdk1bnew rh-1c6ehb1h rh-384m2jx8,false_rejection
+Full_Pipeline_V6_1,Q089,מה יהיה מזג האוויר בתל אביב מחר?,NONE,rh-3m272k7v rh-na92qp6t rh-jfs4gt7g,false_acceptance
+Full_Pipeline_V6_1,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-3m272k7v rh-na92qp6t rh-e7g8j9f7,false_acceptance
+Full_Pipeline_V6_1,Q091,תוצאות משחק הכדורגל אתמול בערב,NONE,rh-89tc4skb rh-0z7ackpd rh-2yf0knyc,false_acceptance
+Full_Pipeline_V6_1,Q092,איך להכין פיצה איטלקית בבית בתנור?,NONE,rh-kxwge6d6 rh-zcbptrx0 rh-7sh3fe12,false_acceptance
+Full_Pipeline_V6_1,Q093,מחירי הדלק והנפט בעולם היום,NONE,rh-6p84n03y rh-02pmp92p rh-14f5q0e9,false_acceptance
+Full_Pipeline_V6_1,Q094,איזה רכב כדאי לקנות לנסיעות ארוכות?,NONE,rh-pmax9md8 rh-a230yzfd rh-e1577eg1,false_acceptance
+Full_Pipeline_V6_1,Q095,טיסות זולות ללונדון ופריז בקיץ,NONE,rh-cam1417w rh-e0wwbvq3 rh-06dthsq5,false_acceptance
+Full_Pipeline_V6_1,Q096,הוראות התקנה של מערכת הפעלה לינוקס,NONE,rh-ekw76qfz rh-xqjcx5f8 rh-7s3fcztp,false_acceptance
+Full_Pipeline_V6_1,Q097,חדשות טכנולוגיה ובינה מלאכותית,NONE,rh-6p84n03y rh-ftg67xg8 rh-26er0z7n,false_acceptance
+Full_Pipeline_V6_1,Q098,zyxwvq fzkwpq blort grmph,NONE,rh-47rdpjga rh-pqppfsg2 rh-1ezzqg6f,false_acceptance
+Full_Pipeline_V6_1,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,NONE,rh-qama957t rh-h8m81zja rh-e1mn2nfv,false_acceptance
+Full_Pipeline_V6_1,Q100,qwertyuiop asdfghjkl zxcvbnm,NONE,rh-0j63ee5d rh-pqppfsg2 rh-154yt4m6,false_acceptance
+Full_V6_1_With_Rejection,Q009,האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?,rh-5j0wjj7n rh-f5m25k4j,rh-sdk1bnew rh-384m2jx8 rh-h00chyac,false_rejection
+Full_V6_1_With_Rejection,Q090,מה תחזית מזג האוויר לשבוע הקרוב בירושלים?,NONE,rh-3m272k7v rh-na92qp6t,false_acceptance
+Full_V6_1_With_Rejection,Q098,zyxwvq fzkwpq blort grmph,NONE,rh-47rdpjga,false_acceptance
+Full_V6_1_With_Rejection,Q099,אבגדהוז חטיכלמ נסעפצ קרשת,NONE,rh-qama957t,false_acceptance

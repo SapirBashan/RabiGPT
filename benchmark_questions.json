@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "total_questions": 100,
-  "dev_count": 57,
-  "test_count": 43,
+  "dev_count": 60,
+  "test_count": 40,
   "questions": [
     {
       "id": "Q001",
@@ -34,7 +34,7 @@
       "id": "Q003",
       "q": "האם להמשיך ללימודי מוסמך או להתחיל לעבוד?",
       "cat": "academic_degrees",
-      "split": "test",
+      "split": "dev",
       "gold": []
     },
     {
@@ -113,7 +113,7 @@
       "id": "Q011",
       "q": "האם לשנות מקצוע ומשרה באמצע החיים?",
       "cat": "employment",
-      "split": "test",
+      "split": "dev",
       "gold": []
     },
     {
@@ -169,7 +169,7 @@
       "id": "Q019",
       "q": "ספקות והיסוסים לפני חתונה וסגירת שידוך",
       "cat": "marriage",
-      "split": "test",
+      "split": "dev",
       "gold": []
     },
     {

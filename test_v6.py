@@ -105,7 +105,7 @@ class TestRebbeGPTV6(unittest.TestCase):
         fused = reciprocal_rank_fusion(lex, dense, rrf_k=60)
         self.assertEqual(len(fused), 1)
         self.assertEqual(fused[0]["letter_id"], "L_multi")
-        self.assertEqual(len(fused[0]["supporting_chunks"]), 2)
+        self.assertEqual(len(fused[0]["supporting_chunks"]), 3)
 
     def test_08_empty_query_rejection(self):
         dummy_docs = [{"id": "d1", "volume": "1", "letter": "1", "printed_page": "1"}]

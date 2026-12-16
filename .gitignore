@@ -12,11 +12,17 @@ env/
 data/
 logs/
 model_cache/
+backups/
 RebbeGPT_v4/
 
-# Generated reports and outputs
+# Generated reports, diagnostics, and raw review files containing text samples
 RebbeGPT_report.json
 retrieval_audit.json
+benchmark_review.csv
+reports/language_review_sample.csv
+reports/translation_pilot_benchmark.json
+RebbeGPT_V6_diagnostics.zip
+RebbeGPT_V7_diagnostics.zip
 
 # Jupyter
 .ipynb_checkpoints/

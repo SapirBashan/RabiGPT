@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-16T15:20:04.078100",
+  "model": "BAAI/bge-m3",
+  "dimension": 1024,
+  "results": {
+    "toras_menachem": {
+      "status": "already_up_to_date",
+      "rows": 5
+    },
+    "sefer_hasichos": {
+      "status": "already_up_to_date",
+      "rows": 76
+    },
+    "likkutei_sichos": {
+      "status": "already_up_to_date",
+      "rows": 134
+    },
+    "sichos_kodesh": {
+      "status": "skipped",
+      "reason": "empty_chunks"
+    }
+  }
+}

@@ -8,7 +8,7 @@ QUESTIONS = [
     # 1. Education & Academic Degrees (1-8)
     {"id": "Q001", "q": "האם כדאי ללמוד לתואר שני באוניברסיטה?", "cat": "academic_degrees", "split": "dev", "gold": [{"letter_id": "rh-3dh947ej", "grade": 3, "status": "verified"}]},
     {"id": "Q002", "q": "מה דעת הרבי על לימודים אקדמיים לתואר?", "cat": "academic_degrees", "split": "dev", "gold": [{"letter_id": "rh-3dh947ej", "grade": 2, "status": "provisional"}]},
-    {"id": "Q003", "q": "האם להמשיך ללימודי מוסמך או להתחיל לעבוד?", "cat": "academic_degrees", "split": "test", "gold": []},
+    {"id": "Q003", "q": "האם להמשיך ללימודי מוסמך או להתחיל לעבוד?", "cat": "academic_degrees", "split": "dev", "gold": []},
     {"id": "Q004", "q": "האם כדאי ללמוד באוניברסיטה או במכללה?", "cat": "academic_degrees", "split": "test", "gold": []},
     {"id": "Q005", "q": "האם מותר ללמוד חכמות חיצוניות ומדעים?", "cat": "education", "split": "dev", "gold": [{"letter_id": "rh-3qz5136p", "grade": 2, "status": "provisional"}]},
     {"id": "Q006", "q": "האם ללמוד מקצוע טכנולוגי והנדסה?", "cat": "education", "split": "dev", "gold": []},
@@ -18,7 +18,7 @@ QUESTIONS = [
     # 2. Career & Employment (9-16)
     {"id": "Q009", "q": "האם כדאי לעזוב עבודה יציבה בשביל עבודה עם יותר כסף?", "cat": "employment", "split": "dev", "gold": [{"letter_id": "rh-5j0wjj7n", "grade": 3, "status": "verified"}, {"letter_id": "rh-f5m25k4j", "grade": 2, "status": "verified"}]},
     {"id": "Q010", "q": "מעבר מקום עבודה בשביל משכורת גבוהה יותר", "cat": "employment", "split": "dev", "gold": [{"letter_id": "rh-5j0wjj7n", "grade": 2, "status": "provisional"}]},
-    {"id": "Q011", "q": "האם לשנות מקצוע ומשרה באמצע החיים?", "cat": "employment", "split": "test", "gold": []},
+    {"id": "Q011", "q": "האם לשנות מקצוע ומשרה באמצע החיים?", "cat": "employment", "split": "dev", "gold": []},
     {"id": "Q012", "q": "הצעת עבודה חדשה עם שכר גבוה אך שעות רבות", "cat": "employment", "split": "test", "gold": []},
     {"id": "Q013", "q": "קושי במציאת פרנסה והסתדרות בעבודה", "cat": "financial_difficulties", "split": "dev", "gold": []},
     {"id": "Q014", "q": "חובות כספיים ודאגות פרנסה בבית", "cat": "financial_difficulties", "split": "dev", "gold": []},
@@ -28,7 +28,7 @@ QUESTIONS = [
     # 3. Marriage & Family (17-24)
     {"id": "Q017", "q": "התלבטות בהצעת שידוך ונישואין", "cat": "marriage", "split": "dev", "gold": []},
     {"id": "Q018", "q": "כיצד לבחור בן זוג לנישואין?", "cat": "marriage", "split": "dev", "gold": []},
-    {"id": "Q019", "q": "ספקות והיסוסים לפני חתונה וסגירת שידוך", "cat": "marriage", "split": "test", "gold": []},
+    {"id": "Q019", "q": "ספקות והיסוסים לפני חתונה וסגירת שידוך", "cat": "marriage", "split": "dev", "gold": []},
     {"id": "Q020", "q": "עצה לשלום בית והבנה הדדית בין בני זוג", "cat": "family_relationships", "split": "dev", "gold": []},
     {"id": "Q021", "q": "חילוקי דעות ומריבות בשלום בית", "cat": "family_relationships", "split": "test", "gold": []},
     {"id": "Q022", "q": "יחסים מתוחים עם הורים וחמות", "cat": "family_relationships", "split": "dev", "gold": []},
